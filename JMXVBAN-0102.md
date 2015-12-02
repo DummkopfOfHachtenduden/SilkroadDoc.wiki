@@ -1,3 +1,5 @@
+Credits to theonly112
+
 ```csharp
 12  string  Header      //JMXVBAN 0102
 4   uint    unkUInt0    //Introduced in JMXVBAN 0102, 0 in all files
