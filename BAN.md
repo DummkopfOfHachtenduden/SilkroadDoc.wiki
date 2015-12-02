@@ -1,5 +1,5 @@
 \Data\prim\ani\item\common\mob_select.ban
-This file is not referenced within the SRO_Client (hardcoded), nor referenced in any Resource (.bsr)
+This file is not referenced within the SRO_Client (hardcoded), nor in any Resource (.bsr)
 
 ```
 42 41 4E 20                      -> FileFormat
