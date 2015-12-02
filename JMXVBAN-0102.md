@@ -1,5 +1,3 @@
-[Credits to theonly112 for is initial release.](http://www.elitepvpers.com/forum/sro-coding-corner/1992824-wip-silkroad-file-formats-bsr-bms-bmt-bsk-ban.html)
-
 ```csharp
 12  string  Header      //JMXVBAN 0102
 4   uint    unkUInt0    //Introduced in JMXVBAN 0102, 0 in all files
@@ -33,3 +31,5 @@ foreach(animatedBone)
 }
 //EOF
 ```
+
+[Credits to theonly112 for is initial release.](http://www.elitepvpers.com/forum/sro-coding-corner/1992824-wip-silkroad-file-formats-bsr-bms-bmt-bsk-ban.html)
