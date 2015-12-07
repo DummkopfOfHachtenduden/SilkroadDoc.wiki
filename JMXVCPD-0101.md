@@ -28,4 +28,6 @@ for (int resourceIndex = 0; resourceIndex < resourceCount; resourceIndex++)
 }
 ```
 
-[*ResourceTypes](ResourceTypes)
+Related pages:   
+[Resource](JMXVRES-0109)   
+[ResourceTypes](ResourceTypes)
