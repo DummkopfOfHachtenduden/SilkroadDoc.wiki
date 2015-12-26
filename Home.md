@@ -1,4 +1,7 @@
 Welcome to the Silkroad wiki!
+I'm former known as [DaxterSoul](http://www.elitepvpers.com/forum/members/1084164-daxtersoul.html) on e*pvp.
+This wiki is designated towards file formats used in Silkroad Online.
+
 
 File | Header
 ------------ | -------------
