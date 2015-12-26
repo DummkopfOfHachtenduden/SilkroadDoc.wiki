@@ -5,7 +5,7 @@ This wiki is designated towards file formats used in Silkroad Online.
 
 File | Header
 ------------ | -------------
-Pack File (*.pk2)        | [["JoyMax File Manager!n", Version: 0x01000002|JMXPACK1002]]
+Pack File (*.pk2)        | [[JoyMax File Manager!|JMXPACK]]
 Nav Mesh File (*.nvm)    | [[JMXVNVM 1000|JMXVNVM-1000]]
 Dungeon File (*.dof)     | [[JMXVDOF 0101|JMXVDOF-0101]]
 Resource (*.bsr)         | [[JMXVRES 0108|JMXVRES-0108]] [Obsolete]
