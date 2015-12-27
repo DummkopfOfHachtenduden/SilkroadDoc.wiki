@@ -5,3 +5,6 @@
 4       uint    shadowTextureHeaderLength       //Joymax writes 3 for "DDS" however the real DDS-Header is 4 bytes -> "DDS "
 *       byte[]  shadowTextureFileBuffer
 ```
+
+![ShadowTexture](http://i.imgur.com/HJSJ6yA.png)
+![Minimap_ShadowApplied](http://i.imgur.com/xh1p2zr.png)
