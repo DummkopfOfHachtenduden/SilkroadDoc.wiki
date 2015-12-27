@@ -1,7 +1,7 @@
 This wiki is designated towards file formats used in Silkroad Online.  
 I'm former known as [DaxterSoul](http://www.elitepvpers.com/forum/members/1084164-daxtersoul.html) on e*pvp.  
 
-File                         | Header                           | Structure    | Status 
+File extension               | Header                           | Structure    | Status 
 ---------------------------- | -------------------------------- | -----------  | ---------- 
 Pack File (*.pk2)            | [[JoyMax File Manager!|JMXPACK]] | **Complete** | **100%**
 Nav Mesh File (*.nvm)        | [[JMXVNVM 1000|JMXVNVM-1000]]    | Incomplete   | 90%
