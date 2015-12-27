@@ -1,3 +1,6 @@
+> Used only for server side path-finding in dungeons...  
+> SimpleDungeonData  
+
 ```csharp
 1   byte    Version
 4   uint    PointerVertices
