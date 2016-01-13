@@ -36,3 +36,8 @@ for (int xBlock = 0; xBlock < 6; xBlock++)
 	}
 }
 ```
+
+![Water-Analyze](http://i.imgur.com/thFuu45.png)
+![Water](http://i.imgur.com/oBtLFzN.jpg)
+![Ice-Analyze](http://i.imgur.com/atvXuOI.png)
+![Ice](http://i.imgur.com/8XPgaWf.jpg)
