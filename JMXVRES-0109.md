@@ -5,18 +5,17 @@
 4   uint    PointerSkeleton                 // Structure:OK,         Usage:*.bsk
 4   uint    PointerAnimation                // Structure:OK,         Usage:*.ban
 4   uint    PointerUnknown4                 // Structure:OK,         Usage: Look for particles?
-4   uint    PointerUnknown5                 // Structure:OK,         Usage: Attachment points (weapons, avatars, nasruns). But what about spooky skeletons?
-4   uint    PointerEffect                   // Structure:Incomplete, Usage: *.wav, *.efp, *.ddj
+4   uint    PointerUnknown5                 // Structure:OK,         Usage: Attachment points (weapons, avatars, nasruns)
+4   uint    PointerEffect                   // Structure:Incomplete, Usage: *.wav, *.efp, *.ddj (bump map)
 4   uint    PointerBoundingBox              // Structure:OK,         Usage: AABB, OOBB and other collision stuff
 
-4   uint    unkUInt0                        //Important!
+4   uint    unkUInt0
 4   uint    unkUInt1
 4   uint    unkUInt2
 4   uint    unkUInt3
 4   uint    unkUInt4
 
-2   ushort  unkUShort0                      //bsrType0 -> Investigate
-2   ushort  unkUShort1                      //bsrType1 -> Investigate
+4   uint	ResourceType
 
 4   uint    Name.Length
 *   string  Name
@@ -28,10 +27,12 @@
 *   string  rootMesh
 24  float[] AABB
 24  float[] OOBB
-4   uint    boundingBoxExtraFlag
-if(boundingBoxExtraFlag)
+4   uint    hasExtraBoundingBox
+if(hasExtraBoundingBox)
 {
-    64  float[] extraBoundingBox            //TODO: VISUALIZE TO UNDERSTAND
+	//Mangyang, Mangyang_Champ, some characters, some spiders and bonelord have this.
+	//Could be some sort of object weight but joymax went lazy and left it out, but who knows...	
+    64  float[] extraBoundingBox
 }
 
 //PointerMaterial will get you here
@@ -49,11 +50,15 @@ for (int meshIndex = 0; meshIndex < meshCount; meshIndex++)
 {       
     4   uint    Mesh.Path.Length
     4   uint    Mesh.Path
+	if(unkUInt0 == 1) //can also be 2 but does not change structure
+	{
+		4	uint	Mesh.unkUInt0
+	}
 }
 
 //PointerAnimation will get you here
-4   uint    unkUInt5
-4   uint    unkUInt6
+4   uint    unkUInt5				//4096
+4   uint    unkUInt6				//0
 4   uint    animationCount
 for (int animationIndex = 0; animationIndex < animationCount; animationIndex++)
 {       
@@ -67,10 +72,9 @@ for (int skeletonIndex = 0; skeletonIndex < skeletonCount; skeletonIndex++)
 {       
     4   uint    Skeleton.Path.Length
     4   uint    Skeleton.Path
-    4   uint    Skeleton.unkUInt0           //Could be located behind. Find multiple skeletons or != 0
+    4   uint    extraByteCount
+	*	byte[]	Skeleton.ExtraBytes
 }
-//  4   uint    Material.unkUInt0           //or here
-
 
 //PointerUnknown4 will get you here
 4   uint    unknown4Count
@@ -91,13 +95,13 @@ for (int unknown5GroupIndex = 0; unknown5GroupIndex < unknown5GroupCount; unknow
 {       
     4   uint    unknown5Group.Name.Length
     4   uint    unknown5Group.Name   
-    
+
     4   uint    entryCount
     for (int unknown5ExtraIndex = 0; unknown5ExtraIndex < entryCount; unknown5ExtraIndex++)
     {
         4   uint    entry.unkUInt0
         4   uint    entry.unkUInt1
-        
+
         4   uint    entryExtraCount
         for(int entryExtraIndex = 0; entryExtraIndex < entryExtraCount; entryExtraIndex++)
         {
@@ -105,7 +109,7 @@ for (int unknown5GroupIndex = 0; unknown5GroupIndex < unknown5GroupCount; unknow
             4   uint    extraValue1
             4   uint    extraValue2            
         }
-        
+
         4   uint    entry.unkUInt2          //0x02 00 00 00
         4   uint    entry.unkFloat0
         4   uint    entry.unkFloat1
@@ -119,6 +123,13 @@ for (int unknown5GroupIndex = 0; unknown5GroupIndex < unknown5GroupCount; unknow
 4   uint    soundEffectCount
 for (int soundEffectIndex = 0; soundEffectIndex < soundEffectCount; soundEffectIndex++)
 {
+	//00C83EDE   PUSH sro_clie.00E0E9A8                    ASCII "index < MAX_SOUND_TRACK_PER_ANI"
+	//00C83EE3   PUSH sro_clie.00E0E958                    ASCII "D:\Project\SilkroadOnline\TOOLS & PLUGINS\SimpleViewer\objengine\RTModSound.cpp"
+	//00C83F0D   PUSH sro_clie.00E0E930                    ASCII "index < m_pSndSet->Tracks.size()"
+	//00C83F12   PUSH sro_clie.00E0E958                    ASCII "D:\Project\SilkroadOnline\TOOLS & PLUGINS\SimpleViewer\objengine\RTModSound.cpp"
+	//00C84050   PUSH sro_clie.00E0E9C8                    ASCII "(%s) m_pSndSet->Tracks.size()(%d) <= MAX_SOUND_TRACK_PER_ANI"
+	//00C84055   PUSH sro_clie.00E0E958                    ASCII "D:\Project\SilkroadOnline\TOOLS & PLUGINS\SimpleViewer\objengine\RTModSound.cpp"
+
     // 00 00 00 00 
     // FF FF FF FF 
     // 07 00 00 00 
@@ -143,7 +154,7 @@ for (int soundEffectIndex = 0; soundEffectIndex < soundEffectCount; soundEffectI
     // 00 00 00 00
     // 00 00 00 00
     // 00 00 00 00
-    
+
     // 00 00 00 00             
     // 07 00 00 00                 
     // 64 65 66 61 75 6C 74 - default
@@ -154,7 +165,7 @@ for (int soundEffectIndex = 0; soundEffectIndex < soundEffectCount; soundEffectI
             // 23 01 00 00
             // 07 00 00 00 
             // 73 6E 64 5F 72 75 6E - snd_run
-        
+
         // 01 00 00 00
             // 1F 00 00 00 
             // 70 72 69 6D 5C 73 6E 64 5C 70 6C 61 79 65 72 5C 6D 76 72 75 6E 67 72 6F 75 6E 64 2E 77 61 76 - prim\snd\player\mvrunground.wav
