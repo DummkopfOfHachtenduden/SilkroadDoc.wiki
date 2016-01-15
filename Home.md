@@ -9,7 +9,7 @@ Dungeon File (*.dof)         | [[JMXVDOF 0101|JMXVDOF-0101]]    | Incomplete   |
 ~~Resource (*.bsr)~~         | ~~[[JMXVRES 0107|JMXVRES-0107]]~~    | **Complete** | Obsolete
 ~~Resource (*.bsr)~~         | ~~[[JMXVRES 0108|JMXVRES-0108]]~~    | **Complete** | Obsolete
 Resource (*.bsr)             | [[JMXVRES 0109|JMXVRES-0109]]    | Incomplete   | 75%
-Compound  (*.cpd)            | [[JMXVCPD 0101|JMXVCPD-0101]]    | Incomplete   | _Debug_
+Compound  (*.cpd)            | [[JMXVCPD 0101|JMXVCPD-0101]]    | **Complete** | _Debug_
 ~~Mesh (*.bms)~~             | ~~[[JMXVBMS 0109|JMXVBMS-0109]]~~    | **Complete** | Obsolete
 Mesh (*.bms)                 | [[JMXVBMS 0110|JMXVBMS-0110]]    | **Complete** | _Debug_
 Material (*.bmt)             | [[JMXVBMT 0102|JMXVBMT-0102]]    | **Complete** | _Debug_
