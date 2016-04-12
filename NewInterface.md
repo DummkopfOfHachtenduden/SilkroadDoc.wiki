@@ -1,3 +1,6 @@
+[Credits to Stratti for is initial release.](http://www.elitepvpers.com/forum/sro-coding-corner/3719913-2dt-files.html#post31965406)
+
+
 ```csharp
 4   uint    entryCount
 foreach(entry)
@@ -46,6 +49,6 @@ foreach(entry)
     4   uint    entry.Style                     //NewInterfaceStyle
 }
 ```
-
-
-[Credits to Stratti for is initial release.](http://www.elitepvpers.com/forum/sro-coding-corner/3719913-2dt-files.html#post31965406)
+Related pages:   
+[[NewInterfaceType]]   
+[[NewInterfaceStyle]]   
