@@ -1,6 +1,6 @@
 ```csharp
     [Flags]
-    public enum NewInterfaceStyle : int
+    public enum NewInterfaceStyle : uint
     {
         Center = 256,
         Right = 512,
