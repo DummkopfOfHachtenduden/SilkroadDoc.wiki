@@ -52,3 +52,8 @@ foreach(entry)
 Related pages:   
 [[NewInterfaceType]]   
 [[NewInterfaceStyle]]   
+
+![nifundermenubar.2dt](http://i.imgur.com/pYYqsFR.png)
+![cumunity_note.2dt](http://i.imgur.com/BEkfBrL.png?1)
+![guild.2dt](http://i.imgur.com/bBaVIMQ.png?1)
+![guild_w.2dt](http://i.imgur.com/QZBKT0W.png)
