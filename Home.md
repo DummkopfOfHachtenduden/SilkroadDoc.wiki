@@ -5,7 +5,7 @@ File extension               | Header                           | Structure    |
 ---------------------------- | -------------------------------- | -----------  | ---------- 
 Pack File (*.pk2)            | [[JoyMax File Manager!|JMXPACK]] | **Complete** | **100%**
 Nav Mesh File (*.nvm)        | [[JMXVNVM 1000|JMXVNVM-1000]]    | Incomplete   | 90%
-Dungeon File (*.dof)         | [[JMXVDOF 0101|JMXVDOF-0101]]    | Incomplete   | 85%
+Dungeon File (*.dof)         | [[JMXVDOF 0101|JMXVDOF-0101]]    | **Complete**   | _Debug_
 ~~Resource (*.bsr)~~         | ~~[[JMXVRES 0107|JMXVRES-0107]]~~    | **Complete** | Obsolete
 ~~Resource (*.bsr)~~         | ~~[[JMXVRES 0108|JMXVRES-0108]]~~    | **Complete** | Obsolete
 Resource (*.bsr)             | [[JMXVRES 0109|JMXVRES-0109]]    | Incomplete   | 75%
