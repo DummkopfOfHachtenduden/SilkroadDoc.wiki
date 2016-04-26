@@ -86,3 +86,6 @@ for (int i = 0; i < 97 * 97; i++)
 	4	float	Height
 }
 ```
+
+[Navmesh album (Imgur)](https://imgur.com/a/tNIOy)
+![Imgur](http://i.imgur.com/UM4tx.jpg)
