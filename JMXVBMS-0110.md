@@ -210,7 +210,8 @@ if(PointerCollision > 0)
 
 //EOF
 ```
-[!Sample](http://i.imgur.com/8vE36nU.png)
+
+![Sample](http://i.imgur.com/8vE36nU.png)
 
 [Credits to theonly112 for is initial release.](http://www.elitepvpers.com/forum/sro-coding-corner/1992824-wip-silkroad-file-formats-bsr-bms-bmt-bsk-ban.html)
 
