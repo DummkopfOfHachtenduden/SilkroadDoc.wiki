@@ -1,7 +1,7 @@
 ```csharp
 12	char[]	Header			//JMXVNVM 1000
 
-//Entries
+//NavigationEntries
 4	uint	entryCount
 for (int entryIndex = 0; entryIndex < entryCount; entryIndex++)
 {
@@ -20,10 +20,10 @@ for (int entryIndex = 0; entryIndex < entryCount; entryIndex++)
 	}
 }
 
-//Zone1
-4	uint	zone1Count
-4	uint	zone1Extra
-for (int zoneIndex = 0; zoneIndex < zone1Count; zoneIndex++)
+//NavigationCells
+4	uint	navigationCellCount
+4	uint	navigationCellExtra
+for (int cellIndex= 0; cellIndex< navigationCellCount; cellIndex++)
 {
 	8	Vector2	Min
 	8	Vector2	Max	
@@ -35,7 +35,7 @@ for (int zoneIndex = 0; zoneIndex < zone1Count; zoneIndex++)
 	}
 }
 
-//Zone2
+//NavigationMeshLinks
 4	uint	zone2Count
 for (int zoneIndex = 0; zoneIndex < zone2Count; zoneIndex++)
 {
@@ -53,7 +53,7 @@ for (int zoneIndex = 0; zoneIndex < zone2Count; zoneIndex++)
 	2	ushort	RegionDestination
 }
 
-//Zone3
+//NavigationCellLinks
 4	uint	zone3Count
 for (int zoneIndex = 0; zoneIndex < zone3Count; zoneIndex++)
 {
