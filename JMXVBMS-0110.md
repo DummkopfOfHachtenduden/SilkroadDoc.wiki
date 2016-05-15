@@ -1,28 +1,30 @@
 ```csharp
 12  string  Header
-4   uint    PointerVertices
-4   uint    PointerBones
-4   uint    PointerFaces
-4   uint    PointerUnk3
-4   uint    PointerUnk4
-4   uint    PointerBoundingBox
-4   uint    PointerGates
-4   uint    PointerCollision                                //0 when not used (characters, items, etc..)
-4   uint    PointerUnk8                                     //0 in every file :/
-4   uint    PointerUnk9                                     
+4   uint    pointer.Verticies
+4   uint    pointer.Bones
+4   uint    pointer.Faces
+4   uint    pointer.Unknown3
+4   uint    pointer.Unknown4
+4   uint    pointer.BoundingBox
+4   uint    pointer.Gates
+4   uint    pointer.Collision                           //0 when not used (characters, items, etc..)
+4   uint    pointer.Unknown8                            //0 in every file :/
+4   uint    pointer.Unknown9                            
 
-4   uint    unkUInt0                                        
-4   uint    unkUInt1                                        //Indicates special collision
-4   uint    unkUInt2
-4   uint    Lightmap                                        //0 = None, 1024 = Lightmap
-4   uint    unkUInt3
+4   uint    flags.unkUInt0                                        
+4   uint    flags.unkUInt1                              //Indicates special collision
+4   uint    flags.unkUInt2
+4   uint    flags.Lightmap                              //0 = None
+4   uint    flags.unkUInt3
 
 4   uint    Name.Length
 *   string  Name
 4   uint    Material.Length
 *   string  Material
 4   uint    unkUInt4
+```
 
+```csharp
 //PointerVertices will get you here
 4   uint vertexCount
 for (int index = 0; index < vertexCount; index++)
@@ -34,15 +36,19 @@ for (int index = 0; index < vertexCount; index++)
     {
         8   Vector2 lightmapCoordinate
     }    
-    12  Vector3 unkVector0
-}
 
+    //Related to bones, need to look into it.
+    4   float   unkVectorFloat0
+    4   uint    unkVectorUInt0
+    4   uint    unkVectorUInt1
+}
 if(Lightmap > 0)
 {
     4   uint    LightmapPath.Length
     *   string  LightmapPath
 }
-
+```
+```csharp
 //PointerBones will get you here
 4   uint    boneCount
 for (int boneIndex = 0; boneIndex < boneCount; boneIndex++)
@@ -61,41 +67,42 @@ if(boneCount > 0)
         2   ushort  boneWeight2                             //Used to weight the two transformation matricies
     }
 }
-
+```
+```csharp
 //PointerFaces will get you here
 4   uint    faceCount
 for (int i = 0; i < faceCount; i++)
 {
-    2   ushort  face0
-    2   ushort  face1
-    2   ushort  face2
+    2   ushort  face.A
+    2   ushort  face.B
+    2   ushort  face.C
 }
-
+```
+```csharp
 //PointerUnk3 will get you here
-4   uint    unk3Count
+4   uint    unk3Count                   //equal to vertexCount
 for (int i = 0; i < unk3Count; i++)
 {
-    4   float   unkFloat0
-    4   uint    unkUInt5
+    4   float   unkFloat0               //default: 0
+    4   uint    unkUInt5                //default: 1; 0 if unkFloat > 0    
 }
-
+```
+```csharp
 //PointerUnk4 will get you here
-4   uint    unk4Count
+4   uint    unk4Count                   //equal to vertexCount
 for (int i = 0; i < unk4Count; i++)
 {
-    4   uint    unkUInt6                                    //Index from unk3
-    4   uint    unkUInt7                                    //Index from unk3      
+    4   uint    unkUInt6                //index from vertexList
+    4   uint    unkUInt7                //index from vertexList      
     4   float   unkFloat1    
 }
-
 for (int i = 0; i < unk4Count; i++)
 {
-    4   uint    unkUInt8                                    //Index from unk4
+    4   uint    unkUInt8                //index from vertexList
 }
-
 if(unk4Count > 0)
 {
-    4   uint    unkUInt9                                    //0 or 1
+    4   uint    unkUInt9                //0 or 1
     4   float   unkFloat2
     4   float   unkFloat3
     4   float   unkFloat4
@@ -103,51 +110,57 @@ if(unk4Count > 0)
     4   float   unkFloat6
     4   float   unkFloat7
     4   float   unkFloat8
-    4   uint    unkUInt10                                   //Index from unk4
+    4   uint    unkUInt10               //index from vertexList
 }
-
+```
+```csharp
 //PointerBoundingBox will get you here
-24  float  AABB
-
+24  float[]  AxisAlignedBoundingBox
+```
+```csharp
 //PointerGates will get you here
 4   uint    gateCount
 for (int i = 0; i < unk6Count; i++)
 {
     4   uint    gateName.Length
     *   string  gateName
-    4   uint    gatePointCount
+    4   uint    gateVertexCount
     for (int ii = 0; ii < gatePointCount; ii++)
     {
-        12  Vector3 gatePoint
+        12  Vector3 gateVertex
     }
-    4   uint    gateLineCount
+    
+    4   uint    gateFaceCount
     for (int ii = 0; ii < gateLineCount; ii++)
     {
-        2   ushort  pointIndexA
-        2   ushort  pointIndexB
-        2   ushort  pointIndexC
+        2   ushort  face.A
+        2   ushort  face.B
+        2   ushort  face.C
     }
 }
-
+```
+```csharp
 //PointerUnk9 will get you here
-4   uint    unk9Count                                       //0 in every file :/
-
-//PointerCollision
+4   uint    unk9Count                   //0 in every file :/
+```
+```csharp
+//PointerCollision will get you here
 if(PointerCollision > 0)
 {
-    4   uint    pointCount
-    for (int i = 0; i < pointCount; i++)
+    4   uint    collisionVertexCount
+    for (int i = 0; i < collisionVertexCount; i++)
     {
-        12  Vector3 point
+        12  Vector3 collisionVertex
         1   byte    unkByte0
     }
     
-    4   uint    objectGroundCount
+    //ObjectGround
+    4   uint    collisionCellCount
     for (int i = 0; i < objectGroundCount; i++)
     {
-        2   ushort  pointIndexA
-        2   ushort  pointIndexB
-        2   ushort  pointIndexC
+        2   ushort  cell.A
+        2   ushort  cell.B
+        2   ushort  cell.C
         2   ushort  unkUShort0
         if(unkUInt1 == 6 || unkUInt1 == 7 || unkUInt1 == 14)
         {
@@ -155,35 +168,41 @@ if(PointerCollision > 0)
         }
     }
     
-    4   uint    objectOutlinesCount
-    for (int i = 0; i < objectOutlinesCount; i++)
+    //ObjectOutlines
+    4   uint    outlineLinkCount
+    for (int i = 0; i < outlineLinkCount; i++)
     {
-        2   ushort  pointIndexA
-        2   ushort  pointIndexB
-        2   ushort  neighbourA                              //Index of neighbour triangle A --> ObjectGround
-        2   ushort  neighbourB                              //Index of neighbour triangle B --> ObjectGround --> FFFF --> no neighbour triangle
-        1   byte    collisionFlag                           
+        2   ushort  vertexSource
+        2   ushort  vertexDestination
+        2   ushort  cellSource                          //Index of neighbour triangle A --> ObjectGround
+        2   ushort  cellDestination                     //Index of neighbour triangle B --> ObjectGround --> FFFF --> no neighbour triangle
+        1   byte    collisionFlag
         if(unkUInt1 == 5 || unkUInt1 == 7)        
         {
             1   byte    unkByte2
         }
     }
     
-    4   uint    objectInlinesCount
-    for (int i = 0; i < objectInlinesCount; i++)
+    //ObjectInlines
+    4   uint    inlineLinkCount
+    for (int i = 0; i < inlineLinkCount; i++)
     {
-        2   ushort  pointIndexA
-        2   ushort  pointIndexB
-        2   ushort  neighbourA                              //Index of neighbour triangle A --> ObjectGround
-        2   ushort  neighbourB                              //Index of neighbour triangle B --> ObjectGround --> FFFF --> no neighbour triangle
-        1   byte    collisionFlag                           
+        2   ushort  vertexSource
+        2   ushort  vertexDestination
+        2   ushort  cellSource                          //Index of neighbour triangle A --> ObjectGround
+        2   ushort  cellDestination                     //Index of neighbour triangle B --> ObjectGround --> FFFF --> no neighbour triangle
+        1   byte    collisionFlag
         if(unkUInt1 == 5 || unkUInt1 == 7)        
         {
             1   byte    unkByte2
         }
     }
     
-    if(unkUInt1 == 4 || unkUInt1 == 5 || unkUInt1 ==6 || unkUInt1 == 7 || unkUInt1 == 8)
+    if(unkUInt1 == 4 ||
+       unkUInt1 == 5 ||
+       unkUInt1 == 6 || 
+       unkUInt1 == 7 ||
+       unkUInt1 == 14)
     {
         4   uint    eventCount
         for (int i = 0; i < eventCount; i++)
@@ -197,11 +216,11 @@ if(PointerCollision > 0)
     4   float   unkFloat10
     4   uint    unkUInt11
     4   uint    unkUInt12    
-    4   uint    unkCount
-    for (int i = 0; i < unkCount; i++)
+    4   uint    unkCount0
+    for (int i = 0; i < unkCount0; i++)
     {
-        4   uint    unkCount2
-        for (int ii = 0; ii < unkCount2; ii++)
+        4   uint    unkCount1
+        for (int ii = 0; ii < unkCount1; ii++)
         {
             2   ushort  unkUShort1
         }
