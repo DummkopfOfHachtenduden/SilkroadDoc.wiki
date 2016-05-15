@@ -21,6 +21,7 @@ MapTexture (*.t)             | [[JMXVMAPT1001|JMXVMAPT1001]]    | **Complete** |
 Map Project Info (*.mfo)     | [[JMXVMFO 1000|JMXVMFO-1000]]    | **Complete** | **100%**
 ~~Map Info Files (*.ifo)~~   | ~~[[JMXVCAMR1002|JMXVCAMR1002]]~~    | **Complete** | Obsolete
 Map Info Files (*.ifo)       | [[JMXVENVI1003|JMXVENVI1003]]    | **Complete** | _Debug_
+Map Info Files (*.ifo)       | [[JMXVOBJI1000|JMXVOBJI1000]]    | **Complete** | **100%**
 Map Info Files (*.ifo)       | [[JMXVOBJL1000|JMXVOBJL1000]]    | **Complete** | **100%**
 Map Info Files (*.ifo)       | [[JMXV2DTI1001|JMXV2DTI1001]]    | **Complete** | **100%**
 Skeleton (*.bsk)             | [[JMXVBSK 0101|JMXVBSK-0101]]    | **Complete** | _Debug_
