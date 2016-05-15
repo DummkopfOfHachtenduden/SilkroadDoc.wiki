@@ -16,7 +16,7 @@
 4   uint    unkUInt5                                //3 when resources contain animation
 4   uint    unkUInt6                                //2 when resources contain particles
 
-//PointerResourceRoot will get you here
+//PointerCollisionResource will get you here
 4   uint    collisionResourcePath.Length
 *   string  collisionResourcePath
 
