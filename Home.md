@@ -40,3 +40,4 @@ File extension               | Header                           | Structure    |
 ~~Map Info Files (*.ifo)~~   | ~~[[JMXVCAMR1002|JMXVCAMR1002]]~~    | ~~Obsolete~~| ~~Obsolete~~
 ~~Animation (*.ban)~~        | ~~[[BAN|BAN]]~~                      | ~~Obsolete~~| ~~Obsolete~~
 ~~Animation (*.ban)~~        | ~~[[JMXVBAN 0101|JMXVBAN-0101]]~~    | ~~Obsolete~~ | ~~Obsolete~~
+~~Particle (*.efp)~~        | ~~[[JMXVEFF 0010|JMXVEFF 0010]]~~    | ~~Obsolete~~ | ~~Obsolete~~
