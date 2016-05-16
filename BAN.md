@@ -1,3 +1,5 @@
+_This file format is marked as obsolete!_
+
 > prim\ani\item\common\mob_select.ban   
 
 This file is not referenced within the SRO_Client (hardcoded), nor in any Resource (.bsr)
