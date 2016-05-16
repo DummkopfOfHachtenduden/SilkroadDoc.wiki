@@ -230,7 +230,11 @@ if(PointerCollision > 0)
 //EOF
 ```
 
+# Converted into Wavefront OBJ (*.obj)
 ![Sample](http://i.imgur.com/8vE36nU.png)
+
+# Collision
+![Collision](http://i.imgur.com/136Yz77.png)
 
 [Credits to theonly112 for is initial release.](http://www.elitepvpers.com/forum/sro-coding-corner/1992824-wip-silkroad-file-formats-bsr-bms-bmt-bsk-ban.html)
 
