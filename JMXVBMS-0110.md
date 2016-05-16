@@ -1,3 +1,7 @@
+[Credits to theonly112 for is initial release.](http://www.elitepvpers.com/forum/sro-coding-corner/1992824-wip-silkroad-file-formats-bsr-bms-bmt-bsk-ban.html)
+
+[Credits to illstar (keinplan1337) for his initial hitbox parsing](http://www.stealthex.org/site/showthread.php?5178-VB.NET-Silkroad-*.bms-hitbox)
+
 ```csharp
 12  string  Header
 4   uint    pointer.Verticies
@@ -235,7 +239,3 @@ if(PointerCollision > 0)
 
 # Collision
 ![Collision](http://i.imgur.com/136Yz77.png)
-
-[Credits to theonly112 for is initial release.](http://www.elitepvpers.com/forum/sro-coding-corner/1992824-wip-silkroad-file-formats-bsr-bms-bmt-bsk-ban.html)
-
-[Credits to illstar (keinplan1337) for his initial hitbox parsing](http://www.stealthex.org/site/showthread.php?5178-VB.NET-Silkroad-*.bms-hitbox)
