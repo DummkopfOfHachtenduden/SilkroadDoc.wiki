@@ -22,7 +22,7 @@ Map Info Files (*.ifo)       | [[JMXV2DTI1001|JMXV2DTI1001]]    | **Complete** |
 Skeleton (*.bsk)             | [[JMXVBSK 0101|JMXVBSK-0101]]    | **Complete** | _Debug_
 Animation (*.ban)            | [[JMXVBAN 0102|JMXVBAN-0102]]    | **Complete** | _Debug_
 Particle (*.efp)             | [[JMXVEFF 0011|JMXVEFF-0011]]    | Incomplete   | 5%
-AI_NAVIGATION Data (*.dat)   | [[AINavData|AINavData]]          | Incomplete   | 50%
+AI_NAVIGATION (*.dat)   | [[AINavData|AINavData]]          | Incomplete   | 50%
 Silkroad Version (SV.T)      | [[SV.T|SVT]]                     | **Complete** | **100%**
 NewInterface (*.2dt)         | [[CNIF|NewInterface]]            | **Complete** | _Debug_
 
