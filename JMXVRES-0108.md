@@ -1,98 +1,84 @@
-Obsolete format!
+_This file format is marked as obsolete!_
+
+Search "JMXVRES 0108" (3 hits in 3 files):
+> Data\res\item\china\man_item\light_06_sa_h.bsr  
+> Data\res\item\china\woman_item\light_06_sa_h.bsr  
+> Data\res\npc\npc\test.bsr
+
 ```csharp
-                bmtIndex = br.ReadInt32(); //bmtIndex
-                bmsRootIndex = br.ReadInt32(); //bmsIndex
-                bskIndex = br.ReadInt32(); //bskIndex
-                banIndex = br.ReadInt32(); //banIndex
-                unkIndex1 = br.ReadInt32(); //unkIndex1 - default 1
-                unkIndex2 = br.ReadInt32(); //unkIndex2 - default 2
-                unkIndex3 = br.ReadInt32(); //unkIndex3 - ambient
-                bmsIndex = br.ReadInt32(); //bmsIndex
-                bmsExtraType = br.ReadInt32(); //bmsExtraType
+[12 byte] header 
+[04 byte] bmtIndex
+[04 byte] bmsIndex
+[04 byte] bskIndex
+[04 byte] banIndex
+[04 byte] defaultIndex 
+[04 byte] defaultIndex
+[04 byte] ambientIndex
+[04 byte] bmsRootIndex
+[04 byte] bmsExtraType
+[04 byte] unkIndex4
+[04 byte] unkIndex5
+[04 byte] unkIndex6
+[04 byte] unkIndex7
+[04 byte] bsrType
+[04 byte] bsrNameLenght
+[STRING]  bsrName
+[04 byte] unk01
+[04 byte] unk02
+[04 byte] unk03
+[04 byte] unk04
+[04 byte] unk05
+[04 byte] unk06
+[04 byte] unk07
+[04 byte] unk08
+[04 byte] unk09
+[04 byte] unk10
+[04 byte] unk11
+[04 byte] unk12
 
-                //Almost always 0                
-                unkIndex4 = br.ReadInt32(); //unkIndex4
-                unkIndex5 = br.ReadInt32(); //unkIndex5
-                unkIndex6 = br.ReadInt32(); //unkIndex6
-                unkIndex7 = br.ReadInt32(); //unkIndex7
+//bmsRootIndex
+[04 byte] bmsRootLenght
+[STRING]  bmsRoot
 
-                if (unkIndex4 != 0)
-                    Console.WriteLine("unkIndex4 is not 0, unkIndex4=" + unkIndex4);
-                if (unkIndex5 != 0)
-                    Console.WriteLine("unkIndex5 is not 0, unkIndex5=" + unkIndex5);
-                if (unkIndex6 != 0)
-                    Console.WriteLine("unkIndex6 is not 0, unkIndex6=" + unkIndex6);
-                if (unkIndex7 != 0)
-                    Console.WriteLine("unkIndex7 is not 0, unkIndex7=" + unkIndex7);
+//AABB (axis-aligned bounding boxes)
+{
+	[04 byte] X1  	
+	[04 byte] Z1 
+	[04 byte] Y1 	
+	[04 byte] X2 //width = X2 - X1	
+	[04 byte] Z2 //height = Z2 - Z1
+	[04 byte] Y3 //length = Y2 - Y1
+}
 
-                //Read Types
-                bsrType1 = br.ReadInt16();
-                bsrType2 = br.ReadInt16();
+//bmtIndex
+[04 byte] unk_bmtInt
+[04 byte] bmtEntryLenght
+[STRING ] bmtEntry
 
-                //Read bsrName
-                int bsrNameLenght = br.ReadInt32();
-                Name = new string(br.ReadChars(bsrNameLenght));
+//bmsIndex
+[04 byte] bmsFileCount
+{
+	[04 byte] bmsEntryLenght
+	[STRING] bmsEntry
+		if(bmsExtra == 1) 
+			[04 byte] bmsExtraValue
+}
 
-                br.ReadBytes(48); //Skip
+//banIndex
+[04 byte] unkInt2
+[04 byte] unkInt3
+[04 byte] banFileCount
+{
+	[04 byte] banEntryLenght
+	[STRING ] banEntry
+}
 
-                //Read bmsRoot
-                int bmsRootLenght = br.ReadInt32();
-                bmsRoot = new string(br.ReadChars(bmsRootLenght));
+//bskFile
+[04 byte] bskFileCount
+{
+	[04 byte] bskEntryLenght
+	[STIRNG]  bskEntry
+}
 
-                //Read AABB
-                aabb = new float[6];
-                for (int i = 0; i < 6; i++)
-                {
-                    aabb[i] = br.ReadSingle();
-                }
-
-
-                //Read bmt              
-                bmtFiles = new List<string>();
-                int unkbmtFileInt = br.ReadInt32();
-                int bmtEntryLenght = br.ReadInt32();
-                string bmtEntry = new string(br.ReadChars(bmtEntryLenght));
-                bmtFiles.Add(bmtEntry);
-
-                //Read bms
-                bmsFiles = new List<string>();
-                int bmsFileCount = br.ReadInt32();
-                for (int i = 0; i < bmsFileCount; i++)
-                {
-                    int bmsEntryLenght = br.ReadInt32();
-                    string bmsEntry = new string(br.ReadChars(bmsEntryLenght));
-                    if (bmsExtraType == 1)
-                    {
-                        int bmsExtraTypeValue = br.ReadInt32();
-                    }
-
-                    bmsFiles.Add(bmsEntry);
-                }
-
-                //Read ban
-                banFiles = new List<string>();
-                unkInt2 = br.ReadInt32();
-                if (unkInt2 != 4096)
-                    Console.WriteLine("unkInt2 is not 4096, unkInt2=" + unkInt2);
-                unkInt3 = br.ReadInt32();
-                if (unkInt3 != 0)
-                    Console.WriteLine("unkInt3 is not 0, unkInt3=" + unkInt3);
-
-                int banFileCount = br.ReadInt32();
-                for (int i = 0; i < banFileCount; i++)
-                {
-                    int banEntryLenght = br.ReadInt32();
-                    string banEntry = new string(br.ReadChars(banEntryLenght));
-                    banFiles.Add(banEntry);
-                }
-
-                //Read bsk
-                bskFiles = new List<string>();
-                int bskFileCount = br.ReadInt32();
-                for (int i = 0; i < bskFileCount; i++)
-                {
-                    int bskEntryLenght = br.ReadInt32();
-                    string bskEntry = new string(br.ReadChars(bskEntryLenght));
-                    bskFiles.Add(bskEntry);
-                }
+// -- Skipped from here, nothing of interest --
 ```
