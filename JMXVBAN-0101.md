@@ -1,3 +1,9 @@
+_This file format is marked as obsolete_
+
+Only references found:
+> prim\ani\char\china\man\spidey_attack01.ban   
+> prim\ani\mob\china\chakji\chakji_stand02.ban
+
 ```csharp
 12  string  Header      //JMXVBAN 0101
 4   uint    Name.Length
