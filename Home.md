@@ -6,33 +6,37 @@ File extension               | Header                           | Structure    |
 Pack File (*.pk2)            | [[JoyMax File Manager!|JMXPACK]] | **Complete** | **100%**
 Nav Mesh File (*.nvm)        | [[JMXVNVM 1000|JMXVNVM-1000]]    | Incomplete   | 90%
 Dungeon File (*.dof)         | [[JMXVDOF 0101|JMXVDOF-0101]]    | **Complete**   | _Debug_
-~~Resource (*.bsr)~~         | ~~[[JMXVRES 0107|JMXVRES-0107]]~~    | **Complete** | Obsolete
-~~Resource (*.bsr)~~         | ~~[[JMXVRES 0108|JMXVRES-0108]]~~    | **Complete** | Obsolete
 Resource (*.bsr)             | [[JMXVRES 0109|JMXVRES-0109]]    | Incomplete   | 90%
 Compound  (*.cpd)            | [[JMXVCPD 0101|JMXVCPD-0101]]    | **Complete** | _Debug_
-~~Mesh (*.bms)~~             | ~~[[JMXVBMS 0109|JMXVBMS-0109]]~~    | **Complete** | Obsolete
 Mesh (*.bms)                 | [[JMXVBMS 0110|JMXVBMS-0110]]    | **Complete** | _Debug_
 Material (*.bmt)             | [[JMXVBMT 0102|JMXVBMT-0102]]    | **Complete** | _Debug_
 Texture (*.ddj)              | [[JMXVDDJ 1000|JMXVDDJ-1000]]    | **Complete** | **100%**
-~~MapObject (*.o)~~          | ~~[[JMXVMAPO1000|JMXVMAPO1000]]~~    | **Complete** | Obsolete
 MapObject (*.o2)             | [[JMXVMAPO1001|JMXVMAPO1001]]    | **Complete** | _Debug_
 MapMesh (*.m)                | [[JMXVMAPM1000|JMXVMAPM1000]]    | **Complete** | _Debug_
 MapTexture (*.t)             | [[JMXVMAPT1001|JMXVMAPT1001]]    | **Complete** | _Debug_
 Map Project Info (*.mfo)     | [[JMXVMFO 1000|JMXVMFO-1000]]    | **Complete** | **100%**
-~~Map Info Files (*.ifo)~~   | ~~[[JMXVCAMR1002|JMXVCAMR1002]]~~    | **Complete** | Obsolete
 Map Info Files (*.ifo)       | [[JMXVENVI1003|JMXVENVI1003]]    | **Complete** | _Debug_
 Map Info Files (*.ifo)       | [[JMXVOBJI1000|JMXVOBJI1000]]    | **Complete** | **100%**
 Map Info Files (*.ifo)       | [[JMXVOBJL1000|JMXVOBJL1000]]    | **Complete** | **100%**
 Map Info Files (*.ifo)       | [[JMXV2DTI1001|JMXV2DTI1001]]    | **Complete** | **100%**
 Skeleton (*.bsk)             | [[JMXVBSK 0101|JMXVBSK-0101]]    | **Complete** | _Debug_
-~~Animation (*.ban)~~        | ~~[[BAN|BAN]]~~                      | **Complete** | Obsolete
-~~Animation (*.ban)~~        | ~~[[JMXVBAN 0101|JMXVBAN-0101]]~~    | **Complete** | Obsolete
 Animation (*.ban)            | [[JMXVBAN 0102|JMXVBAN-0102]]    | **Complete** | _Debug_
 Particle (*.efp)             | [[JMXVEFF 0011|JMXVEFF-0011]]    | Incomplete   | 5%
 AI_NAVIGATION Data (*.dat)   | [[AINavData|AINavData]]          | Incomplete   | 50%
 Silkroad Version (SV.T)      | [[SV.T|SVT]]                     | **Complete** | **100%**
 NewInterface (*.2dt)         | [[CNIF|NewInterface]]            | **Complete** | _Debug_
 
+![FileFormatRelations](http://i.imgur.com/AsRKnjP.png?1)
+
 ***
 
-![FileFormatRelations](http://i.imgur.com/AsRKnjP.png?1)
+### Obsolete formats
+File extension               | Header                           | Structure    | Status 
+---------------------------- | -------------------------------- | -----------  | ---------- 
+~~Resource (*.bsr)~~         | ~~[[JMXVRES 0107|JMXVRES-0107]]~~    | ~~Obsolete~~| ~~Obsolete~~
+~~Resource (*.bsr)~~         | ~~[[JMXVRES 0108|JMXVRES-0108]]~~    | ~~Obsolete~~| ~~Obsolete~~
+~~Mesh (*.bms)~~             | ~~[[JMXVBMS 0109|JMXVBMS-0109]]~~    | ~~Obsolete~~ | ~~Obsolete~~
+~~MapObject (*.o)~~          | ~~[[JMXVMAPO1000|JMXVMAPO1000]]~~    | ~~Obsolete~~| ~~Obsolete~~
+~~Map Info Files (*.ifo)~~   | ~~[[JMXVCAMR1002|JMXVCAMR1002]]~~    | ~~Obsolete~~| ~~Obsolete~~
+~~Animation (*.ban)~~        | ~~[[BAN|BAN]]~~                      | ~~Obsolete~~| ~~Obsolete~~
+~~Animation (*.ban)~~        | ~~[[JMXVBAN 0101|JMXVBAN-0101]]~~    | ~~Obsolete~~ | ~~Obsolete~~
