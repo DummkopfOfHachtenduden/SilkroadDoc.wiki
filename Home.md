@@ -31,6 +31,8 @@ NewInterface (*.2dt)         | [[CNIF|NewInterface]]            | **Complete** |
 ***
 
 ### Obsolete formats
+> The open beta client might still use some of these formats
+
 File extension               | Header                           | Structure    | Status 
 ---------------------------- | -------------------------------- | -----------  | ---------- 
 ~~Resource (*.bsr)~~         | ~~[[JMXVRES 0107|JMXVRES-0107]]~~    | ~~Obsolete~~| ~~Obsolete~~
