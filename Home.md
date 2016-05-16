@@ -4,7 +4,7 @@ I'm former known as [DaxterSoul](http://www.elitepvpers.com/forum/members/108416
 File extension               | Header                           | Structure    | Status 
 ---------------------------- | -------------------------------- | -----------  | ---------- 
 Pack File (*.pk2)            | [[JoyMax File Manager!|JMXPACK]] | **Complete** | **100%**
-Nav Mesh File (*.nvm)        | [[JMXVNVM 1000|JMXVNVM-1000]]    | Incomplete   | 90%
+Nav Mesh File (*.nvm)        | [[JMXVNVM 1000|JMXVNVM-1000]]    | Incomplete   | 95%
 Dungeon File (*.dof)         | [[JMXVDOF 0101|JMXVDOF-0101]]    | **Complete**   | _Debug_
 Resource (*.bsr)             | [[JMXVRES 0109|JMXVRES-0109]]    | Incomplete   | 90%
 Compound  (*.cpd)            | [[JMXVCPD 0101|JMXVCPD-0101]]    | **Complete** | _Debug_
