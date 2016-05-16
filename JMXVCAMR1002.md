@@ -1,6 +1,7 @@
 _This file format is marked as obsolete!_
 
 Some insight into the structure, but I've not worked on it very much as this file is not used anymore.
+> Map\config.ifo  
 ```
 4A 4D 58 56 43 41 4D 52 31 30 30 32 - JMXVCAMR1002
 BD = 189
