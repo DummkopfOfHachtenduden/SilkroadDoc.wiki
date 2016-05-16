@@ -1,4 +1,4 @@
-_This file format is marked as obsolete_
+_This file format is marked as obsolete!_
 
 Only references found:
 > prim\ani\char\china\man\spidey_attack01.ban   
