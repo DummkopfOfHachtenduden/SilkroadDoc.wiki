@@ -35,9 +35,9 @@ for (int cellIndex= 0; cellIndex< cellCount; cellIndex++)
 	}
 }
 
-//NavigationMeshLinks
-4	uint	meshLinkCount
-for (int linkIndex = 0; linkIndex < meshLinkCount; linkIndex++)
+//NavigationRegionLinks
+4	uint	regionLinkCount
+for (int linkIndex = 0; linkIndex < regionLinkCount; linkIndex++)
 {
 	8	Vector2	Min
 	8	Vector2	Max	
@@ -46,8 +46,8 @@ for (int linkIndex = 0; linkIndex < meshLinkCount; linkIndex++)
 	1	byte	LineSource
 	1	byte	LineDestination
 	
-	2	ushort	ZoneSource
-	2	ushort	ZoneDestination
+	2	ushort	CellSource
+	2	ushort	CellDestination
 	
 	2	ushort	RegionSource
 	2	ushort	RegionDestination
@@ -64,8 +64,8 @@ for (int linkIndex = 0; linkIndex < cellLinkCount; linkIndex++)
 	1	byte	LineSource
 	1	byte	LineDestination
 	
-	2	ushort	ZoneSource
-	2	ushort	ZoneDestination
+	2	ushort	CellSource
+	2	ushort	CellDestination
 }
 
 //TextureMap
@@ -88,8 +88,8 @@ for (int i = 0; i < 97 * 97; i++)
 ```
 
 ### NavigationCellLinks
-#### ZoneSource to ZoneDestination
-![ZoneSourceDestination.png](http://i.imgur.com/SOUGatq.png)
+#### CellSource to CellDestination
+![CellSourceDestination.png](http://i.imgur.com/SOUGatq.png)
 
 #### LineSource to LineDestination
 ![LineSourceDirection](http://i.imgur.com/fxR5o7K.png)
