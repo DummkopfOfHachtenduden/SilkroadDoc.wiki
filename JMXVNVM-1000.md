@@ -21,9 +21,9 @@ for (int entryIndex = 0; entryIndex < entryCount; entryIndex++)
 }
 
 //NavigationCells
-4	uint	navigationCellCount
-4	uint	navigationCellExtra
-for (int cellIndex= 0; cellIndex< navigationCellCount; cellIndex++)
+4	uint	cellCount
+4	uint	cellExtraCount
+for (int cellIndex= 0; cellIndex< cellCount; cellIndex++)
 {
 	8	Vector2	Min
 	8	Vector2	Max	
@@ -36,8 +36,8 @@ for (int cellIndex= 0; cellIndex< navigationCellCount; cellIndex++)
 }
 
 //NavigationMeshLinks
-4	uint	zone2Count
-for (int zoneIndex = 0; zoneIndex < zone2Count; zoneIndex++)
+4	uint	meshLinkCount
+for (int linkIndex = 0; linkIndex < meshLinkCount; linkIndex++)
 {
 	8	Vector2	Min
 	8	Vector2	Max	
@@ -54,8 +54,8 @@ for (int zoneIndex = 0; zoneIndex < zone2Count; zoneIndex++)
 }
 
 //NavigationCellLinks
-4	uint	zone3Count
-for (int zoneIndex = 0; zoneIndex < zone3Count; zoneIndex++)
+4	uint	cellLinkCount
+for (int linkIndex = 0; linkIndex < cellLinkCount; linkIndex++)
 {
 	8	Vector2	Min
 	8	Vector2	Max	
@@ -76,7 +76,7 @@ for (int x = 0; x < 96; x++)
 		2	ushort	w1
 		2	ushort	w2
 		2	ushort	w3
-		2	ushort	w4		//TextureID		
+		2	ushort	w4		//TextureID
 	}
 }
 
@@ -87,5 +87,9 @@ for (int i = 0; i < 97 * 97; i++)
 }
 ```
 
-[Navmesh album (Imgur)](https://imgur.com/a/tNIOy)
-![Imgur](http://i.imgur.com/UM4tx.jpg)
+### NavigationCellLinks
+#### ZoneSource to ZoneDestination
+![ZoneSourceDestination.png](http://i.imgur.com/SOUGatq.png)
+
+#### LineSource to LineDestination
+![LineSourceDirection](http://i.imgur.com/fxR5o7K.png)
