@@ -88,8 +88,8 @@ for (int i = 0; i < 97 * 97; i++)
 ```
 
 ### NavigationCellLinks
-#### CellSource to CellDestination
-![CellSourceDestination.png](http://i.imgur.com/SOUGatq.png)
+#### CellSource to CellDestination (blue is RegionLink)
+![CellSourceDestination.png](http://i.imgur.com/31YtK3o.png)
 
 #### LineSource to LineDestination
 ![LineSourceDirection](http://i.imgur.com/fxR5o7K.png)
