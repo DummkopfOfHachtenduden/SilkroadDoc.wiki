@@ -2,13 +2,13 @@ Packets used when communicating with any server (globally used).
 
 Opcode | Flow  | Name
 ------ | ----- | ---- 
-[[0x5000|Handshake]] | S → C | SERVER_GLOBAL_HANDSHAKE_SETUP_CHALLENGE
-[[0x5000|Handshake]] | C → S | CLIENT_GLOBAL_HANDSHAKE_RESPONSE
-[[0x9000|Handshake]] | C → S | CLIENT_GLOBAL_HANDSHAKE_ACCEPT
+[[0x5000|silkroad-security]] | S → C | SERVER_GLOBAL_HANDSHAKE_SETUP_CHALLENGE
+[[0x5000|silkroad-security]] | C → S | CLIENT_GLOBAL_HANDSHAKE_RESPONSE
+[[0x9000|silkroad-security]] | C → S | CLIENT_GLOBAL_HANDSHAKE_ACCEPT
 [[0x2001]] | S → C | SERVER_GLOBAL_MODULE_IDENTIFICATION
-[[0x2001]] | C → S | CLIENT_GLOBAL_MODULE_IDENTIFICATION ([[Encrypted]])
+[[0x2001]] | C → S | CLIENT_GLOBAL_MODULE_IDENTIFICATION ([[Encrypted|silkroad-security]])
 [[0x2002|Empty]] | C → S | CLIENT_GLOBAL_MODULE_KEEP_ALIVE 
-[[0x2005]] | S → C | SERVER_GLOBAL_NODE_STATUS  ([[Massive]])
+[[0x2005]] | S → C | SERVER_GLOBAL_NODE_STATUS  ([[Massive|0x600D]])
 [[0x600D]] | S → C | SERVER_GLOBAL_MASSIVE_MESSAGE
 [[0x600D]] | C → S | CLIENT_GLOBAL_MASSIVE_MESSAGE
 
