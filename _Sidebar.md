@@ -1,4 +1,3 @@
-# Table of content
 - 1 - [[Formats|formats]]
    - 1.1 - [[Format relations|formats#format-relations]]
    - 1.2 - [[Current formats|formats#current-formats]]
