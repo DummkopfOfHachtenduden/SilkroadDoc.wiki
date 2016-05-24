@@ -6,11 +6,11 @@ All *formats* and *packets* are based on vSRO 1.88.
    - 1.1 - [[Format relations|formats#format-relations]]
    - 1.2 - [[Current formats|formats#current-formats]]
    - 1.3 - [[Obsolete formats|formats#obsolete-formats]]
-- 2 - [[Packets|Home#packets]]
-   - 2.1 - [[Global packets|Home#global-packets]]
-   - 2.2 - [[Gateway packets|Home#gateway-packets]]
-   - 2.3 - [[Download packets|Home#download-packets]]
-   - 2.4 - [[Agent packets|Home#agent-packets]]
+- 2 - Packets
+   - 2.1 - [[Global packets|global-packets]]
+   - 2.2 - [[Gateway packets|gatewayserver-packets]]
+   - 2.3 - [[Download packets|downloadserver-packets]]
+   - 2.4 - [[Agent packets|agentserver-packets]]
 
 #### Regarding packets
 I'm not yet releasing all packet content as I'm bound to projects and while I would love to open source this, the lack contribution to those projects within the community is just depressing nowadays.    
