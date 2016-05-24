@@ -3,7 +3,7 @@
    - [[Format relations|formats#format-relations]]
    - [[Current formats|formats#current-formats]]
    - [[Obsolete formats|formats#obsolete-formats]]
-- [[Packets]]
+- Packets
    - [[Global packets|global-packets]]
    - [[Gateway packets|gateway-packets]]
    - [[Download packets|download-packets]]
