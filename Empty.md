@@ -1,1 +1,1 @@
-The packet is empty.
+The packet does not contain any data.
