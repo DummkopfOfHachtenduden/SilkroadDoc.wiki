@@ -2,11 +2,11 @@ This wiki is designed to provide information to developers regarding file *forma
 All *formats* and *packets* are based on vSRO 1.88.
 
 # Table of content
-- 1.0 - [[Formats|Home#formats]]
+- 1 - [[Formats|Home#formats]]
    - 1.1 - [[Format relations|Home#format-relations]]
    - 1.2 - [[Current formats|Home#current-formats]]
    - 1.3 - [[Obsolete formats|Home#obsolete-formats]]
-- 2.0 - [[Packets|Home#packets]]
+- 2 - [[Packets|Home#packets]]
    - 2.1 - [[Global packets|Home#global-packets]]
    - 2.2 - [[Gateway packets|Home#gateway-packets]]
    - 2.3 - [[Download packets|Home#download-packets]]
