@@ -1,3 +1,4 @@
+- [[Home]]
 - [[Formats|formats]]
    - [[Format relations|formats#format-relations]]
    - [[Current formats|formats#current-formats]]
