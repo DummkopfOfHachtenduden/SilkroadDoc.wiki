@@ -1,4 +1,3 @@
-# Silkroad Developer Wiki
 This wiki is designed to provide information to developers regarding file *formats* and *packets* used in Silkroad Online.
 All *formats* and *packets* are based on vSRO 1.88.
 
