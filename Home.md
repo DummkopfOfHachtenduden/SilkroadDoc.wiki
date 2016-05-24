@@ -4,7 +4,7 @@ All *formats* and *packets* are based on vSRO 1.88.
 
 # Table of content
 - 1.0 - [[Formats|Home#formats]]
-   - 1.1 - [[Format relations|Home#Format-relations]]
+   - 1.1 - [[Format relations|Home#format-relations]]
    - 1.2 - [[Current formats|Home#current-formats]]
    - 1.3 - [[Obsolete formats|Home#obsolete-formats]]
 - 2.0 - [[Packets|Home#packets]]
