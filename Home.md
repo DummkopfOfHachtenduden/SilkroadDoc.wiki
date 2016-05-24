@@ -13,7 +13,7 @@ All *formats* and *packets* are based on vSRO 1.88.
    - 2.3 - [[Download packets|Home#download-packets]]
    - 2.4 - [[Agent packets|Home#agent-packets]]
 
-# Format
+# Formats
 There are numerus file formats designed by Joymax to fulfill specific jobs in their self-written engine.
 You can see how (most of them) relate to each other on the image below.
 
