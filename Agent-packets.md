@@ -4,7 +4,7 @@ Packets used when communicating with AgentServer (dispatched to GameServer)
 ### Authentication
 Opcode | Direction | Name |
 ------ | --------- | ---- |
-0x6103 | C → S | CLIENT_AGENT_AUTH_REQUEST ([[Encrypted]])
+0x6103 | C → S | CLIENT_AGENT_AUTH_REQUEST ([[Encrypted|silkroad-security]])
 0xA103 | S → C | SERVER_AGENT_AUTH_RESPONSE
 
 ### Logout
@@ -75,10 +75,10 @@ _Still in progress_
 ### CAS (Customer Advisory Service)
 Opcode | Direction | Name |
 ------ | --------- | ---- |
-0x6314 | C → S | CLIENT_AGENT_CAS_ACTION_REQUEST ([[Massive]])
-0xA314 | C → S | SERVER_AGENT_CAS_ACTION_RESPONSE ([[Massive]])
-0x6315 | C → S | SERVER_AGENT_CAS_ACTION_REQUEST ([[Massive]])
-0x6316 | C → S | CLIENT_AGENT_CAS_ACTION_RESPONSE ([[Massive]])
+0x6314 | C → S | CLIENT_AGENT_CAS_ACTION_REQUEST ([[Massive|0x600D]])
+0xA314 | C → S | SERVER_AGENT_CAS_ACTION_RESPONSE ([[Massive|0x600D]])
+0x6315 | C → S | SERVER_AGENT_CAS_ACTION_REQUEST ([[Massive|0x600D]])
+0x6316 | C → S | CLIENT_AGENT_CAS_ACTION_RESPONSE ([[Massive|0x600D]])
 
 ### Character
 _Still in progress_
