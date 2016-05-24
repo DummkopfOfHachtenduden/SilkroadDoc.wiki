@@ -1,12 +1,19 @@
-tl;dr: 
-The easy solution: [C# SilkroadSecurity](http://www.elitepvpers.com/forum/sro-coding-corner/1063078-c-silkroadsecurity.html)
+If you have absolutely no Idea what this is all about just use: [C# SilkroadSecurity](http://www.elitepvpers.com/forum/sro-coding-corner/1063078-c-silkroadsecurity.html)
 
 Interesting articles from [florian0](https://github.com/florian0) you should read through.
 * [Handshake & Session Control](https://github.com/florian0/swiftness/wiki/Handshake%20&%20Session%20Control)
 * [Cyclic redundancy check](https://github.com/florian0/swiftness/wiki/Cyclic-redundancy-check)
 * [Encryption and Decryption using Blowfish](https://github.com/florian0/swiftness/wiki/Encryption-and-Decryption-using-Blowfish)
 
-I can't seem to find an article where Drew posted his original `A Guide to Silkroad’s Security.pdf` thus I'm posting it here. All credits to the author `Drew "pushedx" Benton`
+I can't seem to find an article where Drew posted his original `A Guide to Silkroad’s Security.pdf` thus I'm posting it here.  
+All credits to the author `Drew "pushedx" Benton`
+
+Download:
+[SilkroadSecurity.pdf](https://drive.google.com/file/d/0B3Szhod_hcF0TzZ4MElDTldWNEU/view?usp=sharing)
+
+Transcript below:
+***
+
 # A Guide to Silkroad’s Security
 _By: Drew Benton_
 
@@ -599,8 +606,8 @@ connection. The CRC byte is meant so the packets contents cannot be changed afte
 being posted to the send function for delivery to the server. The importance of knowing how the
 security bytes are generated is essential to being able to send and modify packets with Silkroad. 
 
-**The following information here is provided from the article “How to generate the security**
-**bytes for SRO” by jMerlin (and credits to clearscreen). **
+**The following information here is provided from the article “How to generate the security 
+bytes for SRO” by jMerlin (and credits to clearscreen). **
 
 When you receive the first packet from the server, the seedCount variable of the
 `Server_Packet_5000_25` structure will be used to setup the security. This can be accomplished
@@ -692,8 +699,8 @@ idea to keep that value global or easily accessible.
 table. It’s included in an accompanying header file. It is very large so will add a noticeable size
 to your application. 
 
-**When you get prepared to generate the CRC byte of a packet, you must remember that the packet_**
-**_must be ready to send, pending any Blowfish encryption.** This means if the packet should be
+**When you get prepared to generate the CRC byte of a packet, you must remember that the packet 
+must be ready to send, pending any Blowfish encryption.** This means if the packet should be
 encrypted, the high byte of the size should already be set to 0x80! If you do not do this, the CRC
 will fail for the packet and you will be disconnected. 
 
