@@ -1,5 +1,27 @@
-This wiki is designated towards file formats used in Silkroad Online.  
-I'm former known as [DaxterSoul](http://www.elitepvpers.com/forum/members/1084164-daxtersoul.html) on e*pvp.  
+# Silkroad Developer Wiki
+This wiki is designed to provide information to developers regarding file *formats* and *packets* used in Silkroad Online.
+All *formats* and *packets* are based on vSRO 1.88.
+
+# Table of content
+- 1.0 - [[Formats|Home#formats]]
+   - 1.1 - [[Format relations|Home#Format-relations]]
+   - 1.2 - [[Current formats|Home#current-formats]]
+   - 1.3 - [[Obsolete formats|Home#obsolete-formats]]
+- 2.0 - [[Packets|Home#packets]]
+   - 2.1 - [[Global packets|Home#global-packets]]
+   - 2.2 - [[Gateway packets|Home#gateway-packets]]
+   - 2.3 - [[Download packets|Home#download-packets]]
+   - 2.4 - [[Agent packets|Home#agent-packets]]
+
+# Format
+There are numerus file formats designed by Joymax to fulfill specific jobs in their self-written engine.
+You can see how (most of them) relate to each other on the image below.
+
+## Format relations
+[![Thumbnail](http://i.imgur.com/TXtW62ql.png)](http://i.imgur.com/TXtW62q.png "Click to see fullscreen version")
+
+## Current formats
+The following table contains all formats and their specific version currently used.
 
 File extension               | Header                           | Structure    | Status 
 ---------------------------- | -------------------------------- | -----------  | ---------- 
@@ -26,12 +48,8 @@ AI_NAVIGATION (*.dat)   | [[AINavData|AINavData]]          | Incomplete   | 50%
 Silkroad Version (SV.T)      | [[SV.T|SVT]]                     | **Complete** | **100%**
 NewInterface (*.2dt)         | [[CNIF|NewInterface]]            | **Complete** | _Debug_
 
-![FileFormatRelations](http://i.imgur.com/AsRKnjP.png?1)
-
-***
-
-### Obsolete formats
-> The open beta client might still use some of these formats
+## Obsolete formats
+The following table contains file formats I found being obsolete. The open beta client might still use some of these formats.
 
 File extension               | Header                           | Structure    | Status 
 ---------------------------- | -------------------------------- | -----------  | ---------- 
@@ -43,3 +61,62 @@ File extension               | Header                           | Structure    |
 ~~Animation (*.ban)~~        | ~~[[BAN|BAN]]~~                      | ~~Obsolete~~| ~~Obsolete~~
 ~~Animation (*.ban)~~        | ~~[[JMXVBAN 0101|JMXVBAN-0101]]~~    | ~~Obsolete~~ | ~~Obsolete~~
 ~~Particle (*.efp)~~        | ~~[[JMXVEFF 0010|JMXVEFF 0010]]~~    | ~~Obsolete~~ | ~~Obsolete~~
+
+***
+
+# Packets
+## Global packets
+Opcode | Direction | Name |
+------ | --------- | ---- |
+[[0x5000|0x5000#SERVER_GLOBAL_HANDSHAKE_SETUP_CHALLENGE]] | S -> C | SERVER_GLOBAL_HANDSHAKE_SETUP_CHALLENGE
+[[0x5000|0x5000#CLIENT_GLOBAL_HANDSHAKE_RESPONSE]] | C -> S | CLIENT_GLOBAL_HANDSHAKE_RESPONSE
+[[0x9000]] | C -> S | CLIENT_GLOBAL_HANDSHAKE_ACCEPT
+[[0x2001]] | S -> C | SERVER_GLOBAL_MODULE_IDENTIFICATION
+[[0x2001]] | C -> S | CLIENT_GLOBAL_MODULE_IDENTIFICATION
+[[0x2002]] | C -> S | CLIENT_GLOBAL_MODULE_KEEP_ALIVE
+[[0x600D]] | Both   | CROSS_GLOBAL_MASSIVE_MESSAGE
+
+![Global packet flow](http://i.imgur.com/qV6nLtd.png?1)
+
+## Gateway packets
+### Patch
+ Opcode | Direction | Name |
+------ | --------- | ---- |
+[[0x6100]] | C -> S | CLIENT_GATEWAY_PATCH_REQUEST
+[[0xA100]] | S -> C | SERVER_GATEWAY_PATCH_RESPONSE
+
+### Notice
+Opcode | Direction | Name |
+------ | --------- | ---- |
+[[0x6104]] | C -> S | CLIENT_GATEWAY_NOTICE_REQUEST
+[[0xA104]] | S -> C | SERVER_GATEWAY_NOTICE_RESPONSE
+
+### Shards (Server list)
+Opcode | Direction | Name |
+------ | --------- | ---- |
+[[0x6106]] | C -> S | CLIENT_GATEWAY_SHARD_LIST_PING_REQUEST
+[[0xA106]] | S -> C | SERVER_GATEWAY_SHARD_LIST_PING_RESPONSE
+[[0x6101]] | C -> S | CLIENT_GATEWAY_SHARD_LIST_REQUEST
+[[0xA101]] | S -> C | SERVER_GATEWAY_SHARD_LIST_RESPONSE
+
+### Login
+Opcode | Direction | Name |
+------ | --------- | ---- |
+[[0x6102]] | C -> S | CLIENT_GATEWAY_LOGIN_REQUEST
+[[0x2322]] | S -> C | SERVER_GATEWAY_LOGIN_IBUV_CHALLENGE
+[[0x6323]] | C -> S | CLIENT_GATEWAY_LOGIN_IBUV_ANSWER
+[[0xA323]] | S -> C | SERVER_GATEWAY_LOGIN_IBUV_RESPONSE
+[[0xA102]] | S -> C | SERVER_GATEWAY_LOGIN_RESPONSE
+
+
+![GatewayServerFlow](http://i.imgur.com/LJ8gtog.png)
+## Download packets
+Opcode | Direction | Name |
+------ | --------- | ---- |
+[[0x6004]] | C -> S | CLIENT_DOWNLOAD_FILE_REQUEST
+[[0x1001]] | S -> C | CLIENT_DOWNLOAD_FILE_DATA_CHUNK
+[[0xA004]] | C -> S | CLIENT_DOWNLOAD_FILE_COMPLETE
+
+![DownloadServer_PacketFlow](http://i.imgur.com/quEGBew.png)
+
+## Agent packets
