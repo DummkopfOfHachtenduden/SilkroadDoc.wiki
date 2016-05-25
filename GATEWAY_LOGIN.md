@@ -92,6 +92,6 @@ if(result = 0x02)
 
 See also:
 * [[OperationType]]
-* [[LoginErrorCodes]]
+* [[LoginErrorCode]]
 * [[BlockType]]
 * [ImageCodeServer](http://www.elitepvpers.com/forum/sro-coding-corner/1320065-imagecodeserver-c.html)
