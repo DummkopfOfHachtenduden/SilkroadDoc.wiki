@@ -25,5 +25,7 @@ foreach(notice)
 }
 ```
 
+***
+
 See also:
 * [[OperationType]]
