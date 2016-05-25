@@ -26,3 +26,8 @@
 
 ## Rename response
 `0xB450 - SERVER_AGENT_CHARACTER_SELECTION_RENAME_RESPONSE``
+
+***
+
+See also:
+* [[CharacterSelectionErrorCode]]
