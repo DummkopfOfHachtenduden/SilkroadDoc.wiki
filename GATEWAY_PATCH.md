@@ -1,5 +1,5 @@
 
-## PatchRequest
+## Request
 `CLIENT_GATEWAY_PATCH_REQUEST = 0x6100`
 
 ```csharp
@@ -9,7 +9,7 @@
 4   uint    Version
 ```
 
-## PatchResponse
+## Response
 `SERVER_GATEWAY_PATCH_RESPONSE = 0xA100`
 
 ```csharp
