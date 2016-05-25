@@ -33,10 +33,10 @@ if(result == 0x02)
 			4	uint	file.ID
 			2	ushort	file.Name.Length			
 			*	string	file.Name
-			2	ushort	file.Name.Length
-			*	string	file.Name
-			4	uint	file.Length //bytes
-			1	bool	file.ToBePacked
+			2	ushort	file.Path.Length
+			*	string	file.Path
+			4	uint	file.Length //in bytes
+			1	bool	file.ToBePacked //into pk2
 		}		
 	}
 }
