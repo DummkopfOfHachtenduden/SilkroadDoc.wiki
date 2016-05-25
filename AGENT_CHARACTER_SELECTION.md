@@ -132,3 +132,4 @@ See also:
 * [[CharacterSelectionMemberClass]]
 * [[CharacterSelectionRenameAction]]
 * [[CharacterSelectionErrorCode]]
+* [[CharacterSelectionRenameErrorCode]]
