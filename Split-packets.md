@@ -1,21 +1,57 @@
-The concept of splitting data across multiple packets is used when its data might exceed 4090 bytes. 
-
-#### MassiveMessage
-All packets marked as [[Massive|0x600D]]
-
-#### SERVER_AGENT_CHARACTER_DATA
-Opcode | Direction | Name |
------- | --------- | ---- |
-0xA103 | S → C | SERVER_AGENT_AUTH_RESPONSE
-0xA103 | S → C | SERVER_AGENT_AUTH_RESPONSE
-0xA103 | S → C | SERVER_AGENT_AUTH_RESPONSE
-
-#### SERVER_AGENT_ENTITY_GROUPSPAWN_DATA
-Opcode | Direction | Name |
------- | --------- | ---- |
-0xA103 | S → C | SERVER_AGENT_AUTH_RESPONSE
-0xA103 | S → C | SERVER_AGENT_AUTH_RESPONSE
-
+The concept of splitting data across multiple packets is used when its data might exceed 4090 bytes.   
+All packets marked as [[Massive|0x600D]] are splitted and thats because they where routed through internal server communication. They are parsed within automatically by [C# Silkroad Security API](http://www.elitepvpers.com/forum/sro-coding-corner/1063078-c-silkroadsecurity.html) but there are some exceptions...  
 
 Opcode | Direction | Name |
 ------ | --------- | ---- |
+0x34A5 | S → C | SERVER_AGENT_CHARACTER_INFO_BEGIN
+[[0x3013]] | S → C | SERVER_AGENT_CHARACTER_INFO_DATA
+0x34A6 | S → C | SERVER_AGENT_CHARACTER_INFO_END
+
+Opcode | Direction | Name |
+------ | --------- | ---- |
+[[0x3017]] | S → C | SERVER_AGENT_ENTITY_GROUPSPAWN_BEGIN
+[[0x3019]] | S → C | SERVER_AGENT_ENTITY_GROUPSPAWN_DATA
+0x3018 | S → C | SERVER_AGENT_ENTITY_GROUPSPAWN_END
+
+The simplest strategy to parse these packets is to create a new temporary packet on `_BEGIN` add the bytes from the `_DATA` packet to it and handle it upon `_END`
+
+Example:
+```csharp
+private static bool groupSpawnType;
+private static ushort groupSpawnAmount;
+private static Packet groupSpawnPacket;
+
+//_BEGIN -> Create temporary packet
+public static void EntityGroupSpawnBegin(Packet packet)
+{
+	groupSpawnType = packet.ReadByte();
+	groupSpawnAmount = packet.ReadUShort();
+	groupSpawnPacket = new Packet(0x3019);
+}
+
+//_DATA -> Add bytes to temporary packet
+public static void EntityGroupSpawnData(Packet packet)
+{
+	groupSpawnPacket.WriteByteArray(packet.GetBytes());
+}
+
+//_END -> Handle temporary packet
+public static void EntityGroupSpawnEnd(Packet packet)
+{
+	groupSpawnPacket.Lock();
+
+	for (int i = 0; i < groupSpawnAmount; i++)
+	{
+		if (groupSpawnType == 0x01)
+		{
+			//spawn
+			_parseEntity(groupSpawnPacket);
+		}
+		else 
+		{
+			//despawn
+			uint uniqueID = groupSpawnPacket.ReadUInt();
+		}
+	}
+}
+```
