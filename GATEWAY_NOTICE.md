@@ -24,3 +24,6 @@ foreach(notice)
     4   uint    notice.EditDate.Microsecond
 }
 ```
+
+See also:
+* [[OperationType]]
