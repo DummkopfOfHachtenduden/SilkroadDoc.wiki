@@ -15,7 +15,7 @@ Opcode | Direction | Name |
 ### Shards (Server list)
 Opcode | Direction | Name |
 ------ | --------- | ---- |
-[[0x6101]] | C → S | CLIENT_GATEWAY_SHARD_LIST_REQUEST ([[Encrypted|silkroad-security]])
+[[0x6101]] | C → S | CLIENT_GATEWAY_SHARD_LIST_REQUEST ([[Encrypted|silkroad-security]], [[Empty]])
 [[0xA101]] | S → C | SERVER_GATEWAY_SHARD_LIST_RESPONSE
 [[0x6106]] | C → S | CLIENT_GATEWAY_SHARD_LIST_PING_REQUEST
 [[0xA106]] | S → C | SERVER_GATEWAY_SHARD_LIST_PING_RESPONSE
