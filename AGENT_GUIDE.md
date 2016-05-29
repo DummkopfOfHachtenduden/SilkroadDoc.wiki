@@ -18,5 +18,7 @@ else
 }
 ```
 
+***
+
 See also:
 * [[GuideFlag]]
