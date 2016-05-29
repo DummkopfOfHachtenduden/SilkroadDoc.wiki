@@ -15,5 +15,5 @@ public enum LogoutMode : byte
 
 ***
 
-See also (you really should this is interesting as f***):
-* [Silkroad Online – Process Management | Coding upside down](https://florian0.wordpress.com/2016/04/05/silkroad-online-process-management/)
+See also:
+* [[Process]]
