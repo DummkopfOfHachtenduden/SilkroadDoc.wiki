@@ -75,10 +75,10 @@ _Still in progress_
 ### CAS (Customer Advisory Service)
 Opcode | Direction | Name |
 ------ | --------- | ---- |
-[[0x6314|AGENT_CAS#request]] | C → S | CLIENT_AGENT_CAS_ACTION_REQUEST ([[Massive|0x600D]])
-[[0xA314|AGENT_CAS#response]] | C → S | SERVER_AGENT_CAS_ACTION_RESPONSE ([[Massive|0x600D]])
-[[0x6315|AGENT_CAS#request]] | C → S | SERVER_AGENT_CAS_ACTION_REQUEST ([[Massive|0x600D]])
-[[0x6316|AGENT_CAS#response]] | C → S | CLIENT_AGENT_CAS_ACTION_RESPONSE ([[Massive|0x600D]])
+[[0x6314|AGENT_CAS#client-request]] | C → S | CLIENT_AGENT_CAS_ACTION_REQUEST ([[Massive|0x600D]])
+[[0xA314|AGENT_CAS#client-response]] | C → S | SERVER_AGENT_CAS_ACTION_RESPONSE ([[Massive|0x600D]])
+[[0x6315|AGENT_CAS#server-request]] | C → S | SERVER_AGENT_CAS_ACTION_REQUEST ([[Massive|0x600D]])
+[[0x6316|AGENT_CAS#server-response]] | C → S | CLIENT_AGENT_CAS_ACTION_RESPONSE ([[Massive|0x600D]])
 
 ### Character
 _Still in progress_
@@ -92,9 +92,9 @@ Opcode | Direction | Name |
 ### Chat
 Opcode | Direction | Name |
 ------ | --------- | ---- |
-0x7025 | C → S | CLIENT_AGENT_CHAT_REQUEST
-0xB025 | S → C | SERVER_AGENT_CHAT_RESPONSE
-0x3026 | S → C | SERVER_AGENT_CHAT_UPDATE
+[[0x7025|AGENT_CHAT#request]] | C → S | CLIENT_AGENT_CHAT_REQUEST
+[[0xB025|AGENT_CHAT#response]] | S → C | SERVER_AGENT_CHAT_RESPONSE
+[[0x3026|AGENT_CHAT#update]] | S → C | SERVER_AGENT_CHAT_UPDATE
 
 ### Community
 Opcode | Direction | Name |
