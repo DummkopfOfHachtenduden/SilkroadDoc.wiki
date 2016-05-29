@@ -145,4 +145,4 @@ See also:
 * [[CASCategory]]
 * [[CASClientAction]]
 * [[CASServerAction]]
-* [[CasErrorCode]]
+* [[CASErrorCode]]
