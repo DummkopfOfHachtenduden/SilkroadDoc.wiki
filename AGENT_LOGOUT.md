@@ -36,6 +36,8 @@ if(result == 2)
 ```
 
 ## Success
+Sent after the countdown ends and switches client into correct [[Process]] depending on [[LogoutMode]]
+
 `SERVER_AGENT_LOGOUT_SUCCESS = 0x300A`
 ```csharp
 //Empty
