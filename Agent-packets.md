@@ -86,8 +86,8 @@ _Still in progress_
 ### Guide
 Opcode | Direction | Name |
 ------ | --------- | ---- |
-0x70EA | C → S | CLIENT_AGENT_GUIDE_REQUEST
-0xB0EA | S → C | SERVER_AGENT_GUIDE_RESPONSE
+[[0x70EA|AGENT_GUIDE#request]] | C → S | CLIENT_AGENT_GUIDE_REQUEST
+[[0xB0EA|AGENT_GUIDE#response]] | S → C | SERVER_AGENT_GUIDE_RESPONSE
 
 ### Chat
 Opcode | Direction | Name |
