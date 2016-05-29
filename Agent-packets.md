@@ -75,10 +75,10 @@ _Still in progress_
 ### CAS (Customer Advisory Service)
 Opcode | Direction | Name |
 ------ | --------- | ---- |
-0x6314 | C → S | CLIENT_AGENT_CAS_ACTION_REQUEST ([[Massive|0x600D]])
-0xA314 | C → S | SERVER_AGENT_CAS_ACTION_RESPONSE ([[Massive|0x600D]])
-0x6315 | C → S | SERVER_AGENT_CAS_ACTION_REQUEST ([[Massive|0x600D]])
-0x6316 | C → S | CLIENT_AGENT_CAS_ACTION_RESPONSE ([[Massive|0x600D]])
+[[0x6314|AGENT_CAS#request]] | C → S | CLIENT_AGENT_CAS_ACTION_REQUEST ([[Massive|0x600D]])
+[[0xA314|AGENT_CAS#response]] | C → S | SERVER_AGENT_CAS_ACTION_RESPONSE ([[Massive|0x600D]])
+[[0x6315|AGENT_CAS#request]] | C → S | SERVER_AGENT_CAS_ACTION_REQUEST ([[Massive|0x600D]])
+[[0x6316|AGENT_CAS#response]] | C → S | CLIENT_AGENT_CAS_ACTION_RESPONSE ([[Massive|0x600D]])
 
 ### Character
 _Still in progress_
