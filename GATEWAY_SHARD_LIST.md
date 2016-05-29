@@ -1,13 +1,13 @@
 # Request
 `CLIENT_GATEWAY_SHARD_LIST_REQUEST = 0x6101`
-```charp
+```csharp
 //Encrypted
 //Empty
 ```
 
 # Response
 `SERVER_GATEWAY_SHARD_LIST_RESPONSE = 0xA101`
-```charp
+```csharp
 //GlobalOperations
 while(true)
 {
@@ -41,13 +41,23 @@ while(true)
 
 # Ping request
 `CLIENT_GATEWAY_SHARD_LIST_PING_REQUEST = 0x6106`
-```charp
-
+```csharp
+//Encrypted
+//Empty
 ```
 # Ping response
 `CLIENT_GATEWAY_SHARD_LIST_PING_RESPONSE = 0xA106`
-```charp
-
+```csharp
+1   byte    result
+if(result == 0x01)
+{
+    1   byte    OperationType
+    4   uint    TimeStamp
+}
+else
+{
+    1   byte    errorCode
+}
 ```
 
 ***
