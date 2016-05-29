@@ -2,12 +2,12 @@
 public enum LogoutMode : byte
 {
     /// <summary>
-    /// Go to CPSQuit
+    /// Go to Process.CPSQuit
     /// </summary>
     Exit = 1, 
     
     /// <summary>
-    /// Go to CPSRestart
+    /// Go to Process.CPSRestart
     /// </summary>
     Restart = 2,
 }
@@ -15,5 +15,5 @@ public enum LogoutMode : byte
 
 ***
 
-See also:
-* [[CPS]]
+See also (interesting):
+* [[Process]]
