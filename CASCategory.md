@@ -1,5 +1,5 @@
 ```csharp
-public enum CASCategories : byte
+public enum CASCategory : byte
 {
 	UnableToMove = 0,
 	BadMannered = 1,
