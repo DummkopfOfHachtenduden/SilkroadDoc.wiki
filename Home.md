@@ -1,11 +1,11 @@
-## Silkroad Developing Wiki
+## Open Silkroad Developing Wiki
 
-File formats and packets documented by DummkopfOfHachtenduden ([DaxterSoul](http://www.elitepvpers.com/forum/members/1084164-daxtersoul.html)) 
+File formats and packets documented by DummkopfOfHachtenduden ([DaxterSoul](http://www.elitepvpers.com/forum/members/1084164-daxtersoul.html)) or their respective contributors.
 
 All formats and packets analyzed are gathered from Silkroad Online (vSRO 1.88), when using a different version you might experience changes in structures. 
 
 ## Contributing
-If you want to constribute (against all odds in this community) feel free to edit or create new pages. Please **no vandalism**!
+If you want to constribute (against all odds in this community) feel free to edit or create new pages. Please **no vandalism**! 
 
 ## Questions & Discussions
 If you have questions or want to discuss a packet or file format [message me  on elitepvpers](http://www.elitepvpers.com/forum/private.php?do=newpm&u=1084164).     
