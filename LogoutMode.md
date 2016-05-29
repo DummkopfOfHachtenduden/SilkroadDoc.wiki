@@ -16,4 +16,4 @@ public enum LogoutMode : byte
 ***
 
 See also:
-* [[Process]]
+* [[CPS]]
