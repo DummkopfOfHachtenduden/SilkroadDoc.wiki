@@ -1,4 +1,4 @@
-# Client request
+## Client request
 `0x6314 - CLIENT_AGENT_CAS_CLIENT_REQUEST`
 ```csharp
 1   byte    casClientAction
@@ -36,7 +36,7 @@ switch(CASClientAction)
 }
 ```
 
-# Client response
+## Client response
 `0xA314 - SERVER_AGENT_CAS_CLIENT_RESPONSE`
 ```csharp
 1   byte    casClientAction
@@ -79,7 +79,9 @@ else if(result == 0x02)
 }
 ```
 
-# Server request
+***
+
+## Server request
 `0x6315 - SERVER_AGENT_CAS_SERVER_REQUEST`
 ```csharp
 4   uint    messageCount
@@ -136,3 +138,11 @@ foreach(message)
 	1   byte    result
 }
 ```
+
+*** 
+
+See also:
+* [[CASCategory]]
+* [[CASClientAction]]
+* [[CASServerAction]]
+* [[CasErrorCode]]
