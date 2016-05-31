@@ -34,3 +34,4 @@
       - [[Silk|agent-packets#silk]]
       - [[Skill|agent-packets#skill]]
       - [[Stall|agent-packets#stall]]
+      - [[Gacha|agent-packets#gacha-magic-pop]]
