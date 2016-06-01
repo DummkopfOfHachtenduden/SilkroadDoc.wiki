@@ -3,6 +3,7 @@
 `CLIENT_GATEWAY_PATCH_REQUEST = 0x6100`
 
 ```csharp
+//Encrypted
 1   byte    OperationType
 2   ushort  ServiceName.Length
 *   string  ServiceName
@@ -13,6 +14,7 @@
 `SERVER_GATEWAY_PATCH_RESPONSE = 0xA100`
 
 ```csharp
+//Massive
 1	byte	result
 if(result == 0x02)
 {
