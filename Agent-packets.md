@@ -5,7 +5,7 @@ Packets used when communicating with AgentServer (dispatched to GameServer)
 Opcode | Direction | Name |
 ------ | --------- | ---- |
 [[0x6103|AGENT_AUTH#request]] | C → S | CLIENT_AGENT_AUTH_REQUEST ([[Encrypted|silkroad-security]])
-[[0xA103|AGENT_AUTH#response]] | S → C | SERVER_AGENT_AUTH_RESPONSE
+[[0xA103|AGENT_AUTH#response]] | S → C | SERVER_AGENT_AUTH_RESPONSE ([[Encrypted|silkroad-security]])
 
 ### Logout
 Opcode | Direction | Name |
