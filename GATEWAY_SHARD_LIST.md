@@ -15,9 +15,10 @@ while(true)
 	if(!hasEntries)	
 		break;
 	
-	1	byte	operation.ID
+        //srGlobalOperation.ini
+	1	byte	operation.ID 
 	2	ushort	operation.Name.Length
-	*	string	operation.Name
+	*	string	operation.Name 
 }
 
 //Shards
@@ -51,8 +52,8 @@ while(true)
 1   byte    result
 if(result == 0x01)
 {
-    1   byte    OperationType
-    4   uint    TimeStamp
+    1   byte    Operation.ID //srGlobalOperation.ini
+    4   uint    unkUInt0 //timeStamp in weird format?
 }
 else
 {
