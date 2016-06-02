@@ -35,3 +35,4 @@
       - [[Skill|agent-packets#skill]]
       - [[Stall|agent-packets#stall]]
       - [[Gacha|agent-packets#gacha-magic-pop]]
+      - [[FrPVP|agent-packets#frpvp-free-pvp]]
