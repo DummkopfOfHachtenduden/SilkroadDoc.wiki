@@ -53,7 +53,7 @@ while(true)
 if(result == 0x01)
 {
     1   byte    Operation.ID //srGlobalOperation.ini
-    4   uint    unkUInt0 //timeStamp in weird format?
+    4   uint    IPAddress //IPv4
 }
 else
 {
