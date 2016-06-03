@@ -6,3 +6,10 @@ BA 02                   ID      // NodeID or LinkID depending on type.
 04 00 00 00             State   // 4 = Not in Service, 5 = Service
 02                              // connected to last byte in 0x6005?
 ```
+
+```
+[S->C] [5] [0x6005] 
+03 00 
+02 00
+02
+```
