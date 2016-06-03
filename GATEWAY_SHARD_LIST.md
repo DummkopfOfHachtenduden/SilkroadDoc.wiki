@@ -60,8 +60,3 @@ else
     1   byte    errorCode
 }
 ```
-
-***
-
-See also:
-* [[SilkroadTimeStamp]]
