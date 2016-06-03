@@ -33,7 +33,7 @@ while(true)
 	*	string	shard.Name
 	2	ushort	shard.OnlineCount
 	2	ushort	shard.Capacity
-	1	bool	shard.IsChecked
+	1	bool	shard.IsOperating
 	1	byte	shard.Operation.ID	
 }
 ```
