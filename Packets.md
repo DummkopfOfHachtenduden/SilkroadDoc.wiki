@@ -5,11 +5,11 @@ The first 4 bit of the opcode indicates the message type of the packet.
 | ------- | ----- | -------- |
 | 0       | NoDir | 
 | 1       | NoDir | Data
-| 2       | NoDir | 
-| 3       | NoDir | 
+| 2       | NoDir | Global
+| 3       | NoDir | Agent
 | 4       | Req   |
 | 5       | Req   | Handshake
-| 6       | Req   | Local, Gateway
+| 6       | Req   | Global, Gateway
 | 7       | Req   | Agent
 | 8       | Ack   | 
 | 9       | Ack   | Handshake
