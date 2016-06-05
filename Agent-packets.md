@@ -257,9 +257,6 @@ Opcode | Direction | Name |
 0x7501 | C → S | CLIENT_AGENT_GUILD_GP_HISTORY_REQUEST
 0xB501 | S → C | SERVER_AGENT_GUILD_GP_HISTORY_RESPONSE
 
-### Fortress
-_Still in progress_
-
 ### Hotkeys
 _Still in progress_
 
@@ -340,6 +337,16 @@ Opcode | Direction | Name |
 0x70BA | C → S | CLIENT_AGENT_STALL_UPDATE_REQUEST
 0xB0BA | S → C | SERVER_AGENT_STALL_UPDATE_RESPONSE
 0x30BB | S → C | SERVER_AGENT_ENTITY_UPDATE_STALL_NAME
+
+### Siege (Fortress)
+Opcode | Direction | Name |
+------ | --------- | ---- |
+0x705D | C → S | CLIENT_AGENT_SIEGE_RETURN_REQUEST
+0xB05D | S → C | SERVER_AGENT_SIEGE_RETURN_RESPONSE
+0x705E | C → S | CLIENT_AGENT_SIEGE_ACTION_REQUEST
+0xB05E | S → C | SERVER_AGENT_SIEGE_ACTION_RESPONSE
+0x385F | S → C | SERVER_AGENT_SIEGE_UPDATE
+
 
 ### Gacha (Magic Pop)
 Opcode | Direction | Name |
