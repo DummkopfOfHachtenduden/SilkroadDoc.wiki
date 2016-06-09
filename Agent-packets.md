@@ -385,7 +385,7 @@ Opcode | Direction | Name |
 0xB4D4 | S → C | SERVER_AGENT_JOB_EXPORT_DETAIL_RESPONSE
 0x34D5 | S → C | SERVER_AGENT_JOB_UPDATE_SAFETRADE
 
-### FLAGWAR (Capture the Flag)
+### FlagWar (Capture the Flag)
 Opcode | Direction | Name |
 ------ | --------- | ---- |
 0x34B1 | S → C | SERVER_AGENT_FLAGWAR_UPDATE
