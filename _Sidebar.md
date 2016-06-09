@@ -37,4 +37,6 @@
       - [[Stall|agent-packets#stall]]
       - [[Gacha|agent-packets#gacha-magic-pop]]
       - [[FrPVP|agent-packets#frpvp-free-pvp]]
-      - [[Job|Agent-packets#job]]
+      - [[Job|agent-packets#job]]
+      - [[CTF|agent-packets#ctf-capture-the-flag]]
+      - [[BArena|agent-packets#barena-battle-arena]]
