@@ -384,3 +384,15 @@ Opcode | Direction | Name |
 0x74D4 | C → S | CLIENT_AGENT_JOB_EXPORT_DETAIL_REQUEST
 0xB4D4 | S → C | SERVER_AGENT_JOB_EXPORT_DETAIL_RESPONSE
 0x34D5 | S → C | SERVER_AGENT_JOB_UPDATE_SAFETRADE
+
+### FLAGWAR (Capture the Flag)
+Opcode | Direction | Name |
+------ | --------- | ---- |
+0x34B1 | S → C | SERVER_AGENT_FLAGWAR_UPDATE
+0x74B2 | C → S | CLIENT_AGENT_FLAGWAR_REQUEST
+
+### BArena (Battle Arena)
+Opcode | Direction | Name |
+------ | --------- | ---- |
+0x34D2 | S → C | SERVER_AGENT_BARENA_OPERATION
+0x74D3 | C → S | CLIENT_AGENT_BARENA_REQUEST
