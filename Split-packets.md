@@ -22,14 +22,14 @@ Opcode | Direction | Name |
 Opcode | Direction | Name |
 ------ | --------- | ---- |
 0x3253 | S → C | SERVER_AGENT_GUILD_STORAGE_BEGIN
-0x3254 | S → C | SERVER_AGENT_GUILD_STORAGE_DATA
-0x3255 | S → C | SERVER_AGENT_GUILD_STORAGE_END
+0x3255 | S → C | SERVER_AGENT_GUILD_STORAGE_DATA
+0x3254 | S → C | SERVER_AGENT_GUILD_STORAGE_END
 
 Opcode | Direction | Name |
 ------ | --------- | ---- |
 0x3047 | S → C | SERVER_AGENT_INVENTORY_STORAGE_BEGIN
-0x3048 | S → C | SERVER_AGENT_INVENTORY_STORAGE_DATA
-0x3049 | S → C | SERVER_AGENT_INVENTORY_STORAGE_END
+0x3049 | S → C | SERVER_AGENT_INVENTORY_STORAGE_DATA
+0x3048 | S → C | SERVER_AGENT_INVENTORY_STORAGE_END
 
 The simplest strategy to parse these packets is to create a new temporary packet on `_BEGIN` add the bytes from the `_DATA` packet to it and handle it upon `_END`
 
