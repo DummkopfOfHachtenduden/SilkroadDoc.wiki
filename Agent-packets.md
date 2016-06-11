@@ -21,7 +21,6 @@ Opcode | Direction | Name |
 ------ | --------- | ---- |
 [[0x3020|AGENT_ENVIRONMENT#celestial-position]] | S → C | SERVER_AGENT_ENVIRONMENT_CELESTIAL_POSITION
 [[0x3027|AGENT_ENVIRONMENT#celestial-update]] | S → C | SERVER_AGENT_ENVIRONMENT_CELESTIAL_UPDATE
-[[0x750E|AGENT_ENVIRONMENT#weather-request]] | C → S | CLIENT_AGENT_ENVIRONMENT_WEATHER_REQUEST ([[Empty]])
 [[0x3809|AGENT_ENVIRONMENT#weather-update]] | S → C | SERVER_AGENT_ENVIRONMENT_WEATHER_UPDATE
 
 ### Character selection
