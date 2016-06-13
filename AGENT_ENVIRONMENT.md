@@ -16,12 +16,6 @@
 ```
 ***
 
-## Weather request
-`0x750E - CLIENT_AGENT_ENVIRONMENT_WEATHER_REQUEST`
-```csharp
-//Empty
-```
-
 ## Weather update
 `0x3809 - SERVER_AGENT_ENVIRONMENT_WEATHER_UPDATE`
 ```csharp
