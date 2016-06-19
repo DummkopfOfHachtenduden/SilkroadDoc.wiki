@@ -22,9 +22,9 @@ MapMesh (*.m)                | [[JMXVMAPM1000|JMXVMAPM1000]]    | **Complete** |
 MapTexture (*.t)             | [[JMXVMAPT1001|JMXVMAPT1001]]    | **Complete** | _Debug_
 MapProject (*.mfo)     | [[JMXVMFO 1000|JMXVMFO-1000]]    | **Complete** | **100%**
 MapEnvironment (*.ifo)      | [[JMXVENVI1003|JMXVENVI1003]]    | **Complete** | _Debug_
-MapObjectIndex (*.ifo)      | [[JMXVOBJI1000|JMXVOBJI1000]]    | **Complete** | **100%**
-MapObjectExtensions (*.ifo) | [[JMXVOBJI1000|JMXVOBJI1000]]    | **Complete** | **100%**
-MapObjectStrings (*.ifo)     | [[JMXVOBJI1000|JMXVOBJI1000]]    | **Complete** | **100%**
+MapObjectIndex (*.ifo)      | [[JMXVOBJI1000|JMXVOBJI1000#objectifo]]    | **Complete** | **100%**
+MapObjectStrings (*.ifo)     | [[JMXVOBJI1000|JMXVOBJI1000#objectstringifo]]    | **Complete** | **100%**
+MapObjectExtensions (*.ifo) | [[JMXVOBJI1000|JMXVOBJI1000#objextifo]]    | **Complete** | **100%**
 Map2DTileIndex (*.ifo)       | [[JMXV2DTI1001|JMXV2DTI1001]]    | **Complete** | **100%**
 Skeleton (*.bsk)             | [[JMXVBSK 0101|JMXVBSK-0101]]    | **Complete** | _Debug_
 Animation (*.ban)            | [[JMXVBAN 0102|JMXVBAN-0102]]    | **Complete** | _Debug_
