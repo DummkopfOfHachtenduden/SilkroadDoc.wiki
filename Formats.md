@@ -20,16 +20,17 @@ Texture (*.ddj)              | [[JMXVDDJ 1000|JMXVDDJ-1000]]    | **Complete** |
 MapObject (*.o2)             | [[JMXVMAPO1001|JMXVMAPO1001]]    | **Complete** | _Debug_
 MapMesh (*.m)                | [[JMXVMAPM1000|JMXVMAPM1000]]    | **Complete** | _Debug_
 MapTexture (*.t)             | [[JMXVMAPT1001|JMXVMAPT1001]]    | **Complete** | _Debug_
-Map Project Info (*.mfo)     | [[JMXVMFO 1000|JMXVMFO-1000]]    | **Complete** | **100%**
-Map Info Files (*.ifo)       | [[JMXVENVI1003|JMXVENVI1003]]    | **Complete** | _Debug_
-Map Info Files (*.ifo)       | [[JMXVOBJI1000|JMXVOBJI1000]]    | **Complete** | **100%**
-Map Info Files (*.ifo)       | [[JMXVOBJL1000|JMXVOBJL1000]]    | **Complete** | **100%**
-Map Info Files (*.ifo)       | [[JMXV2DTI1001|JMXV2DTI1001]]    | **Complete** | **100%**
+MapProject (*.mfo)     | [[JMXVMFO 1000|JMXVMFO-1000]]    | **Complete** | **100%**
+MapEnvironment (*.ifo)      | [[JMXVENVI1003|JMXVENVI1003]]    | **Complete** | _Debug_
+MapObjectIndex (*.ifo)      | [[JMXVOBJI1000|JMXVOBJI1000]]    | **Complete** | **100%**
+MapObjectExtensions (*.ifo) | [[JMXVOBJI1000|JMXVOBJI1000]]    | **Complete** | **100%**
+MapObjectStrings (*.ifo)     | [[JMXVOBJI1000|JMXVOBJI1000]]    | **Complete** | **100%**
+Map2DTileIndex (*.ifo)       | [[JMXV2DTI1001|JMXV2DTI1001]]    | **Complete** | **100%**
 Skeleton (*.bsk)             | [[JMXVBSK 0101|JMXVBSK-0101]]    | **Complete** | _Debug_
 Animation (*.ban)            | [[JMXVBAN 0102|JMXVBAN-0102]]    | **Complete** | _Debug_
 Particle (*.efp)             | [[JMXVEFF 0011|JMXVEFF-0011]]    | Incomplete   | 5%
 AI_NAVIGATION (*.dat)   | [[AINavData|AINavData]]          | Incomplete   | 50%
-Silkroad Version (SV.T)      | [[SV.T|SVT]]                     | **Complete** | **100%**
+SilkroadVersion (SV.T)      | [[SV.T|SVT]]                     | **Complete** | **100%**
 NewInterface (*.2dt)         | [[CNIF|NewInterface]]            | **Complete** | _Debug_
 
 ## Obsolete formats
