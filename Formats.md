@@ -30,8 +30,10 @@ Skeleton (*.bsk)             | [[JMXVBSK 0101|JMXVBSK-0101]]    | **Complete** |
 Animation (*.ban)            | [[JMXVBAN 0102|JMXVBAN-0102]]    | **Complete** | _Debug_
 Particle (*.efp)             | [[JMXVEFF 0011|JMXVEFF-0011]]    | Incomplete   | 5%
 AI_NAVIGATION (*.dat)   | [[AINavData|AINavData]]          | Incomplete   | 50%
-SilkroadVersion (SV.T)      | [[SV.T|SVT]]                     | **Complete** | **100%**
 NewInterface (*.2dt)         | [[CNIF|NewInterface]]            | **Complete** | _Debug_
+SilkroadVersion (SV.T)      | [[SV.T|SVT]]                     | **Complete** | **100%**
+gmwpfort (*.dat) | [[gmwpfort]] | **Complete** | **99%**
+SRChattingBlockingList (*.dat) | [[SRChattingBlockingList]] | **Complete** | **100%**
 
 ## Obsolete formats
 The following table contains file formats I found being obsolete. The open beta client might still use some of these formats.
