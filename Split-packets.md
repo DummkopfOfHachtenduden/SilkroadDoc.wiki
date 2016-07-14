@@ -31,7 +31,7 @@ Opcode | Direction | Name |
 0x3049 | S → C | SERVER_AGENT_INVENTORY_STORAGE_DATA
 0x3048 | S → C | SERVER_AGENT_INVENTORY_STORAGE_END
 
-The simplest strategy to parse these packets is to create a new temporary packet on `_BEGIN` add the bytes from the `_DATA` packet to it and handle it upon `_END`
+The simplest strategy to parse these packets is to create a new temporary packet on `_BEGIN` add the bytes from the `_DATA` packet (there can be multiple) to it and handle it upon `_END`
 
 Example:
 ```csharp
