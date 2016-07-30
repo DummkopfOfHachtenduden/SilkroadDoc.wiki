@@ -1,15 +1,73 @@
-```
-[S->C] [10] [0x2005] 
-01 00                   Type    // 01 00 = NodeState, 02 00 = LinkState
-01                              // count of nodes changing?
-BA 02                   ID      // NodeID or LinkID depending on type.
-04 00 00 00             State   // 4 = Not in Service, 5 = Service
-02                              // connected to last byte in 0x6005?
+`0x2005 - SERVER_GLOBAL_UPDATE_STATE`
+```csharp
+1	byte	updateFlag
+if(updateFype.HasFlag(ServerUpdateFlag.ServerBody))
+{
+	1	byte	unkByte0	//0
+	while(true)
+	{
+		1	byte	hasEntry	//1 = entry, 2 = break
+		if(hasEntry == 2)
+			break;
+		
+		2	ushort	serverBody.ID
+		4	uint	serverBody.State
+	}
+}
+
+if(updateFype.HasFlag(ServerUpdateFlag.ServerCord))
+{
+	1	byte	unkByte0	//0
+	while(true)
+	{
+		1	byte	hasEntry	//1 = entry, 2 = break
+		if(hasEntry == 2)
+			break;
+		
+		4	uint	serverCord.ID
+		4	uint	serverCord.State
+	}
+}
 ```
 
+***
+
+`0x6005 - SERVER_GLOBAL_STATE_REQUEST??`
+```csharp
+1	byte	updateFlag
+if(updateFype.HasFlag(ServerUpdateFlag.ServerBody))
+{
+	1	byte	unkByte0	//0
+	while(true)
+	{
+		1	byte	hasEntry	//1 = entry, 2 = break
+		if(hasEntry == 2)
+			break;
+		
+		2	ushort	serverBody.ID
+	}
+}
+
+if(updateFype.HasFlag(ServerUpdateFlag.ServerCord))
+{
+	1	byte	unkByte0	//0
+	while(true)
+	{
+		1	byte	hasEntry	//1 = entry, 2 = break
+		if(hasEntry == 2)
+			break;
+		
+		4	uint	serverCord.ID
+	}
+}
 ```
-[S->C] [5] [0x6005] 
-03 00 
-02 00
-02
+
+
+```csharp
+[Flags]
+public enum	ServerUpdateFlag : byte
+{
+	ServerBody = 1,
+	ServerCord = 2,
+}
 ```
