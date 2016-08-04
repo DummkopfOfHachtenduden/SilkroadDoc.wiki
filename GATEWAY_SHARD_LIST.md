@@ -52,8 +52,8 @@ while(true)
 1   byte    result
 if(result == 0x01)
 {
-    1   byte    FarmID
-    4   uint    IPAddress //IPv4
+    1   byte    OperationID
+    4   uint    unkUInt0
 }
 else
 {
