@@ -1,7 +1,7 @@
 [Credits to "The other place" for is initial release.](http://said.thathat.net/2009/07/silkroad-maps-smviewer-project.html)
 
 ```csharp
-12  char[]  Header      //JMXVMAPM1001
+12  char[]  Header      //JMXVMAPO1001
 for (int i = 0; i < 144; i++) //2.5f
 {
 	2	ushort	group.entryCount
