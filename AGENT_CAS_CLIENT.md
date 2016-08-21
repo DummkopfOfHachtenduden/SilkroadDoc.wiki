@@ -1,4 +1,4 @@
-## Client request
+### REQUEST
 `0x6314 - CLIENT_AGENT_CAS_CLIENT_REQUEST`
 ```csharp
 1   byte    casClientAction
@@ -36,7 +36,7 @@ switch(CASClientAction)
 }
 ```
 
-## Client response
+### RESPONSE
 `0xA314 - SERVER_AGENT_CAS_CLIENT_RESPONSE`
 ```csharp
 1   byte    casClientAction
