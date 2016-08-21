@@ -4,3 +4,7 @@ Sent after the countdown ends and switches client into correct [[Process]] depen
 ```csharp
 //Empty
 ```
+
+See also:
+* [[LogoutMode]]
+* [[LogoutErrorCode]]
