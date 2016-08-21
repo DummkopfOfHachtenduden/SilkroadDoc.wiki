@@ -9,7 +9,7 @@ foreach(item)
 }
 ```
 
-### RESPOSNE
+### RESPONSE
 
 `0xB50B - SERVER_AGENT_CONSIGNMENT_SETTLE_RESPONSE`
 ```csharp
