@@ -1,0 +1,4 @@
+`0x3086 - SERVER_AGENT_EXCHANGE_CONFIRMED`
+```csharp
+//Empty
+```
