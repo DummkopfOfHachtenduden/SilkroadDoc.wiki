@@ -5,6 +5,8 @@ Sent after the countdown ends and switches client into correct [[Process]] depen
 //Empty
 ```
 
+***
+
 See also:
 * [[LogoutMode]]
 * [[LogoutErrorCode]]
