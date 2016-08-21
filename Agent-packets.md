@@ -57,18 +57,6 @@ C → S  | S → C  | Name |
 
 ***
 
-### TAP (Temple Area Points)
-
-* [[TAPEntryType]]
-
-C → S  | S → C  | Name |
-:-----:|:------:| ---- |
-0x74DF | 0xB4DF | [[AGENT_TAP_INFO]]
-0x74E0 | 0xB4E0 | [[AGENT_TAP_UPDATE]]
-- | 0x34E1 | [[AGENT_TAP_ICON]]
-
-***
-
 ### Authentication
 
 * [[AuthenticationErrorCode]]
@@ -615,6 +603,20 @@ C → S  | S → C  | Name |
 - | 0x30B9 | [[AGENT_STALL_ENTITY_DESTROY]]
 0x70BA | 0xB0BA | [[AGENT_STALL_UPDATE]]
 - | 0x30BB | [[AGENT_STALL_ENTITY_NAME]]
+
+***
+
+### TAP (Temple Area Points)
+
+* [[TAPEntryType]]
+
+C → S  | S → C  | Name |
+:-----:|:------:| ---- |
+0x74DF | 0xB4DF | [[AGENT_TAP_INFO]]
+0x74E0 | 0xB4E0 | [[AGENT_TAP_UPDATE]]
+- | 0x34E1 | [[AGENT_TAP_ICON]]
+
+***
 
 ### Teleport
 
