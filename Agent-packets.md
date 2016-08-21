@@ -319,6 +319,7 @@ C → S  | S → C  | Name |
 ### Guide
 
 * [[GuideFlag]]
+* [[GuideErrorCode]]
 
 C → S  | S → C  | Name |
 :-----:|:------:| ---- |
