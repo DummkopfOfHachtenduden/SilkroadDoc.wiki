@@ -1,8 +1,10 @@
+### REQUEST
 `0x750E - CLIENT_AGENT_CONSIGNMENT_LIST_REQUEST`
 ```csharp
 //Empty
 ```
 
+### RESPONSE
 `0xB50E - CLIENT_AGENT_CONSIGNMENT_LIST_RESPONSE`
 ```csharp
 1   byte    result
