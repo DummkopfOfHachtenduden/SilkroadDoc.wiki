@@ -6,3 +6,7 @@ if(result == 2)
     2   ushort  errorCode
 }
 ```
+
+See also:
+* [[LogoutMode]]
+* [[LogoutErrorCode]]
