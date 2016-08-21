@@ -24,4 +24,4 @@ if(result == 0x02)
 ***
 
 See also:
-* [[AuthErrorCode]]
+* [[AuthenticationErrorCode]]
