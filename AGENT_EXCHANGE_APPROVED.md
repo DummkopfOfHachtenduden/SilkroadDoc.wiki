@@ -1,0 +1,4 @@
+`0x3087 - SERVER_AGENT_EXCHANGE_APPROVED`
+```csharp
+//Empty
+```
