@@ -107,7 +107,7 @@ C → S  | S → C  | Name |
 
 C → S  | S → C  | Name |
 :-----:|:------:| ---- |
-0x6314 | 0xA314 | [[AGENT_CAS]]
+0x6314 | 0xA314 | [[AGENT_CAS_CLIENT]]
 - | 0x6315 | [[AGENT_CAS_SERVER_REQUEST]]
 0x6316 | - | [[AGENT_CAS_SERVER_RESPONSE]]
 
