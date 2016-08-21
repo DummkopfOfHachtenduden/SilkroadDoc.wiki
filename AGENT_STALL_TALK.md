@@ -5,7 +5,7 @@
 4   uint    UniqueID
 ```
 
-### RESPOSNE
+### RESPONSE
 
 `0xB0B3 - SERVER_AGENT_STALL_TALK_RESPONSE`
 ```csharp
