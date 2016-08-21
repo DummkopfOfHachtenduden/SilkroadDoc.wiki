@@ -1,4 +1,4 @@
-## Request
+### REQUEST
 `CLIENT_AGENT_AUTH_REQUEST = 0x6103`
 ```csharp
 //Encrypted
@@ -7,11 +7,11 @@
 *   string  Username
 2   ushort  Password.Length
 *   string  Password
-1   byte    OperationType
+1   byte    Content.ID
 6   byte[]  MAC-Address
 ```
 
-## Response
+### RESPONSE
 `SERVER_AGENT_AUTH_RESPONSE = 0xA103`
 ```csharp
 1   byte    result
