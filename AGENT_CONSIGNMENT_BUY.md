@@ -8,7 +8,7 @@
 4   uint    item.RefItemID
 ```
 
-### RESPOSNE
+### RESPONSE
 
 `0xB50A - SERVER_AGENT_CONSIGNMENT_BUY_RESPONSE`
 ```csharp
