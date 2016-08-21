@@ -6,7 +6,7 @@
 *   byte[]  Slots
 ```
 
-### RESPOSNE
+### RESPONSE
 
 `0xB157 - SERVER_AGENT_ALCHEMY_DISMANTLE_RESPONSE`
 ```csharp
