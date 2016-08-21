@@ -9,7 +9,7 @@
 2   ushort  unkUShort0
 ```
 
-### RESPOSNE
+### RESPONSE
 
 `0xB50C - SERVER_AGENT_CONSIGNMENT_SEARCH_RESPONSE`
 ```csharp
