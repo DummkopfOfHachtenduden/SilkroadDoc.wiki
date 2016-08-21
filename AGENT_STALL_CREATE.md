@@ -6,7 +6,7 @@
 *   string  Stall.Name
 ```
 
-### RESPOSNE
+### RESPONSE
 
 `0xB0B1 - SERVER_AGENT_STALL_CREATE_RESPONSE`
 ```csharp
