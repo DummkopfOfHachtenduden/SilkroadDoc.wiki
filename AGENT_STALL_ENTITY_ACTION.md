@@ -28,5 +28,5 @@ else if(stallAction == StallAction.Buy)
 *** 
 
 See also:
-* [[StallUpdateType]]
+* [[StallAction]]
 * [[genericItemData]]
