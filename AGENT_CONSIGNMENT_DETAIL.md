@@ -30,4 +30,5 @@ else if(result == 2)
 
 See also:
 * [[ConsignmentDetailType]]
+* [[ConsignmentErrorCode]]
 * [[genericItemData]]
