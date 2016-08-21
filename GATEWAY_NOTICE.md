@@ -1,7 +1,7 @@
 ## Request
 `CLIENT_GATEWAY_NOTICE_REQUEST = 0x6104`
 ```csharp
-1   byte    OperationType
+1   byte    Content.ID
 ```
 
 ## Response
@@ -28,4 +28,4 @@ foreach(notice)
 ***
 
 See also:
-* [[OperationType]]
+* [[ContentID]]
