@@ -8,33 +8,32 @@
 # Response
 `SERVER_GATEWAY_SHARD_LIST_RESPONSE = 0xA101`
 ```csharp
-//GlobalOperations
+//Farm
 while(true)
 {
-	1	bool	hasEntries
-	if(!hasEntries)	
-		break;
-	
-        //srGlobalOperation.ini
-	1	byte	operation.ID 
-	2	ushort	operation.Name.Length
-	*	string	operation.Name 
+    1   bool    hasEntries
+    if(!hasEntries) 
+        break;
+
+    1   byte    farm.ID 
+    2   ushort  farm.Name.Length
+    *   string  farm.Name 
 }
 
 //Shards
 while(true)
 {
-	1	bool	hasEntries
-	if(!hasEntries)	
-		break;
-	
-	2	ushort	shard.ID
-	2	ushort	shard.Name.Length
-	*	string	shard.Name
-	2	ushort	shard.OnlineCount
-	2	ushort	shard.Capacity
-	1	bool	shard.IsOperating
-	1	byte	shard.Operation.ID	
+    1   bool    hasEntries
+    if(!hasEntries) 
+        break;
+
+    2   ushort  shard.ID
+    2   ushort  shard.Name.Length
+    *   string  shard.Name
+    2   ushort  shard.OnlineCount
+    2   ushort  shard.Capacity
+    1   bool    shard.IsOperating
+    1   byte    shard.FarmID
 }
 ```
 
@@ -52,8 +51,8 @@ while(true)
 1   byte    result
 if(result == 0x01)
 {
-    1   byte    OperationID
-    4   uint    unkUInt0
+    1   byte    Farm.ID
+    4   uint    IPAddress //IPv4
 }
 else
 {
