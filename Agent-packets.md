@@ -549,7 +549,7 @@ C → S  | S → C  | Name |
 * [[SiegePeriod]]
 * [[SiegeRequestType]]
 * [[SiegeReturnErrorCode]]
-* [[SiegeRScheduleDayOfWeek]]
+* [[SiegeScheduleDayOfWeek]]
 * [[SiegeStructState]]
 * [[SiegeStructUpgradeIndex]]
 * [[SiegeUpdate]]
