@@ -5,7 +5,7 @@
 //Empty
 ```
 
-### RESPOSNE
+### RESPONSE
 
 `0xB0B2 - SERVER_AGENT_STALL_DESTROY_RESPONSE`
 ```csharp
