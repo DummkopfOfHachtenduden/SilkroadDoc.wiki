@@ -1,10 +1,10 @@
-## Request
+### REQUEST
 `0x70EA - CLIENT_AGENT_GUIDE_REQUEST`
 ```csharp
 8   ulong   GuideFlag
 ```
 
-## Response
+### RESPONSE
 `0xB0EA - SERVER_AGENT_GUIDE_RESPONSE`
 ```csharp
 1   byte    result
@@ -22,3 +22,4 @@ else
 
 See also:
 * [[GuideFlag]]
+* [[GuideErrorCode]]
