@@ -136,8 +136,8 @@ C → S  | S → C  | Name |
 
 ### Chat
 
-* ChatType
-* ChatErrorCode
+* [[ChatType]]
+* [[ChatErrorCode]]
 
 C → S  | S → C  | Name |
 :-----:|:------:| ---- |
