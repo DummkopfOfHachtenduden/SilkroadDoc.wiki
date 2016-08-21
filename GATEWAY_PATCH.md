@@ -4,9 +4,9 @@
 
 ```csharp
 //Encrypted
-1   byte    OperationType
-2   ushort  ServiceName.Length
-*   string  ServiceName
+1   byte    Conent.ID
+2   ushort  Module.Name.Length
+*   string  Module.Name
 4   uint    Version
 ```
 
@@ -48,4 +48,3 @@ if(result == 0x02)
 
 See also:
 * [[PatchErrorCodes]]
-* [[OperationType]]
