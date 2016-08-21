@@ -1,7 +1,7 @@
 ### REQUEST
 ```csharp
 4	uint	NPC.UniqueID
-4	uint	donatedGP
+4	uint	GP
 ```
 
 ### RESPONSE
