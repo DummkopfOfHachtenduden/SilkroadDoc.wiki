@@ -34,7 +34,8 @@ NewInterface (*.2dt)         | [[CNIF|NewInterface]]            | **Complete** |
 SilkroadVersion (SV.T)      | [[SV.T|SVT]]                     | **Complete** | **100%**
 gmwpfort (*.dat) | [[gmwpfort]] | **Complete** | **99%**
 SRChattingBlockingList (*.dat) | [[SRChattingBlockingList]] | **Complete** | **100%**
-DIVISIONINFO (.txt) | [[DivisionInfo]] | **Complete** | **100%**
+DIVISIONINFO (*.txt) | [[DivisionInfo]] | **Complete** | **100%**
+GATEPORT (*.txt) | [[Gateport]] | **Complete** | **100%**
 
 ## Obsolete formats
 The following table contains file formats I found being obsolete. The open beta client might still use some of these formats.
