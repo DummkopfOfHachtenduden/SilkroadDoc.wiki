@@ -60,7 +60,6 @@ for (int boneIndex = 0; boneIndex < boneCount; boneIndex++)
 
 [Credits to theonly112 for is initial release.](http://www.elitepvpers.com/forum/sro-coding-corner/1992824-wip-silkroad-file-formats-bsr-bms-bmt-bsk-ban.html)
 
-Sample Skeleton visualized by theonly112:
-![Sample Skeleton visualized by theonly112](http://i49.tinypic.com/15x2zp1.jpg)
-Source:
-http://forum.ragezone.com/f721/wip-silkroad-file-formats-bsr-860286/#post7128382
+![ChinamanSkeleton](http://i.imgur.com/WMFbVfdl.png)
+![ChinamanSkeletonHand](http://i.imgur.com/DaOyqpgl.png)
+![RocSkeletonBlended](http://i.imgur.com/ggXclA7l.png)
