@@ -315,7 +315,7 @@ C → S  | S → C  | Name |
 
 ***
 
-### Guilde
+### Guild
 
 * [[CrestUpdateType]]
 * [[GuildErrorCode]]
