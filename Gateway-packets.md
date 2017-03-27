@@ -3,9 +3,8 @@ Packets used when communicating with GatewayServer
 ### Patch
  Opcode | Direction | Name |
 ------ | --------- | ---- |
-[[0x6100|GATEWAY_PATCH#request]] | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([[Massive|0x600D]])
-[[0xA100|GATEWAY_PATCH#response]] | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([[Encrypted|silkroad-security]])
-
+[[0x6100|GATEWAY_PATCH#request]] | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([[Encrypted|silkroad-security]])
+[[0xA100|GATEWAY_PATCH#response]] | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([[Massive|0x600D]])
 ### Notice (News)
 Opcode | Direction | Name |
 ------ | --------- | ---- |
