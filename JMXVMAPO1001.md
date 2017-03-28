@@ -11,10 +11,10 @@ for (int i = 0; i < 144; i++) //2.5f
 		4	float	entry.X
 		4	float	entry.Y
 		4	float	entry.Z
-		2	ushort	entry.unkUShort0
+		2	ushort	entry.Visibility //0xFFFF visible
 		4	float	entry.Theta
 		4	uint	entry.UniqueID
-		2	ushort	entry.unkUShort1	
+		2	ushort	entry.Scale
 		2	ushort	entry.RegionID			
 	}
 }
