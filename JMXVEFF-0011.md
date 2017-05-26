@@ -36,6 +36,9 @@ BlendScaleGraph:
         4   float   point.ScaleZ
     }
 
+Program:
+    4   uint    unkInt0
+
 SetGraphDiffuse:
     1   byte    unkByte0
     1   byte    unkByte1
@@ -51,6 +54,14 @@ SetGraphDiffuse:
             1   byte    point.A
     }
     
+SetGraphRandomScale:
+    1   byte    unkByte0
+    1   byte    unkByte1
+    4   float   graphStart
+    4   float   graphEnd
+    4   float   graphUnkFloat0
+    4   uint    unkInt0
+    
 SetGraphScale:
     1   byte    unkByte0
     1   byte    unkByte1
@@ -64,6 +75,16 @@ SetGraphScale:
         4   float point.ScaleY
         4   float point.ScaleZ
     }
+     
+SetSpherePos:
+    1   byte    unkByte0
+    1   byte    unkByte1
+    4   float   graphStart
+    4   float   graphEnd
+    4   float   graphUnkFloat0
+    4   float   graphUnkFloat1
+    4   float   graphUnkFloat2
+    4   float   graphUnkFloat3
     
 SetConeVel:
     1   byte    unkByte0
