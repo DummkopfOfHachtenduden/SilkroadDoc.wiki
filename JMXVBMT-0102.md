@@ -16,5 +16,10 @@ for(int i = 0; i < entryCount; i++)
     4   float   entry.unkFloat17                //1.0 in all files
     2   ushort  entry.unkUShort0                //0, 24 or 2080
     1   bool    entry.IsNotWithinSameDirectory  //indicates whether or not the DiffuseMap is within the same directory as the material set.
+    if(entry.unkUInt1 == 9029)
+    {
+        4   uint    entry.NormalMap.Length
+        *   string  entry.NormalMap
+    }
 }
 ```
