@@ -42,11 +42,11 @@ The following table contains file formats I found being obsolete. The open beta 
 
 File extension               | Header                           | Structure    | Status 
 ---------------------------- | -------------------------------- | -----------  | ---------- 
-~~Resource (*.bsr)~~         | ~~[[JMXVRES 0107]]|[[JMXVRES-0107]]~~    | ~~Obsolete~~| ~~Obsolete~~
-~~Resource (*.bsr)~~         | ~~[[JMXVRES 0108]]|[[JMXVRES-0108]]~~    | ~~Obsolete~~| ~~Obsolete~~
-~~Mesh (*.bms)~~             | ~~[[JMXVBMS 0109]]|[[JMXVBMS-0109]]~~    | ~~Obsolete~~ | ~~Obsolete~~
-~~MapObject (*.o)~~          | ~~[[JMXVMAPO1000]]|[[JMXVMAPO1000]]~~    | ~~Obsolete~~| ~~Obsolete~~
-~~Map Info Files (*.ifo)~~   | ~~[[JMXVCAMR1002]]|[[JMXVCAMR1002]]~~    | ~~Obsolete~~| ~~Obsolete~~
-~~Animation (*.ban)~~        | ~~[[BAN]]|[[BAN]]~~                      | ~~Obsolete~~| ~~Obsolete~~
-~~Animation (*.ban)~~        | ~~[[JMXVBAN 0101]]|[[JMXVBAN-0101]]~~    | ~~Obsolete~~ | ~~Obsolete~~
-~~Particle (*.efp)~~        | ~~[[JMXVEFF 0010]]|[[JMXVEFF 0010]]~~    | ~~Obsolete~~ | ~~Obsolete~~
+~~Resource (*.bsr)~~         | [[JMXVRES 0107]]|[[JMXVRES-0107]]    | ~~Obsolete~~| ~~Obsolete~~
+~~Resource (*.bsr)~~         | [[JMXVRES 0108]]|[[JMXVRES-0108]]    | ~~Obsolete~~| ~~Obsolete~~
+~~Mesh (*.bms)~~             | [[JMXVBMS 0109]]|[[JMXVBMS-0109]]    | ~~Obsolete~~ | ~~Obsolete~~
+~~MapObject (*.o)~~          | [[JMXVMAPO1000]]|[[JMXVMAPO1000]]    | ~~Obsolete~~| ~~Obsolete~~
+~~Map Info Files (*.ifo)~~   | [[JMXVCAMR1002]]|[[JMXVCAMR1002]]    | ~~Obsolete~~| ~~Obsolete~~
+~~Animation (*.ban)~~        | [[BAN]]|[[BAN]]                      | ~~Obsolete~~| ~~Obsolete~~
+~~Animation (*.ban)~~        | [[JMXVBAN 0101]]|[[JMXVBAN-0101]]    | ~~Obsolete~~ | ~~Obsolete~~
+~~Particle (*.efp)~~        | [[JMXVEFF 0010]]|[[JMXVEFF 0010]]    | ~~Obsolete~~ | ~~Obsolete~~
