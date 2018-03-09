@@ -148,5 +148,7 @@ for (int i = 0; i < effectGroupCount; i++)
    4   uint    effectGroup.unkUInt1
    4   uint    effectGroup.unkUInt2
 }
+//can be continued in different bsr files.
+// sound effect etc..
 //EOF
 ```
