@@ -37,6 +37,13 @@ SRChattingBlockingList (*.dat) | [[SRChattingBlockingList]] | **Complete** | **1
 DIVISIONINFO (*.txt) | [[DivisionInfo]] | **Complete** | **100%**
 GATEPORT (*.txt) | [[Gateport]] | **Complete** | **100%**
 
+## Current formats(C#)
+The following table contains all formats c# and their specific version currently used.
+
+File extension               | Header                           | Structure    | Status 
+---------------------------- | -------------------------------- | -----------  | ---------- 
+Resource (*.bsr)             | [[JMXVRES 0109 C#]]|[[JMXVRES-0109---C%23]]    | Incomplete   | 90%
+
 ## Obsolete formats
 The following table contains file formats I found being obsolete. The open beta client might still use some of these formats.
 
