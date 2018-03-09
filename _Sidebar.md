@@ -2,6 +2,7 @@
 - [[Formats|formats]]
    - [[Format relations|formats#format-relations]]
    - [[Current formats|formats#current-formats]]
+   - [[Current formats(C#)|formats#current-formats-c-sharp]]
    - [[Obsolete formats|formats#obsolete-formats]]
 - [[Packets]]
    - [[Global packets|global-packets]]
