@@ -119,7 +119,34 @@ for (int i = 0; i < animationGroupCount; i++)
     }
 }
 
-//pointer.SoundEffect
-//8 bytes remaining
+//pointer.Effect
+4   uint    effect.unkUInt0
+4   uint    effect.unkUInt1
+4   uint    effect.unkUInt2
+4   uint    EffectName.Length
+*   string  EffectName
+2   ushort  effect.unkUShort0
+4   uint    effect.unkUInt3
+2   ushort  effect.unkUShort1
+4   uint    effect.unkUInt4
+4   uint    effect.unkUInt5
+4   uint    effect.unkUInt6
+4   uint    effect.unkUInt7
+4   uint    effect.unkUInt8
+4   uint    effect.unkUInt9
+4   uint    effect.unkUInt10
+4   uint    effectGroupCount
+for (int i = 0; i < effectGroupCount; i++)
+{
+   4   uint    enable
+   4   uint    Path.Length
+   *   string  Path
+   4   uint    effectGroup.unkUInt0
+   4   float   X
+   4   float   Y
+   4   float   Z
+   4   uint    effectGroup.unkUInt1
+   4   uint    effectGroup.unkUInt2
+}
 //EOF
 ```
