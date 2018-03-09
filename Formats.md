@@ -40,9 +40,9 @@ GATEPORT (*.txt) | [[Gateport]] | **Complete** | **100%**
 ## Current formats(C#)
 The following table contains all formats c# and their specific version currently used.
 
-File extension               | CS File                           | Structure    | Status 
+File extension               | CS File                           | Status 
 ---------------------------- | -------------------------------- | -----------  | ---------- 
-Resource (*.bsr)             | [[JMXVRES 0109 C#]][[JMXVRES-0109---C%23]]    | Incomplete   | 90%
+Resource (*.bsr)             | [JMXVRES 0109 C#](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/wiki/JMXVRES-0109---C%23)    | 90%
 
 ## Obsolete formats
 The following table contains file formats I found being obsolete. The open beta client might still use some of these formats.
