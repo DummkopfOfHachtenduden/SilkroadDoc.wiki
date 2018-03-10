@@ -332,7 +332,8 @@
             //
             // etc...
             //
-
+            reader.Close();
+            stream.Close();
             return bsr;
         }
 
