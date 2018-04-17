@@ -1,5 +1,5 @@
 The concept of splitting data across multiple packets is used when its data might exceed 4090 bytes.   
-All packets marked as [[Massive|0x600D]] are splitted and thats because they where routed through internal server communication. They are parsed within automatically by [C# Silkroad Security API](http://www.elitepvpers.com/forum/sro-coding-corner/1063078-c-silkroadsecurity.html) but there are some exceptions...  
+Usually such packets marked as [[Massive|0x600D]] and parsed automatically by [C# Silkroad Security API](http://www.elitepvpers.com/forum/sro-coding-corner/1063078-c-silkroadsecurity.html) but there are some exceptions...  
 
 Opcode | Direction | Name |
 ------ | --------- | ---- |
