@@ -14,7 +14,7 @@ for (int xBlock = 0; xBlock < 6; xBlock++)
 			for (int x = 0; x < 17; x++)
 			{
 				4	float	Cell.Height
-				2	ushort	Cell.Texture		//consists of 10-Bit TextureID & 6-Bit Flags (Blur, Shine, ...)
+				2	ushort	Cell.Texture		//consists of 10-Bit TextureID & 6-Bit Flags
 				1	byte	Cell.Brightness //lighting direction indicator?
 			}
 		}
