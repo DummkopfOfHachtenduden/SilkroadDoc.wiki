@@ -1,4 +1,4 @@
-##MessageTypes
+## MessageTypes
 The first 4 bit of the opcode indicates the message type of the packet. 
 
 | MsgType | Name  | Desc     |
