@@ -1,15 +1,16 @@
 ```csharp
-4	uint	entrycount
+4   uint    wpCount
 
-for(int i = 0; i < entryCount; i++)
+for(int wpIndex = 0; wpIndex < wpCount; wpIndex++)
 {
-	4	uint	WarpName.Length
-	*	string	WarpName
-	2	ushort	RegionID
-	2	ushort	UnkUShort0
-	4	float	Xpos
-	4	float	Ypos
-	4	float	Zpos
-	4	uint	WorldID
-}
+    4   uint    wpName.Length
+    *   string  wpName
+    {
+        2   ushort  wpLocation.RegionID
+        2   ushort  wpLocation.pad0     //struct padding
+        4   float   wpLocation.XOffset
+        4   float   wpLocation.YOffset
+        4   float   wpLocation.ZOffset
+        4   uint    wpLocation.WorldID
+    }
 ```
