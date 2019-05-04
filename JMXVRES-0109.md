@@ -112,7 +112,7 @@ for (int i = 0; i < animationGroupCount; i++)
 
         4   uint    walkGraphPointCount
         4   float   animation.WalkLength
-        for (int iiii = 0; iiii < eventCount; iiii++)
+        for (int iiii = 0; iiii < walkGraphPointCount; iiii++)
         {
             8   Vector2 walkGraphPoint
         }
