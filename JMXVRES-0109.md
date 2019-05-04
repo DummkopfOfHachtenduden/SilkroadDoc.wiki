@@ -62,7 +62,7 @@ for (int meshIndex = 0; meshIndex < meshCount; meshIndex++)
 for (int animationIndex = 0; animationIndex < animationCount; animationIndex++)
 {       
     4   uint    animationPath.Length
-    4   uint    animationPath
+    *   string  animationPath
 }
 
 //pointer.Skeleton will get you here
@@ -70,7 +70,7 @@ for (int animationIndex = 0; animationIndex < animationCount; animationIndex++)
 for (int skeletonIndex = 0; skeletonIndex < skeletonCount; skeletonIndex++)
 {       
     4   uint    skeletonPath.Length
-    4   uint    skeletonPath
+    *   string  skeletonPath
     4   uint    extraByteCount
 	*	byte[]	skeletonExtraBytes
 }
@@ -80,7 +80,7 @@ for (int skeletonIndex = 0; skeletonIndex < skeletonCount; skeletonIndex++)
 for (int i = 0; i < meshGroupCount; i++)
 {       
     4   uint    meshGroupName.Length
-    4   uint    meshGroupName
+    *   string  meshGroupName
     4   uint    meshFileCount
     for (int ii = 0; ii < meshFileCount; ii++)
     {
@@ -93,7 +93,7 @@ for (int i = 0; i < meshGroupCount; i++)
 for (int i = 0; i < animationGroupCount; i++)
 {       
     4   uint    groupName.Length
-    4   uint    groupName
+    *   string  groupName
     
     4   uint    animationCount
     for (int ii = 0; ii < entryCount; ii++)
