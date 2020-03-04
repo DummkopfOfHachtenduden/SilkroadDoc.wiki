@@ -1,5 +1,5 @@
 ```csharp
-public enum AlchemyAction : byte
+public enum AlchemyType : byte
 {
     Disjoin = 1,
     Manufacture = 2,
