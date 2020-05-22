@@ -33,9 +33,13 @@ AI_NAVIGATION (*.dat)   | AINavData | [[AINavData]]          | Incomplete   | 50
 NewInterface (*.2dt)         | CNIF |[[NewInterface]]            | **Complete** | _Debug_
 SilkroadVersion (SV.T)      | SV.T |[[SVT]]                     | **Complete** | **100%**
 gmwpfort (*.dat) | [[gmwpfort]] | **Complete** | **99%**
-SRChattingBlockingList (*.dat) | [[SRChattingBlockingList]] | **Complete** | **100%**
 DIVISIONINFO (*.txt) | [[DivisionInfo]] | **Complete** | **100%**
 GATEPORT (*.txt) | [[Gateport]] | **Complete** | **100%**
+SilkCfg (*.dat) | [[SilkCfg]] | **Complete** | _Debug_
+SRChattingBlockingList (*.dat) | [[SRChattingBlockingList]] | **Complete** | **100%**
+SROptionSet (*.dat) | [[SROptionSet]] | **Complete** | _Debug_
+SRExtQSOption (*.txt) | [[SRExtQSOption]] | **Complete** | _Debug_
+wndpos (*.dat) | [[wndpos]] | **Complete** | _Debug_
 
 ## Current formats(C#)
 The following table contains all formats c# and their specific version currently used.
