@@ -1,4 +1,4 @@
-## RESPONSE 
+## RESPONSE NEW HONOR POINT BALANCE
 
 `0x3C80` Is used in so many cases, in this one, I just find out that it uses for honor point update case
 
