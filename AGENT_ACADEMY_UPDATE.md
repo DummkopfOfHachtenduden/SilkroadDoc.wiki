@@ -6,11 +6,11 @@
 1 byte update_type
 if(update_type == 5)
 {
-	* ushort   CharID
+	5 ushort   CharID
 	1 byte     unknow
 	1 byte     unknow
-	1 byte     unknow
-	* ushort   NewHonorBalance
+	1 byte     BalanceLength
+	3 ushort   NewHonorBalance
 	1 byte     unknow
 	1 byte     unknow
 }
