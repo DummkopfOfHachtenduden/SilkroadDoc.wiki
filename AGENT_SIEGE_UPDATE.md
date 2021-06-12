@@ -10,20 +10,6 @@ if (type == SiegeUpdateType.Taken)
 ```
 
 ```csharp
-enum SiegeUpdateType: byte
-{
-	WillStartAt30 = 1,
-	Started = 2,
-	MinutesLeft30 = 3,
-	MinutesLeft20 = 4,
-	MinutesLeft10 = 5,
-	Ended = 6,
-	Taken = 8,
-	MinutesLeft1 = 9
-}
-```
-
-```csharp
 enum SiegeId: uint
 {
 	Jangan = 1,
@@ -31,3 +17,7 @@ enum SiegeId: uint
 	Bandit = 6
 }
 ```
+
+
+See also:
+* [[SiegeUpdateType]]
