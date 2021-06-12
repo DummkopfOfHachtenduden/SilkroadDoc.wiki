@@ -540,7 +540,7 @@ None | 0x3CA2 | [[AGENT_QUEST_SCRIPT]]
 * [[SiegeScheduleDayOfWeek]]
 * [[SiegeStructState]]
 * [[SiegeStructUpgradeIndex]]
-* [[SiegeUpdate]]
+* [[SiegeUpdateType]]
 
 C → S  | S → C  | Name |
 :-----:|:------:| ---- |
