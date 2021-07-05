@@ -20,7 +20,7 @@ if (type == SiegeUpdateType.Entered)
 	8   ulong    unkULong07
 	8   ulong    unkULong08
 	4   uint    unkUInt02
-	1   byte    Siege.State
+	1   byte    Siege.State // 1 = Activated, 2 = Deactivated
 	4   uint    unkUInt03 // 1
 }
 else if (type == SiegeUpdateType.Taken)
