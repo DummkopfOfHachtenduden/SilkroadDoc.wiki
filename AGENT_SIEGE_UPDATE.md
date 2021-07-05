@@ -7,21 +7,21 @@ if (type == SiegeUpdateType.Entered)
 	4   uint    Siege.ID
 	2   ushort    Guild.NameLength
 	*   string    Guild.Name
-	1   uint    Guild.ID
+	4   uint    Guild.ID
 	2   ushort    Guild.OwnerNameLength
 	*   string    Guild.OwnerName
-	1   ulong    unkULong01
-	1   ulong    unkULong02
-	1   ulong    unkULong03
-	1   ulong    unkULong04
-	1   ulong    unkULong05
-	1   uint    unkUInt01
-	1   ulong    unkULong06
-	1   ulong    unkULong07
-	1   ulong    unkULong08
-	1   uint    unkUInt02
+	8   ulong    unkULong01
+	8   ulong    unkULong02
+	8   ulong    unkULong03
+	8   ulong    unkULong04
+	8   ulong    unkULong05
+	4   uint    unkUInt01
+	8   ulong    unkULong06
+	8   ulong    unkULong07
+	8   ulong    unkULong08
+	4   uint    unkUInt02
 	1   byte    Siege.State
-	1   uint    unkUInt03
+	4   uint    unkUInt03 // 1
 }
 else if (type == SiegeUpdateType.Taken)
 {
