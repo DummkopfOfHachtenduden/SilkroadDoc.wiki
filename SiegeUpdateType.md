@@ -9,6 +9,7 @@ enum SiegeUpdateType: byte
 	MinutesLeft10 = 5,
 	Ended = 6,
 	Taken = 8,
-	MinutesLeft1 = 9
+	MinutesLeft1 = 9,
+	CurrentInfo = 15
 }
 ```
