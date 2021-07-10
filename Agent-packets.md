@@ -324,7 +324,7 @@ C → S  | S → C  | Name |
 * [[GuildMecenaryAttr]]
 * [[GuildMemberClass]]
 * [[GuildMemberInfoFlag]]
-* [[GuildPermissions]]
+* [[GuildPermissionsFlags]]
 * [[GuildUpdateType]]
 * [[GuildWarScoring]]
 * [[UnionInfoType]]
