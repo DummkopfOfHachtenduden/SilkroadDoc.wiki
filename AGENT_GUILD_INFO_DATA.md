@@ -20,7 +20,7 @@ foreach(Guild.Member)
     1   byte    Member.unkByte01
     1   byte    Member.Level
     4   uint    Member.DonatedPoints
-    4   uint    Member.PermissionsFlags
+    4   uint    Member.GuildPermissionsFlags
     4   uint    Member.unkUInt01
     4   uint    Member.unkUInt02
     4   uint    Member.unkUInt03
@@ -31,3 +31,6 @@ foreach(Guild.Member)
     1   byte    Member.IsOffline
 }
 ```
+
+See also:
+* [[GuildPermissionsFlags]]
