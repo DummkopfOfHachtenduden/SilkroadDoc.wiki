@@ -1,4 +1,4 @@
-### RESPONSE
+`0x34B4 - SERVER_AGENT_GUILD_INFO_END`
 ```cs
 // Empty
 ```
