@@ -1,7 +1,7 @@
 ```csharp
 enum SiegeUpdateType: byte
 {
-	BasicData = 0,
+	Data = 0,
 	WillStartAt30 = 1,
 	Started = 2,
 	MinutesLeft30 = 3,
