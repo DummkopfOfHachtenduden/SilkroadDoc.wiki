@@ -132,6 +132,6 @@ switch(siegeUpdate)
 
 See also:
 * [[SiegeUpdateType]]
-* [[SiegePeriod]]
+* [[SiegePeriodFlag]]
 * [[SiegeRequestType]]
 * [[SiegeStructState]]
