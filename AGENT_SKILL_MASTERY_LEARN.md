@@ -3,7 +3,7 @@
 `0x70A2 - CLIENT_AGENT_SKILL_MASTERY_LEARN_REQUEST`
 ```csharp
 4   uint  Mastery.ID
-1   byte  useSP // 1 = True (Any other value will avoid spent SP)
+1   byte  Amount // 1 = Normal behavior since client/server is designed to level up one by one (0 = will not use SP)
 ```
 
 ### RESPONSE
@@ -14,6 +14,6 @@
 if (result == 1)
 {
     4   uint  Mastery.ID
-    1   byte  Mastery.Level
+    1   byte  NewLevel
 }
 ```
