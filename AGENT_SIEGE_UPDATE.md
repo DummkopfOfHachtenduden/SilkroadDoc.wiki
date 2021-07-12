@@ -1,7 +1,7 @@
 `0x385F - SERVER_AGENT_SIEGE_UPDATE`
 ```csharp
 1   byte    type
-if (type == SiegeUpdateType.Entered)
+if (type == SiegeUpdateType.Data)
 {
 	1   byte    Siege.Count
 	foreach(Siege)
