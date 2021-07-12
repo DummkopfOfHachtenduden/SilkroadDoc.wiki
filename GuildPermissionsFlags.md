@@ -1,13 +1,11 @@
-```csharp
+```cs
 [Flags]
-public enum GuildPermissionsFlags : uint
+public enum GuildPermissionFlag : int
 {
-    None = 0,
-    Join = 1,
-    Kick = 2,
-    UnionChat = 4,
+    Invite = 1,
+    Withdraw = 2,
+    Union = 4,
     Storage = 8,
     Notice = 16,
-    All = Join | Kick | UnionChat | Storage | Notice,
-    Master = uint.MaxValue
+    All = Invite | Withdraw | Union | Storage | Notice,
 }
