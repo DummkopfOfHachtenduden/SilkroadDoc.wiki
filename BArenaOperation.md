@@ -1,6 +1,6 @@
 ```csharp
 public enum BArenaOperation : byte
 {
-	Message = 0xFF
+	RegisterState = 0xFF
 }
 ```
