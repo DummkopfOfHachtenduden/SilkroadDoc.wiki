@@ -1,4 +1,4 @@
-`0x74D3 - SERVER_AGENT_BARENA_REQUEST` 
+`0x34D2 - SERVER_AGENT_BARENA_OPERATION` 
 
 ```csharp
 1    byte   operation
