@@ -6,7 +6,8 @@
 if (operation == BArenaOperation.RegisterState)
 {
     1    byte   UnkByte01
-    1    byte   state // 1 = Registered, 2 = Canceled
+    2    byte   state // 1 = Registered, 2 = Canceled
+    1    byte   UnkByte02
 }
 ```
 ***
