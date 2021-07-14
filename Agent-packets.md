@@ -268,9 +268,11 @@ None | 0x741A | [[AGENT_FGW_RECALL_REQUEST]]
 None | 0x351E | [[AGENT_FGW_UPDATE]]
 
 ***
-* [[FlagWarUpdateType]]
 
 ### FlagWar (Capture the Flag)
+
+* [[FlagWarUpdateType]]
+
 C → S  | S → C  | Name |
 :-----:|:------:| ---- |
 None | 0x34B1 | [[AGENT_FLAGWAR_UPDATE]]
