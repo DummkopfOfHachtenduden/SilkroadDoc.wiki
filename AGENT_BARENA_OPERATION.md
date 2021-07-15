@@ -5,9 +5,12 @@
 
 if (operation == BArenaOperation.RegisterState)
 {
-    1    byte   UnkByte01
-    1    byte   state // 1 = Registered, 2 = Canceled
-    1    byte   UnkByte02
+    1    byte   errCode
+    if (errCode == 0)
+    {
+        1    byte   state // 1 = Registered, 2 = Canceled
+        1    byte   UnkByte02
+    }
 }
 ```
 ***
