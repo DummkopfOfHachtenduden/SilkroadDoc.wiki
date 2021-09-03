@@ -31,7 +31,7 @@ if(updateFype.HasFlag(ServerStateUpdateFlag.ServerCord))
 ```
 
 ### Related pages
-- [FRAMEWORKMSG_STATE_UPDATE](0x2005-FRAMEWORKMSG_STATE_UPDATE.md)
-- [ServerStateUpdateFlag](ServerStateUpdateFlag.md)
-- [ServerBodyState](ServerBodyState.md)
-- [ServerCordState](ServerCordState.md)
+- [[0x2005-FRAMEWORKMSG_STATE_UPDATE]]
+- [[ServerStateUpdateFlag]]
+- [[ServerBodyState]]
+- [[ServerCordState]]
