@@ -1,0 +1,5 @@
+# 0x6300 - FRAMEWORKMSG_FACULTY_TEST_REQ
+
+```cs
+// Empty
+```
