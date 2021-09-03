@@ -6,4 +6,4 @@ if(result == 2)
 }
 ```
 
-[[LaunchModuleErrorCode]]
+[[ModuleLaunchErrorCode]]
