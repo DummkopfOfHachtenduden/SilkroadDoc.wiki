@@ -14,7 +14,7 @@ if(result == 1)
     4   uint    CPU2 // t-2
     4   uint    CPU3 // t-3
     
-    // RAM in bytes
+    // RAM in bytes (incorrect RAM display in SMC due to this)
     4   uint    RAM0 // t-0
     4   uint    RAM1 // t-1
     4   uint    RAM2 // t-2
