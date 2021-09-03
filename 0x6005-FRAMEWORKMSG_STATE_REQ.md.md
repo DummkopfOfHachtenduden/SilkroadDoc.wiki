@@ -1,4 +1,4 @@
-State requests should be answered with [FRAMEWORKMSG_STATE_UPDATE](0x2005 - FRAMEWORKMSG_STATE_UPDATE.md)
+State requests should be answered with [[0x2005-FRAMEWORKMSG_STATE_UPDATE]]
 
 ### Structure
 ```cs
