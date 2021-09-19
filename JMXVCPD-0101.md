@@ -1,34 +1,28 @@
-```csharp
-12  string  Header
-4   uint    PointerCollisionResource
-4   uint    PointerResourceList
+```cs
+12  string  signature
+4   uint    header.CollisionOffset
+4   uint    header.ResourceOffset
+4   uint    header.unkUInt0
+4   uint    header.unkUInt1
+4   uint    header.unkUInt2
+4   uint    header.unkUInt3
+4   uint    header.unkUInt4
 
-4   uint    unkUInt0
-4   uint    unkUInt1
-4   uint    unkUInt2
-4   uint    unkUInt3
-4   uint    unkUInt4
+4   uint    objInfo.Type                    //see ObjectType
+4   uint    objInfo.Name.Length
+*   string  objInfo.Name
+4   uint    objInfo.unkUInt5
+4   uint    objInfo.unkUInt6
 
-4   uint    Type                                    //See ResourceTypes
-4   uint    Name.Length
-*   string  Name
-
-4   uint    unkUInt5                                //3 when resources contain animation
-4   uint    unkUInt6                                //2 when resources contain particles
-
-//PointerCollisionResource will get you here
+//CollisionOffset
 4   uint    collisionResourcePath.Length
 *   string  collisionResourcePath
 
-//PointerResourceList will get you here
-4   uint    resourceCount
-for (int resourceIndex = 0; resourceIndex < resourceCount; resourceIndex++)
+//ResourceOffset
+4   uint    resourceCnt
+for (int i = 0; i < resourceCnt; i++)
 {
     4   uint    resourcePath.Length
     *   string  resourcePath
 }
 ```
-
-Related pages:   
-[Resource](JMXVRES-0109)   
-[ResourceTypes](ResourceTypes)
