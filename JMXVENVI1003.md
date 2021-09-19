@@ -3,7 +3,7 @@ JMXVENVI1003 represents the color grading / post processing effects over the cou
 ```cs
 12  char[]  Signature                       // "JMXVENVI1003"
 
-2   ushort  profileCount
+2   short   profileCount
 4   uint    environmentSetName.Length
 *   string  environmentSetName              //""
 
@@ -61,7 +61,7 @@ struct Environment
 ```cs
 struct ColorGraph
 {
-    4   uint        keyCount
+    4   int        keyCount
     *   Vector4[]   keys                    //xyz = Color (RGB), w = time
 }
 ```
@@ -69,7 +69,7 @@ struct ColorGraph
 ```cs
 struct FloatGraph
 {
-    4   uint        keyCount
+    4   int        keyCount
     *   Vector2[]   keys                    //x = Value, y = time
 }
 ```
