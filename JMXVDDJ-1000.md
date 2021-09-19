@@ -1,6 +1,8 @@
-```csharp
-12  string  Header                              //JMXVDDJ 1000
-4   uint    TextureSize
-4   uint    TextureHeaderLength                 //Joymax writes 3 for "DDS" but FourCC is "DDS "
-*   byte[]  TextureFileBuffer
+The JMXVDDJ 1000 file describes a container for textures.
+
+```cs
+12  string  Signature           //JMXVDDJ 1000
+4   int     TextureBufferSize   // in bytes
+4   int     TextureType         // 3 = DDS
+*   byte[]  TextureBuffer
 ```
