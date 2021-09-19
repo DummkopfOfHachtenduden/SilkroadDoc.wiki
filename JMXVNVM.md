@@ -1,95 +1,168 @@
-```csharp
-12	char[]	Header			//JMXVNVM 1000
+# RTNavMeshTerrain
+The RTNavMeshTerrain is a type of RTNavMesh that is used per non-dungeon-region in the World.
 
-//NavigationEntries
-2	ushort	entryCount
-for (int entryIndex = 0; entryIndex < entryCount; entryIndex++)
-{
-	4	uint	ID
-	12	Vector3	Position
-	2	ushort	CollisionFlag	//0x00 = No, 0xFFFF = Yes
-	4	float	Yaw	
-	2	ushort	UniqueID
-	2	ushort	Scale
-	2	ushort	EventZoneFlag	//0 = No, 256 = collision works when your character has CTF suit (red/blue ones)
-	2	ushort	RegionID
-	2	ushort	mountPointCount
-	for (int i = 0; i < mountPointCount; i++)
-	{	
-		6	byte[]	mountPointData		//where you can enter the object (bridges etc..)
-	}
-}
+```cs
+// RTNavMeshTerrain
+12  char[]  Signature                          // JMXVNVM 1000
+```
 
-//NavigationCells
-4	uint	cellCount
-4	uint	cellExtraCount
-for (int cellIndex= 0; cellIndex< cellCount; cellIndex++)
-{
-	8	Vector2	Min
-	8	Vector2	Max	
-	
-	1	byte	entryCount
-	for (int i = 0; i < entryCount; i++)
-	{
-		2	ushort	entryIndex
-	}
-}
+## ObjectList
+The Object list describes an instance of an `RTNavMeshObj` and where it is placed in the World.
+The AssetID references an `RTNavMeshObj` through the use of the [MapObjectIndex](JMXVOBJI1000.md).
+When an object instance is placed a running unique ID (LocalUID) is created. The ID is only unique to all other objects within the same region (as per RegionID not RTNavMeshTerrain file). An object instance can be contained in the object list of multiple `RTNavMeshTerrain`s depending on placement and size. A WorldUID is formed on runtime to make an object instance globally identifable and to avoid duplicates when streaming in neighboring `RTNavMeshTerrain`s.
+An object instance is therefore owned by a `RTNavMeshTerrain` when it's RegionID (file name) matches the instance's RegionID.
 
-//NavigationRegionLinks
-4	uint	regionLinkCount
-for (int linkIndex = 0; linkIndex < regionLinkCount; linkIndex++)
-{
-	8	Vector2	Min
-	8	Vector2	Max	
-	
-	1	byte	LineFlag
-	1	byte	LineSource
-	1	byte	LineDestination
-	
-	2	ushort	CellSource
-	2	ushort	CellDestination
-	
-	2	ushort	RegionSource
-	2	ushort	RegionDestination
-}
+```cs
+//ObjectList (Instances)
+2   short  objCount
+for (int objIndex = 0; objIndex < objCount; objIndex++)
+{   
+    // MapObject
+    {
+        4   int    obj.AssetID             // used to look up the asset (.bsr/.cpd) from MapObjectIndex
+        12  Vector3 obj.LocalPosition            // position local to the region
+        2   short   obj.Type                // -1 = Static, 0 = SkinedNavMesh?
+        4   float   obj.Yaw                 // Rotation around the Y axis (height)
+        2   short   obj.LocalUID            // UID within region
+        // WorldUID = (obj->RegionID << 16) | obj->LocalUID
 
-//NavigationCellLinks
-4	uint	cellLinkCount
-for (int linkIndex = 0; linkIndex < cellLinkCount; linkIndex++)
-{
-	8	Vector2	Min
-	8	Vector2	Max	
-	
-	1	byte	LineFlag
-	1	byte	LineSource
-	1	byte	LineDestination
-	
-	2	ushort	CellSource
-	2	ushort	CellDestination
-}
+        2   short   obj.Short0              // ?
+        1   bool    obj.IsBig               // Object is big, used bypass distance culling? to render   landmarks (gates, bridges, etc...)
+        1   bool    obj.IsStruct            // Object is a structure and requires an objectstring.ifo entry     with additional info
+        2   ushort  obj.RID                 // RegionID this object belongs to
+    }
 
-//TextureMap
-for (int x = 0; x < 96; x++)
-{
-	for (int y = 0; y < 96; y++)
-	{
-		2	ushort	w1
-		2	ushort	w2
-		2	ushort	w3
-		2	ushort	w4		//TextureID
-	}
-}
-
-//HeightMap
-for (int i = 0; i < 97 * 97; i++)
-{
-	4	float	Height
+    // links a GlobalEdge of this instance to a GlobalEdge of another instance avaiable within the region.
+    2   ushort  linkEdgeCount
+    for (int i = 0; i < linkEdgeCount; i++)
+    {
+        2   short  linkEdge.LinkedObjID         // index from ObjectList
+        2   short  linkEdge.LinkedObjEdgeID     // other object's edge
+        2   short  linkEdge.EdgeID              // this object's edge
+    }
 }
 ```
 
-### NavigationCellLinks
-#### CellSource to CellDestination (blue is RegionLink)
-![CellSourceDestination.png](http://i.imgur.com/31YtK3o.png)
+## RTNavMeshCellQuad
+![RTNavMeshCellQuad](Images/RTNavMeshCellQuad.PNG)
 
-#### LineSource to LineDestination
-![LineSourceDirection](http://i.imgur.com/fxR5o7K.png)
+An RTNavMeshCellQuad is a type of **RTNavMeshCell** that describes a Quadratic (2D Rectangle) subsection of the region.
+It contains a list of indices to instances that are considered *inside* this cell.
+RTNavMeshCellQuad are generated from the NavMeshTile to form the biggest possible Quad.
+The mimimum size of a cell is 20x20 units, the maximum size is 960x960 units (2x2 RTNavMeshCellQuads per region).
+
+```cs
+//RTNavMeshCellQuad (Cells)
+4   int    totalCellCount      // number of cells
+4   int    openCellCount       // number of cells considered walkable
+for (int cellIndex = 0; cellIndex < totalCellCount; cellIndex++)
+{
+    8   Vector2 cell.Min
+    8   Vector2 cell.Max 
+    
+    1   byte    cellObjCount        // number of objects within this cell
+    for (int i = 0; i < cellObjCount; i++)
+        2   ushort  objIndex        // index from ObjectList
+}
+```
+
+## RTNavMeshEdgeGlobal
+
+An RTNavMeshEdgeGlobal, also known as a GlobalLinker, describes a line and a link between two border RTNavMeshCellQuads from **neighboring** RTNavMeshTerrains.
+The line may be the entire side of the cells rectangle or sub-segment of it.
+The link is bidirectional.
+
+![RTNavMeshEdgeGlobal](Images/RTNavMeshEdgeGlobal.PNG)
+
+```cs
+//RTNavMeshEdgeGlobal (OutlineEdges)
+4   int    globalEdgeCount
+for (int edgeIndex = 0; edgeIndex < globalEdgeCount; edgeIndex++)
+{
+    // NavLine
+    8   Vector2 edge.Min
+    8   Vector2 edge.Max 
+
+    1   byte    edge.Flag               // see EdgeFlag
+    1   byte    edge.AssocDirection[0]  // see EdgeDirection -> index for m_EdgeList
+    1   byte    edge.AssocDirection[1]  // see EdgeDirection -> index for m_EdgeList
+
+    2   short  edge.AssocCell[0]       // quad cell index
+    2   short  edge.AssocCell[1]       // quad cell index (-1 if Blocked)
+    
+    2   short  edge.AssocRegion[0]     // RegionID
+    2   short  edge.AssocRegion[1]     // RegionID (-1 if Blocked)
+}
+```
+
+## RTNavMeshEdgeInternal
+An RTNavMeshEdgeInternal, also known as a LocalLinker, describes a line and a link between two RTNavMeshCellQuads **within** the RTNavMeshTerrain.
+The line may be the entire side of the cells rectangle or sub-segment of it.
+The link is bidirectional.
+
+![RTNavMeshEdgeInternal](Images/RTNavMeshEdgeInternal.PNG)
+
+```cs
+//RTNavMeshEdgeInternal (InlineEdges)
+4   int    internalEdgeCount
+for (int edgeIndex = 0; edgeIndex < internalEdgeCount; edgeIndex++)
+{
+    // NavLine
+    8   Vector2 edge.Min
+    8   Vector2 edge.Max 
+
+    1   byte    edge.Flag               // see EdgeFlag.cs
+    1   byte    edge.AssocDirection[0]  // see EdgeDirection -> index for m_EdgeList
+    1   byte    edge.AssocDirection[1]  // see EdgeDirection -> index for m_EdgeList
+
+    2   ushort  edge.AssocCell[0]       // index from NavMeshCellQuad
+    2   ushort  edge.AssocCell[1]       // index from NavMeshCellQuad (-1 if Blocked)
+}
+```
+
+## TileMap
+The TileMap describes a two-dimensional array of NavMeshTiles.
+A NavMeshTile is 20x20 units in size.
+
+![RTNavMeshEdgeGlobal](Images/RTNavMeshEdgeGlobal.PNG)
+
+```cs
+//TileMap (96 * 96)
+for (int i= 0; i < 96 * 96; i++)
+{
+    4   int     tile.CellID         // The Cell this tile belongs to
+    2   ushort  tile.Flag           // 1 = Blocked
+    2   ushort  tile.TextureID      // ID from Tile2D.ifo (replaced at runtime with SoundFlag)
+}
+```
+
+## HeightMap
+The HeightMap describes a two-dimensional array of heights.
+
+```cs
+//HeightMap (97 * 97)
+for (int i = 0; i < 97 * 97; i++)
+{
+    4   float   height
+}
+```
+
+### PlaneMap
+The PlaneMap describes a two-dimensional array of PlaneType and PlaneHeight.
+A NavMeshPlane is a flat and 320x320 units in size.
+A NavMeshPlane with PlaneType set to Ice is used when determining height above terrain.
+
+```cs
+//PlaneTypeMap
+for (int i = 0; i < 6 * 6; i++)
+{
+    1   byte    planeType        //0 = None, 1 = Water, 2 = Ice
+}
+
+//PlaneHeightMap 
+for (int i = 0; i < 6 * 6; i++)
+{
+    4   float   planeHeight
+}
+//EOF
+```
