@@ -1,6 +1,3 @@
-* [Credits to theonly112 for is initial release.](http://www.elitepvpers.com/forum/sro-coding-corner/1992824-wip-silkroad-file-formats-bsr-bms-bmt-bsk-ban.html)    
-* [Credits to illstar (keinplan1337) for his initial hitbox parsing](http://www.stealthex.org/site/showthread.php?5178-VB.NET-Silkroad-*.bms-hitbox)
-
 
 ```cs
 12  string  Signature                                   //JMXVBMS 0110
@@ -275,6 +272,9 @@ for (int i = 0; i < unknown8Count2; i++)
 }
 //EOF
 ```
+* [Credits to theonly112 for is initial release.](http://www.elitepvpers.com/forum/sro-coding-corner/1992824-wip-silkroad-file-formats-bsr-bms-bmt-bsk-ban.html)    
+* [Credits to illstar (keinplan1337) for his initial hitbox parsing](http://www.stealthex.org/site/showthread.php?5178-VB.NET-Silkroad-*.bms-hitbox)
+
 
 # Converted into Wavefront OBJ (*.obj)
 ![Sample](http://i.imgur.com/8vE36nU.png)
