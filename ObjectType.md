@@ -45,6 +45,8 @@
         /// Compound of multiple buildings, artifacts or nature objects.
         /// </summary>
         CompoundObject = 0x30002,
+
+        DungeonObject = 0x0400FFFF,
     }
 ```
 [Credits to florian0, saved me some time :+1:](https://github.com/florian0/swiftness/wiki/Resource-File-Format-%28.bsr%29)
