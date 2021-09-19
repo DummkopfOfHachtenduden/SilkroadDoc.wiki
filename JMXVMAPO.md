@@ -1,5 +1,3 @@
-[Credits to "The other place" for is initial release.](http://said.thathat.net/2009/07/silkroad-maps-smviewer-project.html)
-
 The JMXVMAPO1001 file format describes placement of object instances in a world region.
 
 ## *.o
@@ -58,3 +56,5 @@ for (int z = 0; z < 6; z++)
     }
 }
 ```
+
+[Credits to "The other place" for is initial release.](http://said.thathat.net/2009/07/silkroad-maps-smviewer-project.html)
