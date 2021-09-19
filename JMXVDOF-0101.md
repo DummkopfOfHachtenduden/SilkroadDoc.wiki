@@ -12,7 +12,8 @@
 
 //ObjGeneralInfo
 4   uint    objInfo.Type
-4   uint    objInfo.Name
+4   uint    objInfo.Name.Length
+*   string  objInfo.Name
 4   uint    objInfo.unkUInt0
 4   uint    objInfo.unkUInt1
 
@@ -37,7 +38,7 @@ for (int i = 0; i < dunBlockCnt; i++)
     
     12  Vector3 block.Position
     4   float   block.Yaw
-    4   float   block.IsEntrance
+    4   float   block.IsEntrance            // obsolete?
     24  float[] block.CollisionBox0
     
     //field_18
@@ -45,8 +46,8 @@ for (int i = 0; i < dunBlockCnt; i++)
     
     //FogParamters
     4   uint    block.FogParam.Color
-    4   float   block.FogParam.unkFloat0        //-200
-    4   float   block.FogParam.unkFloat1        //1000
+    4   float   block.FogParam.NearPlane
+    4   float   block.FogParam.FarPlane
     4   float   block.FogParam.Intensity
     1   byte    block.FogParam.hasHeightFog
     if(block.FogParam.hasHeightFog)            // == 0x01
@@ -93,7 +94,7 @@ for (int i = 0; i < dunBlockCnt; i++)
         
         4   uint    obj.Flag                //0 = None, 2 = ColObj, 4 = WaterObj
         4   uint    obj.Int0                //
-        4   float   obj.Float0              //
+        4   float   obj.RadiusSqrt
         if(obj.Flag & 4)
         {
             4   uint    obj.WaterColor
@@ -145,7 +146,7 @@ for (int roomIndex = 0; roomIndex < roomCounter; roomIndex++)
     *   string  roomName
 }
 4   uint    floorCounter
-for (int floorIndex = 0; floorIndex < roomCounter; floorIndex++)
+for (int floorIndex = 0; floorIndex < floorCounter; floorIndex++)
 {
     2   ushort  floorName.Length
     *   string  floorName
@@ -161,5 +162,6 @@ for (int i = 0; i < blockGroupCount; i++)
     4   uint    group.blockCount
     4   uint[]  group.BlockIndices
 }
+
 //EOF
 ```
