@@ -1,6 +1,6 @@
 
 ```cs
-12  string  Signature                                   //JMXVBMS 0110
+12  string  Signature                                   // "JMXVBMS 0110"
 4   uint    header.VertexOffset
 4   uint    header.SkinOffset
 4   uint    header.FaceOffset
@@ -9,7 +9,7 @@
 4   uint    header.BoundingBoxOffset
 4   uint    header.OcclusionPortals
 4   uint    header.NavMeshOffset
-4   uint    header.SkinedNavMeshOffset                 // NO SAMPLES (only reverse engineered code)
+4   uint    header.SkinedNavMeshOffset                  // NO SAMPLES (only reverse engineered code)
 4   uint    header.Unknown9Offset                       // NO SAMPLES
 4   uint    header.unkUInt0
 4   uint    header.NavFlag                              //0 = None, 1 = Edge, 2 = Cell, 4 = Event
