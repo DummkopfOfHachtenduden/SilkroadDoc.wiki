@@ -1,44 +1,45 @@
-```csharp
-12	char[]	Header		//JMXVMAPM1000
+The JMXVMAPM1000 file format describes the map mesh of a world region.
 
-//Every MapMesh consists of 6 * 6 = 36 MapMeshBlocks
-for (int xBlock = 0; xBlock < 6; xBlock++)
+```cs
+12  char[]  Signature      //JMXVMAPM1000
+
+for (int zBlock = 0; zBlock < 6; zBlock++)
 {
-	for (int yBlock = 0; yBlock < 6; yBlock++)
-	{
-		6	char[]	Block.Name		//related to environment.ifo?
-	
-		//Every block contains 17 * 17 MapMeshCells
-		for (int y = 0; y < 17; y++)
-		{
-			for (int x = 0; x < 17; x++)
-			{
-				4	float	Cell.Height
-				2	ushort	Cell.Texture		//consists of 10-Bit TextureID & 6-Bit Flags
-				1	byte	Cell.Brightness //lighting direction indicator?
-			}
-		}
-		
-		1	byte	Block.Density           //0x00 = Water, 0x01 = Ice, FF = Solid
-		1	byte	Block.unkByte0		//related to Block.Density (see screens)
-		4	float	Block.SeaLevel
-		
-		//This is unknown extra data for each cell, most of them where 0 and 6 or similar.
-		for (int i = 0; i < 256; i++)
-		{
-			1	byte	Cell.ExtraMin
-			1	byte	Cell.ExtraMax
-		}
+    for (int xBlock = 0; xBlock < 6; xBlock++)
+    {
+        4   byte[]  block.Flag              //0 = None, 1 = Culled
+        2   ushort  block.EnvironmentID     //see "environment.ifo"
 
-		4	float	Block.HeightMax
-		4	float	Block.HeightMin
-		20	byte[]	Block.unkBuffer0		
-	}
+        //every block has 17 * 17 MapMeshVerticies
+        for (int z = 0; z < 17; z++)
+        {
+            for (int x = 0; x < 17; x++)
+            {
+                4   float   vertex.Height
+                2   ushort  vertex.Texture        //consists of 10-Bit TextureID & 6-Bit Flags SplatScale
+                1   byte    vertex.Brightness     //lighting direction indicator?
+            }
+        }
+
+        1   sbyte   block.WaterType           //-1 = None, 0 = Water, 1 = Ice
+        1   byte    block.WaterWaveType       //See Water folder?
+        4   float   block.WaterHeight
+        
+        // every block has 16 * 16 MapMeshTiles
+        for (int z = 0; z < 16; z++)
+        {
+            for (int x = 0; x < 16; x++)
+            {
+                1   byte    tile.Byte0
+                1   byte    tile.Byte1
+            }
+        }
+
+        4   float   chunk.HeightMax
+        4   float   chunk.HeightMin
+        20  byte[]  chunk.reserved  //reserved[0] = 1 in some blocks
+    }
 }
 ```
-![UnrealDemo001](http://i.imgur.com/RgGfEGF.png)
-![UnrealDemo002](http://i.imgur.com/1dpJnJt.png)
-![Water-Analyze](http://i.imgur.com/thFuu45.png)
-![Water](http://i.imgur.com/oBtLFzN.jpg)
-![Ice-Analyze](http://i.imgur.com/atvXuOI.png)
-![Ice](http://i.imgur.com/8XPgaWf.jpg)
+
+* [Credits to "The other place" for is initial release.](http://said.thathat.net/2009/07/silkroad-maps-smviewer-project.html)
