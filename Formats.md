@@ -28,7 +28,7 @@ MapObjectExtensions (*.ifo) | [[JMXVOBJI1000]]|[[JMXVOBJI1000#objextifo]]    | *
 Map2DTileIndex (*.ifo)       | [[JMXV2DTI1001]]|[[JMXV2DTI1001]]    | **Complete** | **100%**
 Skeleton (*.bsk)             | [[JMXVBSK 0101]]|[[JMXVBSK-0101]]    | **Complete** | _Debug_
 Animation (*.ban)            | [[JMXVBAN 0102]]|[[JMXVBAN-0102]]    | **Complete** | _Debug_
-Particle (*.efp)             | [[JMXVEFF 0011]]|[[JMXVEFF-0011]]    | Incomplete   | 5%
+Particle (*.efp)             | [[JMXVEFF]]|[[JMXVEFF]]    | Incomplete   | 5%
 AI_NAVIGATION (*.dat)   | AINavData | [[AINavData]]          | Incomplete   | 50%
 NewInterface (*.2dt)         | CNIF |[[NewInterface]]            | **Complete** | _Debug_
 SilkroadVersion (SV.T)      | SV.T |[[SVT]]                     | **Complete** | **100%**
