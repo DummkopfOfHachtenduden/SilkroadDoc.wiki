@@ -1,0 +1,20 @@
+Creates a ScriptObject
+
+## Parameters
+| Nr            | Name                  | Type    | Value range |
+| ------------- | ------------          | ------- | ----------- |
+| 1.            | ObjectID              | string  | ObjID or *player |
+| 2.            | CodeName128           | string  | |
+| 3.            | RegionX               | int     | 0 - 255 |
+| 4.            | RegionZ               | int     | 0 - 128 |
+| 5.            | OffsetX               | float   | 0 - 1920 |
+| 6.            | OffsetY               | float   | 0 - 1920 |
+| 7.            | OffsetZ               | float   | 0 - 1920 |
+| 8.            | Rotation              | float   | 0 - 360 |
+| 9.            | Scale                 | float   | |
+
+## Example
+`1.0 S_ObjectCreate obj01 MOB_CH_MANGNYANG 140 91 1445 28 1328 0.0 1.5`
+
+## See also
+[S_ObjectRelease](S_ObjectRelease.md)
