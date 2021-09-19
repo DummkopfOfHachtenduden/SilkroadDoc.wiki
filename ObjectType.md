@@ -1,5 +1,5 @@
 ```csharp
-    public enum ResourceType : uint
+    public enum ObjectType : uint
     {
         /// <summary>
         /// Characters of all races (EU, CH)
