@@ -1,3 +1,5 @@
+# 2D Texture Index (2DTI)
+
 _This file is not binary, it's read line by line (like a CSV list)!_
 
 1. Header
@@ -7,7 +9,7 @@ _This file is not binary, it's read line by line (like a CSV list)!_
 **TileEntry**   
 > This tables shows the formats of each column.
 
-TileIndex | TileFlag | TileCategory | TileFile | 3D-Grass
+TileIndex | TileType | TileCategory | TileFile | 3D-Grass
 --------- | -------- | ------------ | -------- | -------- 
 {0:00000} | 0x{1:X8} | "{2}"        | "{3}"    | {{0},{1}}
 
@@ -24,23 +26,23 @@ TileIndex | TileFlag | TileCategory | TileFile | 3D-Grass
 
 ***
 
-**TileSound:**
+**TileType:**
 ```csharp
-        public enum TileSound : int
-        {
-            Dirt = 0,
-            Sand = 1,
-            Ashfield = 2,
-            Stone = 3,
-            Metal = 4,
-            Wood = 5,
-            Mud = 6,
-            Water = 7,
-            DeepWater = 8,
-            Snow = 9,
-            Grass = 10,
-            LongGrass = 11,
-            Forest = 12,
-            Cloud = 13
-        }
+public enum TileType: int
+{
+    Dirt = 0,
+    Sand = 1,
+    Ashfield = 2,
+    Stone = 3,
+    Metal = 4,
+    Wood = 5,
+    Mud = 6,
+    Water = 7,
+    DeepWater = 8,
+    Snow = 9,
+    Grass = 10,
+    LongGrass = 11,
+    Forest = 12,
+    Cloud = 13
+}
 ```
