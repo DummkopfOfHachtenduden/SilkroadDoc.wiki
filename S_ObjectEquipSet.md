@@ -1,4 +1,3 @@
-# S_ObjectEquipSet
 Adds Equipment to an Object.  
 
 ## Parameters
