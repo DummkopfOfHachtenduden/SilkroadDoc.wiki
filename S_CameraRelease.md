@@ -1,0 +1,1 @@
+Releases the working camera and it's keyframes.
