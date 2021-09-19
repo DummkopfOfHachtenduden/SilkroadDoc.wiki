@@ -1,4 +1,3 @@
-# S_SoundPlay
 Plays a sound file from Data.pk2
 
 ## Parameter(s)
