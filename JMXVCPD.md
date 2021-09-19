@@ -1,5 +1,5 @@
 ```cs
-12  string  signature
+12  string  signature  // "JMXVCPD 0101"
 4   uint    header.CollisionOffset
 4   uint    header.ResourceOffset
 4   uint    header.unkUInt0
