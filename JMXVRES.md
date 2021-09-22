@@ -201,3 +201,6 @@ if(objInfo.Type == ObjectType.Character || objInfo.Type == ObjectType.Attachable
 //13 = calf
 //14 = attach/cape (on the back)?
 ```
+
+Related pages:
+[[ModData]]
