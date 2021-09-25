@@ -15,17 +15,17 @@ for (int i = 0; i < subPrimCount; i++)
     4   uint    parentBoneName.Length
     *   string  parentBoneName
 
-    //Transform
+    // Transform relative to parent bone
     16  Quaternion  rotationToParent
     12  Vector3     translationToParent
     
-    //Transform
+    // Transform relative to world origin
     16  Quaternion  rotationToOrigin
     12  Vector3     translationToOrigin
     
-    //Transform
-    16  Quaternion  rotationToUnknown
-    12  Vector3     translationToUnknown
+    // Transform relative to local armature
+    16  Quaternion  rotationToLocal
+    12  Vector3     translationToLocal
     
     4   uint    childBoneCount
     for (int ii = 0; ii < childBoneCount; ii++)
