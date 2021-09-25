@@ -1,12 +1,12 @@
 ```csharp
-12  string  Header      //JMXVBAN 0102
-4   uint    unkUInt0    //Introduced in JMXVBAN 0102, 0 in all files
-4   uint    unkUInt1    //Introduced in JMXVBAN 0102, 0 in all files
-4   uint    Name.Length
+12  string  Signature           //"JMXVBAN 0102"
+4   int     Int0                //Introduced in JMXVBAN 0102, 0 in all files
+4   int     Int1                //Introduced in JMXVBAN 0102, 0 in all files
+4   int     Name.Length
 *   string  Name
-4   uint    Duration
-4   uint    FramesPerSecond
-4   uint    IsContinuous
+4   int     Duration
+4   int     FramesPerSecond
+4   int     Type                // 0 = OneShot, 1 = Cyclic
 
 //Timings of the keyframes, so you can interpolate between two poses.
 4   uint    keyframeTimeCount
@@ -19,8 +19,8 @@ foreach(keyframeTime)
 4   uint    animatedBoneCount
 foreach(animatedBone)
 {
-    4   uint    BoneName.Length
-    *   string  BoneName    
+    4   uint    boneName.Length
+    *   string  boneName    
     4   uint    keyframeCount
     foreach(keyframe)
     {
