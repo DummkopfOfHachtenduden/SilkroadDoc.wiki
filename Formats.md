@@ -24,8 +24,8 @@ Map2DTileIndex (*.ifo)       | [[JMXV2DTI]]
 Skeleton (*.bsk)             | [[JMXVBSK]]
 Animation (*.ban)            | [[JMXVBAN]]
 Particle (*.efp)             | [[JMXVEFF]]
-AI_NAVIGATION (*.dat)   | AINavData | [[AINavData]]
-NewInterface (*.2dt)         | NIF |[[NIF]]
+AI_NAVIGATION (*.dat)   | [[AINavData]]
+NewInterface (*.2dt)         | [[NIF]]
 
 The following list contains file specific format descriptions.
 ## 
