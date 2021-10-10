@@ -20,7 +20,7 @@ else if(updateType == CharacterInfoUpdateType.HWAN)
     1   byte    HwanPoints
     4   uint    sourceGID    // where particles are coming from
 }
-else if(updateType == 16)
+else if(updateType == CharacterInfoUpdateType.EGYPT_AP)
 {
     //UIIT_STT_EGYPT_AP_POINT_RECOVER_RESULT
     4   uint    APPoint
