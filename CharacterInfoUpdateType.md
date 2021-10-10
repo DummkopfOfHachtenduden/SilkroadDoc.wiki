@@ -10,10 +10,15 @@ public enum CharacterInfoUpdateType : byte
     /// New value from skill points to spend
     ///</summary>
     SP = 2,
+  
+    STP = 3, // Stat points
 
     ///<summary>
     /// New value for berserker mode (5 points = Ready)
     ///</summary>
-    BerserkerPoints = 4,
+    HWAN = 4,
+    
+    // UIIT_STT_EGYPT_AP_POINT_RECOVER_RESULT
+    EGYPT_AP = 16,
 }
 ```
