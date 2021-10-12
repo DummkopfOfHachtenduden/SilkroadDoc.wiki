@@ -12,6 +12,6 @@
 `0x306E - CLIENT_AGENT_PARTY_MATCHING_PLAYER_JOIN_ACK`
 ```csharp
 4   uint    RequestID
-4   uint    PlayerJID
+4   uint    UserJID
 1   byte    RequestResponse // 0 = Deny, 1 = Accept
 ```
