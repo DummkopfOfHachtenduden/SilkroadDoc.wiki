@@ -479,7 +479,7 @@ None | 0x3405 | [[AGENT_OPERATOR_PUNISHMENT]]
 * [[PartyLeaveType]]
 * [[PartyMatchingJoinResult]]
 * [[PartyUpdateType]]
-* [[PartyMemberUpdateFlag]]
+* [[PartyMemberInfoFlag]]
 * [[PartyPurpose]]
 * [[PartySettingsFlag]]
 
