@@ -475,7 +475,7 @@ None | 0x3405 | [[AGENT_OPERATOR_PUNISHMENT]]
 ***
 
 ### Party
-
+* [[PartyInfoFlag]]
 * [[PartyLeaveType]]
 * [[PartyMatchingJoinResult]]
 * [[PartyUpdateType]]
