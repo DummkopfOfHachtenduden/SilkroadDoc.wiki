@@ -1,0 +1,4 @@
+`0x7061 - CLIENT_AGENT_PARTY_LEAVE`
+```
+// Empty
+```
