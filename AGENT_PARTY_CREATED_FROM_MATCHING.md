@@ -19,6 +19,7 @@ if(partyInfoFlag & PartyInfoFlag.MemberList)
 }
 ```
 
-[[PartyInfoFlag]]
-[[PartyMemberInfo]]
-[[PartySettingsFlag]]
+Related pages:
+* [[PartyInfoFlag]]
+* [[PartyMemberInfo]]
+* [[PartySettingsFlag]]
