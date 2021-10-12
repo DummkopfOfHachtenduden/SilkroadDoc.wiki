@@ -3,8 +3,8 @@
 4   uint            RequestID
 4   uint            UserJID
 4   uint            Party.MatchingID
-4   uint            Member.PrimaryMastery //Joymax?
-4   uint            Member.SecondaryMastery //Joymax?
+4   uint            PrimaryMastery
+4   uint            SecondaryMastery
 1   byte            JobState
 *   PartyMemberInfo memberInfo
 ```
