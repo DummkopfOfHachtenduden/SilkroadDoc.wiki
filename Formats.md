@@ -25,7 +25,7 @@ Skeleton (*.bsk)             | [[JMXVBSK]]
 Animation (*.ban)            | [[JMXVBAN]]
 Particle (*.efp)             | [[JMXVEFF]]
 AI_NAVIGATION (*.dat)   | [[AINavData]]
-NewInterface (*.2dt)         | [[NIF]]
+NewInterface (*.2dt)         | [[NewInterface]]
 
 The following list contains file specific format descriptions.
 ## 
