@@ -4,7 +4,7 @@
 4   int     Int1                //Introduced in JMXVBAN 0102, 0 in all files
 4   int     Name.Length
 *   string  Name
-4   int     Duration
+4   int     Duration            // in ms
 4   int     FramesPerSecond
 4   int     Type                // 0 = OneShot, 1 = Cyclic
 
@@ -12,10 +12,10 @@
 4   uint    keyframeTimeCount
 foreach(keyframeTime)
 {
-    4   uint    keyframeTime
+    4   uint    keyframeTime    // in ms
 }
 
-//Amount of bones that have transformations, that are diffrent from their bind poses.
+//Amount of bones that have transformations, that are different from their bind poses.
 4   uint    animatedBoneCount
 foreach(animatedBone)
 {
@@ -24,7 +24,7 @@ foreach(animatedBone)
     4   uint    keyframeCount
     foreach(keyframe)
     {
-        //These two together give you the transformation Matrix relative to it's partent bone/joint.
+        //These two together give you the transformation Matrix relative to it's parent bone/joint.
         16  Quaternion  Rotation
         12  Vector3     Translation
     }
