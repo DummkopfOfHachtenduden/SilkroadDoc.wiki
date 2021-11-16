@@ -8,14 +8,11 @@ Interesting articles from [florian0](https://github.com/florian0) you should rea
 I can't seem to find an article where Drew posted his original `A Guide to Silkroad’s Security.pdf` thus I'm posting it here.  
 All credits to the author `Drew "pushedx" Benton`
 
-Download:
-[SilkroadSecurity.pdf](https://drive.google.com/file/d/0B3Szhod_hcF0TzZ4MElDTldWNEU/view?usp=sharing)
-
 Transcript below:
 ***
 
 # A Guide to Silkroad’s Security
-_By: Drew Benton_
+_By: Drew 'pushedx' Benton_
 
 ## Introduction
 This article will explain the current security system implemented in the MMORPG Silkroad
