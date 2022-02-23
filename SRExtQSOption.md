@@ -1,5 +1,5 @@
 ```cs
-4   uint    unkUInt0    //QuickSlotToolbarSettingCount?
+4   uint    unkUInt0    //QuickSlotToolbarSettingCount or version?
 
 1   byte    isOpen
 1   byte    isVertical
