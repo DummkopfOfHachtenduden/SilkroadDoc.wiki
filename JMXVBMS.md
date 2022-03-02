@@ -1,6 +1,10 @@
-
+## Signature
 ```cs
 12  string  Signature                                   // "JMXVBMS 0110"
+```
+
+## Header
+```cs
 4   uint    header.VertexOffset
 4   uint    header.SkinOffset
 4   uint    header.FaceOffset
@@ -25,7 +29,10 @@
 *   string  Material                                    // name of used Mtrl from active MtrlSet
 
 4   uint    unkUInt3
+```
 
+## VertexBuffer (VB)
+```cs
 // VertexOffset
 4   uint vertexCount
 for (int i = 0; i < vertexCount; i++)
@@ -55,7 +62,10 @@ if(VertexFlag & 0x400)
     4   uint    LightmapPath.Length
     *   string  LightmapPath                                //.ddj
 }
+```
 
+## SkinningData
+```cs
 // SkinOffset
 4  uint    boneCount
 if(boneCount > 0)
@@ -74,7 +84,10 @@ if(boneCount > 0)
         2   ushort  boneWeight2                             // Used to weight the two transformation matricies
     }
 }
+```
 
+## IndexBuffer (IB)
+```cs
 // FaceOffset
 4   uint    faceCount
 for (int i = 0; i < faceCount; i++)
@@ -83,7 +96,10 @@ for (int i = 0; i < faceCount; i++)
     2   ushort  face.B                                      // vertexIndex
     2   ushort  face.C                                      // vertexIndex
 }   
+```
 
+## DyVertexData
+```cs
 // ClothVertexOffset
 4   uint    clothVertexCount                                // 0 or equal to vertexCount
 for (int i = 0; i < clothVertexCount; i++)
@@ -119,10 +135,16 @@ if(clothEdgeCount > 0)
     4   float   unkFloat8
     4   uint    unkUInt10                                   // index from vertexList?
 }
+```
 
+## BoundingBox (AABB)
+```cs
 // BoundingBoxOffset
 24  float[]  AxisAlignedBoundingBox
+```
 
+## OcclusionCullingData
+```cs
 // OcclusionPortals
 4   uint    portalCount
 for (int i = 0; i < portalCount; i++)
@@ -144,10 +166,15 @@ for (int i = 0; i < portalCount; i++)
         2   ushort  face.C
     }
 }
+```
 
+```cs
 // Unknown9Offset
 4   uint    unk9Count                   //0 in every file :/
+```
 
+## NavMeshObj
+```cs
 //NavMeshOffset
 if(header.NavMeshOffset > 0)
 {
@@ -251,7 +278,9 @@ if(header.NavMeshOffset > 0)
             2   ushort  outlineIndex
     }
 }
+```
 
+```cs
 //SkinnedNavMeshOffset is unknown location within file, but assumed to be after regular NavMeshOffset
 4   uint    unknown8Count0
 for (int i = 0; i < unknown8Count0; i++)
