@@ -35,41 +35,40 @@ The simplest strategy to parse these packets is to create a new temporary packet
 
 Example:
 ```csharp
-private static bool groupSpawnType;
-private static ushort groupSpawnAmount;
 private static Packet groupSpawnPacket;
 
-//_BEGIN -> Create temporary packet
+//_BEGIN -> Create temporary packet and write header to it.
 public static void EntityGroupSpawnBegin(Packet packet)
 {
-	groupSpawnType = packet.ReadByte();
-	groupSpawnAmount = packet.ReadUShort();
-	groupSpawnPacket = new Packet(0x3019);
+    groupSpawnPacket = new Packet(0x0000);
+    groupSpawnPacket.WriteUInt8Array(packet.GetBytes());
 }
 
-//_DATA -> Add bytes to temporary packet
+//_DATA -> Write data to it
 public static void EntityGroupSpawnData(Packet packet)
 {
-	groupSpawnPacket.WriteByteArray(packet.GetBytes());
+    groupSpawnPacket.WriteUInt8Array(packet.GetBytes());
 }
 
 //_END -> Handle temporary packet
 public static void EntityGroupSpawnEnd(Packet packet)
 {
-	groupSpawnPacket.Lock();
+    groupSpawnPacket.Lock();
 
-	for (int i = 0; i < groupSpawnAmount; i++)
-	{
-		if (groupSpawnType == 0x01)
-		{
-			//spawn
-			_parseEntity(groupSpawnPacket);
-		}
-		else 
-		{
-			//despawn
-			uint uniqueID = groupSpawnPacket.ReadUInt();
-		}
-	}
+    var groupSpawnType = groupSpawnPacket.ReadUInt8();
+    var groupSpawnAmount = groupSpawnPacket.ReadInt16();
+    for (int i = 0; i < groupSpawnAmount; i++)
+    {
+        if (groupSpawnType == 0x01)
+        {
+            //spawn
+            parseEntity(groupSpawnPacket);
+        }
+        else
+        {
+            //despawn
+            uint uniqueID = groupSpawnPacket.ReadInt32();
+        }
+    }
 }
 ```
