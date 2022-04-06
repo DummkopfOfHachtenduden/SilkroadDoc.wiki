@@ -1,15 +1,20 @@
+### Header
+
 ```cs
 //Header
 12  char[]  header.Signature
 4   uint    header.BlockOffset
-4   uint    header.BlockLinkOffset
-4   uint    header.ChunkOffset
-4   uint    header.BlockGroupOffset
-4   uint    header.BlockNameOffset
+4   uint    header.LinkOffset
+4   uint    header.GridOffset
+4   uint    header.GroupOffset
+4   uint    header.LabelOffset
 4   uint    header.Offset5                                    // Has been 0 in every file...
 4   uint    header.Offset6                                    // Has been 0 in every file...
 4   uint    header.BoundingBoxOffset  
+```
 
+### Info
+```cs
 //ObjGeneralInfo
 4   uint    objInfo.Type
 4   uint    objInfo.Name.Length
@@ -18,11 +23,17 @@
 4   uint    objInfo.unkUInt1
 
 2  ushort   dungeon.RegionID
+```
 
-//CollisionOffset
+### BoundingBox
+```cs
+//BoundingBoxOffset
 24  float[] dungeon.CollisionBox0
 24  float[] dungeon.CollisionBox1 // not used in CRTNavMeshDungeon
+```
 
+### BlockList
+```cs
 //BlockOffset
 4   uint    dunBlockCnt
 for (int i = 0; i < dunBlockCnt; i++)
@@ -83,10 +94,10 @@ for (int i = 0; i < dunBlockCnt; i++)
     for (int ii = 0; ii < objCount; ii++)
     {
         4   uint    obj.Path.Length
-        *   string  obj.Path
+        *   string  obj.Path                // *.bsr
     
         4   uint    obj.Name.Length
-        *   string  obj.Name 
+        *   string  obj.Name
         
         12  Vector3 obj.Position
         12  Vector3 obj.Rotation
@@ -108,37 +119,48 @@ for (int i = 0; i < dunBlockCnt; i++)
         *   string  light.Name 
         
         12  Vector3 light.Position
-        12  Color3  light.Color0
-        12  Color3  light.Color1
-        12  Color3  light.Color2
+        12  Color3  light.Color0        // Diffuse?
+        12  Color3  light.Color1        // Ambient?
+        12  Color3  light.Color2        // Specular?
 
-        4   float   light.Float0
+        4   float   light.Float0        // Attenuation?
         4   float   light.Float1
         4   float   light.Float2
     }
 }
+```
 
-//ChunkOffset
-4   uint    dungeon.ChunksX
-4   uint    dungeon.ChunksY
-4   uint    dungeon.ChunksZ
-4   uint    chunkCount
-foreach(chunk)
+### 3D Block Lookup Grid
+```cs
+//GridOffset (3D position to block lookup acceleration structure)
+4   uint    gridWidth
+4   uint    gridHeight
+4   uint    gridLength
+4   uint    gridBucketCount
+foreach(gridBucketCount)
 {
-    4   uint    chunk.ID            // 10 bit per dimension, YZX
-    4   uint    chunk.BlockCount
-    *   uint[]  chunk.BlockIndices
+    // | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 | 15 | 14 | 13 | 12 | 11 | 10 | 09 | 08 | 07 | 06 | 05 | 04 | 03 | 02 | 01 | 00 |
+    // | Reserv. |                     Y-Index                     |                     Z-Index                     |                     X-Index                     |
+    4   uint    gridBucket.ID
+
+    4   uint    gridBucket.blockCount
+    *   uint[]  gridBucket.blockIndices
+}
+```
+
+### Links
+```cs
+//LinkOffset (generate off-mesh links between blocks)
+4   uint    linkCount
+foreach(linkCount)
+{
+    4   uint    link.blockCount
+    *   uint[]  link.blockIndices          // neighbor blocks
 }
 
-//BlockLinkOffset
-4   uint    blockLinkCount
-foreach(blockLinkCount)
-{
-    4   uint    blockLink.ConnectionCount
-    *   uint[]  blockLink.BlockIndices          // neighbor blocks
-}
-
-//IndexNameOffset
+### Labels
+```cs
+//LabelOffset
 4   uint    roomCounter
 for (int roomIndex = 0; roomIndex < roomCounter; roomIndex++)
 {
@@ -151,12 +173,15 @@ for (int floorIndex = 0; floorIndex < floorCounter; floorIndex++)
     2   ushort  floorName.Length
     *   string  floorName
 }
+```
 
-//BlockGroups
+### Groups
+```cs
+//GroupOffset
 4   uint    blockGroupCount
 for (int i = 0; i < blockGroupCount; i++)
 {
-    2   ushort  group.Name.Length
+    4   uint    group.Name.Length
     *   string  group.Name
     4   uint    group.Flag                                 //0 or 1 -> Service?
     4   uint    group.blockCount
