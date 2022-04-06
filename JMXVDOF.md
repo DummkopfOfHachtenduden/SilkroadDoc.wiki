@@ -157,6 +157,7 @@ foreach(linkCount)
     4   uint    link.blockCount
     *   uint[]  link.blockIndices          // neighbor blocks
 }
+```
 
 ### Labels
 ```cs
