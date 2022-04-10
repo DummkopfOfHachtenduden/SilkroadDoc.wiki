@@ -162,17 +162,20 @@ foreach(linkCount)
 ### Labels
 ```cs
 //LabelOffset
-4   uint    roomCounter
-for (int roomIndex = 0; roomIndex < roomCounter; roomIndex++)
+if(LabelOffset != 0)
 {
-    4   uint    roomName.Length
-    *   string  roomName
-}
-4   uint    floorCounter
-for (int floorIndex = 0; floorIndex < floorCounter; floorIndex++)
-{
-    2   ushort  floorName.Length
-    *   string  floorName
+    4   uint    roomCounter
+    for (int roomIndex = 0; roomIndex < roomCounter; roomIndex++)
+    {
+        4   uint    roomName.Length
+        *   string  roomName
+    }
+    4   uint    floorCounter
+    for (int floorIndex = 0; floorIndex < floorCounter; floorIndex++)
+    {
+        2   ushort  floorName.Length
+        *   string  floorName
+    }
 }
 ```
 
