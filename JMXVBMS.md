@@ -121,19 +121,19 @@ if(clothEdgeCount > 0)
     
     for (int i = 0; i < clothEdgeCount; i++)
     {
-        4   uint    unkUInt8                                // index from clothEdgeList?
+        4   uint    clothEdgeIndex                          // index from clothEdgeList matching above for loop
     }
     
-    // Cloth simulation parameters.
-    4   uint    unkUInt9
-    4   float   unkFloat2
-    4   float   unkFloat3
-    4   float   unkFloat4
-    4   float   unkFloat5
+    // Cloth simulation parameters
+    4   uint    deformationMode                             // 0 = Deformation to wind maybe, 1 = Deformation to ground
+    4   float   animationOffsetX
+    4   float   animationOffsetZ
+    4   float   animationOffsetY
+    4   float   clothFallingSpeed
     4   float   unkFloat6
     4   float   unkFloat7
-    4   float   unkFloat8
-    4   uint    unkUInt10                                   // index from vertexList?
+    4   float   clothElasticity   
+    4   uint    unkUInt10                                   // zero is not allowed
 }
 ```
 
