@@ -64,3 +64,14 @@ for (uint i = 0; i < blockCount; i++)
 }
 4   uint    int1    // expecting 0
 ```
+
+### Simplification
+Some RefBlocks in AINavData may have be computed based on simplified mesh versions resulting in a mismatch of cell indices if you use the original mesh. This has been the major reason why this format took so long to figure out in the fist place. 😄 
+![room102 comparison](https://user-images.githubusercontent.com/13951844/162995455-5779a815-0c32-422c-85b4-b1ee53a29092.PNG)
+
+The simplified mesh is retriangulated version of the original with only the most important points and some additional Steiner points. The actual algorithm is unknown to me but you may reverse engineer it at vsro_client.sub_0044BF10. It's also possible to patch the client into dumping these as the simplification code is still included despite not being used there. 
+
+### Examples
+Unsmoothed paths generated with AINavData.
+![full path](https://user-images.githubusercontent.com/13951844/162995538-c3ff05d8-9137-462a-8751-41542b18387b.PNG)
+![image](https://user-images.githubusercontent.com/13951844/163001105-79e07759-cdf4-4fe8-a2f8-94e270d5faa6.png)
