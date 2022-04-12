@@ -1,36 +1,66 @@
-> Used only for server side path-finding in dungeons...  
-> SimpleDungeonData  
+```cs
+// Header
+1   byte    version     // expecting 1
+4   uint    simpleDungeonDataOffset
 
-```csharp
-1   byte    Version
-4   uint    PointerPoints
-
-//Connected point list of some sort...
-2   ushort  RegionID
-4	uint	roomCount
-for (int i = 0; i < roomCount; i++)
+//AI_NAVIGATION Data
+//CRefDungeon
+2   ushort  regionID
+4   uint    blockCount
+for (int i = 0; i < blockCount; i++)
 {
-	4	uint	RoomIndex		//related to DungeonObj	
-	4	uint	unkUInt0		//some kind of connection count per point
-	4	uint	unkUInt1		//identical to points within a group
-	//...
+    //CRefBlock
+    4   uint    block.Index
+    4   uint    block.CellCount     // number of refCells in this block
+    4   uint    block.EdgeCount     // number of refEdges in this block
+
+    // CellLookupTable
+    // A table that when given a start and goal cell returns the index of the edge that should be used in order to reach the goal.
+    for(int goalCellID = 0; goalCellID < cellCount; goalCellID++)
+    {
+        for(int startCellID = 0; startCellID < cellCount; startCellID++)
+        {                  
+            2   short   refEdgeIndex0;         // refEdge to use when pathing forwards (start cell to goal cell)
+            2   short   refEdgeIndex1;         // refEdge to use when pathing backwards (goal cell to start cell)
+        }
+    }
+
+    // Links
+    4   uint    linkCount
+    for (int i = 0; i < linkCount; i++)
+    {        
+        4   uint    link.ID                     // same as CellID
+        2   ushort  link.CellID
+        2   ushort  link.LinkedObjID            // the other block
+        2   ushort  link.LinkedObjRefEdgeIndex  // a global edge of the other block
+    }
 }
 
-//PointerPoints will get you here
-2   ushort  RegionID				
-4	uint	roomCount
-for (uint i = 0; i < roomCount; i++)
+// BlockLookupTable
+// A table that when given a start and goal block returns the index of the cell that should be used as subgoal in order to reach the actual goal.
+for(int goalBlockID = 0; goalBlockID < blockCount; goalBlockID++)
 {
-	4	uint	pointCount
-	for (uint i = 0; i < roomCount; i++)
-	{
-		12	Vector3	Point
-	}
+    for(int startBlockID = 0; startBlockID < blockCount; startBlockID++)
+    {
+        2   short   refCellID   // the memory for this is not zeroed and may contain garbage where startBlockID == goalBlockID which are invalid paths anyway.
+    }
 }
 
-4	uint	unkUInt3		//Has been 0 in every file.
+4   uint    int0    // expecting 0
 ```
 
-Progress on this file format:   
-![Donwhang_floor01_2D_Col](http://i.imgur.com/DIwPxeW.png)
-![Donwhang_3D_Col](http://i.imgur.com/ysXYFk0.png)
+```cs
+//SimpleDungeonData
+//simpleDungeonDataOffset will get you here
+2   ushort  regionID    // yes twice
+4   uint    blockCount
+for (uint i = 0; i < blockCount; i++)
+{
+    4   uint    edgeCount
+    for (uint i = 0; i < edgeCount; i++)
+    {
+        12  Vector3 edgeCenter
+    }
+}
+4   uint    int1    // expecting 0
+```
