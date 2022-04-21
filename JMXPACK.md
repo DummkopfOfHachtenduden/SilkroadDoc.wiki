@@ -18,8 +18,7 @@ public struct PackFileBlock
 public struct PackFileEntry
 {
     1   byte    Entry.Type       //0 = Empty, 1 = Folder, 2  = File
-    81  char[]  Entry.Name
-    8   ulong   AccessTime      // Windows time format
+    89  char[]  Entry.Name
     8   ulong   CreateTime      // Windows time format
     8   ulong   ModifyTime      // Windows time format
     8   ulong   Position        // Position of data for files, position of children for folders
