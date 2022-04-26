@@ -145,9 +145,9 @@ if(clothEdgeCount > 0)
 
 ## OcclusionCullingData
 ```cs
-// OcclusionPortals
-4   uint    portalCount
-for (int i = 0; i < portalCount; i++)
+// OcclusionPortal
+4   uint    hasOcclusionPortal
+if(hasOcclusionPortal == 1)
 {
     4   uint    portal.Name.Length
     *   string  portal.Name
