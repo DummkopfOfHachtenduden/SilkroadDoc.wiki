@@ -280,24 +280,26 @@ if(header.NavMeshOffset > 0)
 }
 ```
 
+## SkinedNavMesh -> SkinnedNavMesh?!
+The client reads this in the the visual section for some reason.
 ```cs
-//SkinnedNavMeshOffset is unknown location within file, but assumed to be after regular NavMeshOffset
-4   uint    unknown8Count0
-for (int i = 0; i < unknown8Count0; i++)
+//SkinnedNavMeshOffset is unknown location within file.
+4   int    skinnedCount0
+for (int i = 0; i < skinnedCount0; i++)
 {
-    12  byte[]  unknownStructure0 //probably verticies
+    12  byte[]  skinnedStructure0 // probably a Vector3
 }
 
-4   uint    unknown8Count1
-for (int i = 0; i < unknown8Count1; i++)
+4   int    skinnedCount1
+for (int i = 0; i < skinnedCount1; i++)
 {
-    2  byte[]  unknownStructure1 //probably bone weight (byte bone0, byte bone1)
+    2  byte[]  skinnedStructure1 // probably bone weight (byte bone0, byte bone1)
 }
 
-4   uint    unknown8Count2
-for (int i = 0; i < unknown8Count2; i++)
+4   int    skinnedCount2
+for (int i = 0; i < skinnedCount2; i++)
 {
-    6  byte[]  unknownStructure2 //probably triangle indices (ushort a, ushort b, ushort c)
+    6  byte[]  skinnedStructure2 // probably triangle indices (ushort a, ushort b, ushort c)
 }
 //EOF
 ```
