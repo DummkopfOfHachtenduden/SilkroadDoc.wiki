@@ -10,8 +10,8 @@
 4   uint    header.PrimAniGroupOffset
 4   uint    header.ModPaletteOffset
 4   uint    header.CollisionOffset
-4   uint    header.Int0
-4   uint    header.Int1
+4   uint    header.PrimMeshFlag
+4   uint    header.ModDataFlag
 4   uint    header.Int2
 4   uint    header.Int3
 4   uint    header.Int4
@@ -51,8 +51,8 @@ for (int i = 0; i < meshCnt; i++)
     //CPrimMesh
     4   uint    meshPath.Length
     *   string  meshPath
-    if(header.Int0 & 1)
-        4   uint    meshUnkUInt0            //this->dword310 = 1
+    if(header.PrimMeshFlag & 1)
+        4   uint    meshUnkUInt0            // this value is read into memory of CPrimMesh and CResObj remembers that a mesh has this set.
 }
 
 //AnimationOffset
