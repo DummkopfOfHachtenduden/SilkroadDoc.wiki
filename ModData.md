@@ -74,8 +74,8 @@ No additional data
 ## "Mtrl"
 ```cs
 //ModDataMtrl : IModData
-4   uint    unkUInt5    //length in ms?
-4   uint    unkUInt6    //some flag
+4   uint    length       //length in ms
+4   uint    flag         //4 = Curve
 4   uint    unkUInt7
 
 4   uint    gradientKeyCount
@@ -85,7 +85,7 @@ for (int i = 0; i < gradientKeyCount; i++)
     16  Color4  key.Value
 }
 
-if(unkUInt6 & 4)
+if(flag & 4)
 {
     4   uint    curveKeyCount
     for (int i = 0; i < curveKeyCount; i++)
@@ -101,10 +101,12 @@ if(unkUInt6 & 4)
 4   uint    unkUInt11
 
 //as 16 byte struct -> Color4?, Vector4?, Quaternion?
-4   uint    unkUInt12
-4   uint    unkUInt13
-4   uint    unkUInt14
-4   uint    unkUInt15
+{
+   4   uint    unkUInt12
+   4   uint    unkUInt13
+   4   uint    unkUInt14
+   4   uint    unkUInt15
+}
 
 4   uint    unkUInt16
 ```
@@ -135,7 +137,7 @@ if(unkUInt6 & 4)
 4   uint    particleCount
 for (int i = 0; i < particleCount; i++)
 {
-    4   uint    particle.IsEnabled
+    4   uint    particle.IsEnabled       // != 0
 
     4   uint    particle.File.Length
     *   string  particle.File           //.efp
@@ -175,22 +177,22 @@ if(nSndSetNum <= 0)
 
 //ModDataSound::ReadConfig (for the 3D audio source?)
 {
-    4   uint    pSndConfig.unkUInt5
-    4   uint    pSndConfig.unkUInt6
-    4   uint    pSndConfig.unkUInt7
+    4   int    pSndConfig.Flag        // see DSBCAPS.dwFlag (https://docs.microsoft.com/en-us/previous-versions/windows/desktop/ee416818(v=vs.85))
+    4   int    pSndConfig.Int6
+    4   int    pSndConfig.Int7
 
-    4   float   pSndConfig.unkFloat1   //10
-    4   float   pSndConfig.unkFloat2   //100
+    4   float   pSndConfig.Float0   //10
+    4   float   pSndConfig.Float1   //100
 
-    4   uint    pSndConfig.unkUInt8
+    4   int    pSndConfig.Int8
 
-    //16 byte struct
-    4   uint    pSndConfig.unkUInt9
-    4   uint    pSndConfig.unkUInt10
-    4   uint    pSndConfig.unkUInt11
-    4   uint    pSndConfig.unkUInt12
+    //read as 16 byte struct -> Color4?, Vector4?, Quaternion?
+    4   int    pSndConfig.Int9
+    4   int    pSndConfig.Int10
+    4   int    pSndConfig.Int11
+    4   int    pSndConfig.Int12
 
-    4   uint    pSndConfig.unkUInt13
+    4   int    pSndConfig.Int13
 }
 
 for (int i = 0; i < nSndSetNum; i++)
