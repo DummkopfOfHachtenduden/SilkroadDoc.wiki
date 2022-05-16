@@ -39,7 +39,7 @@
         ATTACK13 = 0xC3,
         ATTACK14 = 0xC4,
         ATTACK15 = 0xC5,
-        
+        ATTACK16 = 0xC6,
         REVOLUTION = 0x27,
 
         SKILL_1 = 0x1A,
