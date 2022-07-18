@@ -44,7 +44,7 @@ public enum ModDataType : int
 4   float   Float0
 4   int     Int0
 4   int     Int1
-4   int     Int2
+4   int     MeshSet.Index // -1 = Apply to all meshes I think
 4   int     Int3
 4   int     Int4
 1   byte    Byte0
