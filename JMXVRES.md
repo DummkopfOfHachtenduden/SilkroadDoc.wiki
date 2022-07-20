@@ -109,7 +109,7 @@ for (int i = 0; i < aniGroupCnt; i++)
         {
             4   uint    event.KeyTime
             4   uint    event.Type
-            4   uint    event.unkValue0
+            4   uint    event.Index
             4   uint    event.unkValue1
         }
 
