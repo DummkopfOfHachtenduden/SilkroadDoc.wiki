@@ -49,7 +49,7 @@ for (int i = 0; i < dunBlockCnt; i++)
     
     12  Vector3 block.Position
     4   float   block.Yaw
-    4   float   block.IsEntrance            // obsolete?
+    4   uint    block.IsEntrance            // obsolete?
     24  float[] block.CollisionBox0
     
     //field_18
