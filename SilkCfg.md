@@ -8,7 +8,7 @@ if (version < 4) {
 	1   byte    Brightness 	//0 = Very Dark, 1 = Dark, 2 = Normal, 3 = Bright, 4 = Very Bright
 	1   bool    unkByte2    //seen as 1 but dunno how
 	1   bool    IsSoundEnabled
-	1   byte    unkByte4
+	1   byte    LanguageID  // Tab Index?
 	if (version == 3) {
 		1   byte    Graphic2
 		1   byte    GraphicIndex    //1 or 2
