@@ -224,6 +224,7 @@ None | 0x30CA | [[AGENT_COS_UPDATE_STATE]]
 ### Entity 
 _Work in progress_
 
+0x7021 | 0xB021 | [[AGENT_ENTITY_MOVEMENT]]
 ***
 
 ### Environment
