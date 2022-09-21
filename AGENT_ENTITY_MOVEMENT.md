@@ -57,7 +57,7 @@ if( hasSource )
     else
     {
         2   short   Src.PosX // It will be shown multiplied by 10
-        2   float   Src.PosY
+        4   float   Src.PosY
         2   short   Src.PosZ // It will be shown multiplied by 10
     }
 }
