@@ -221,12 +221,12 @@ None | 0x30CA | [[AGENT_COS_UPDATE_STATE]]
 
 ***
 
-### Entity 
-_Work in progress_
+### Entity
 
 C → S  | S → C  | Name |
 :-----:|:------:| ---- |
 0x7021 | 0xB021 | [[AGENT_ENTITY_MOVEMENT]]
+
 ***
 
 ### Environment
@@ -574,8 +574,6 @@ None | 0x3120 | [[AGENT_SILK_GACHA_ANNOUNCE]]
 0x7121 | 0xB121 | sro_client.008A1360
 None | 0x3153 | [[AGENT_SILK_UPDATE]]
 None | 0x3154 | [[AGENT_SILK_NOTIFY]]
-
-__Work in progress__
 
 ***
 
