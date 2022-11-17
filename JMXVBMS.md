@@ -189,7 +189,7 @@ if(header.NavMeshOffset > 0)
 
     //NavCells (ObjectGround)
     4   uint    collisionCellCount
-    for (int i = 0; i < objectGroundCount; i++)
+    for (int i = 0; i < collisionCellCount; i++)
     {
         // RTNavMeshCellTri
         2   ushort  cell.Vertex0            // index into NavVertices
@@ -271,7 +271,7 @@ if(header.NavMeshOffset > 0)
     4   uint    grid.Width
     4   uint    grid.Height
     4   uint    grid.CellCount
-    for (int i = 0; i < gridCount; i++)
+    for (int i = 0; i < CellCount; i++)
     {        
         4   uint    gridCellOutlineCount
         for (int ii = 0; ii < gridCellOutlineCount; ii++)    
