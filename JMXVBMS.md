@@ -14,13 +14,13 @@
 4   uint    header.OcclusionPortals
 4   uint    header.NavMeshOffset
 4   uint    header.SkinedNavMeshOffset                  // NO SAMPLES (only reverse engineered code)
-4   uint    header.Unknown9Offset                       // NO SAMPLES
+4   uint    header.Unknown9Offset                       // NO SAMPLES (offset leads to unk9Count)
 4   uint    header.unkUInt0
-4   uint    header.NavFlag                              //0 = None, 1 = Edge, 2 = Cell, 4 = Event
+4   uint    header.NavFlag                              // 0 = None, 1 = Edge, 2 = Cell, 4 = Event
 
-4   uint    subPrimCount                                //ASSERT(subPrimCount == 1)
-4   uint    VertexFlag                                  //Default = 0x000, LightMapUV = 0x400, MorphingData = 0x800
-4   uint    unkUInt2                                    //0 in in all files
+4   uint    subPrimCount                                // ASSERT(subPrimCount == 1)
+4   uint    VertexFlag                                  // Default = 0x000, LightMapUV = 0x400, MorphingData = 0x800
+4   uint    unkUInt2                                    // 0 in in all files
 
 4   uint    Name.Length
 *   string  Name
