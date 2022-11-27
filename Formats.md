@@ -38,3 +38,15 @@ The following list contains file specific format descriptions.
 * [[SROptionSet]].dat
 * [[SRExtQSOption]].dat
 * [[wndpos]].dat
+
+### SR engine specifications
+
+There are some engine specifications that are required to take into account if developing content for SR.
+
+SR Online uses left-handed coordinate system with Y up. 
+
+[Vertex winding order](https://www.khronos.org/opengl/wiki/Face_Culling) is clock-wise (left-handed) which is critical for engine understanding direction of the face and whether it should be drawn or not.
+
+UV: U channel goes left-right, V channel - up-down.
+
+![SR UV illustration](https://user-images.githubusercontent.com/9417531/204120347-e513ad7b-3559-4d11-b7d2-f908b75275f7.png)
