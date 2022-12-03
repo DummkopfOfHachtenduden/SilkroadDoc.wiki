@@ -22,8 +22,9 @@ else
 `0xB021 - SERVER_AGENT_ENTITY_MOVEMENT_RESPONSE`
 
 ```csharp
-1   byte    hasDestination
-if( hasDestination )
+4   uint    entity.UniqueID
+1   byte    entity.HasDestination
+if( entity.HasDestination )
 {
     2   ushort  Dst.RegionID
     if(Dst.RegionID & 0x8000) // IsDungeon
@@ -44,8 +45,8 @@ else
     1   byte    keyMovement // 0 = Spinning, 1 = Walking
     2   short   Dst.Angle
 }
-1   byte    hasSource
-if( hasSource )
+1   byte    entity.HasSource
+if( entity.HasSource )
 {
     2   ushort  Src.RegionID
     if( Src.RegionID & 0x8000 ) // IsDungeon
