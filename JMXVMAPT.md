@@ -4,7 +4,7 @@ JMXVMAPT represents a baked terrain lightmap. It also includes a simplified per 
 12      byte[]  signature            // "JMXVMAPT1001"
 9216    byte[]  lightMap             // per tile lighting [96 * 96 = 9216 ::: 96 * 20 = 1920 units]
 4       int     lightMapBufferSize   // in bytes
-4       int     lightMapType         // 3 = DDS
+4       int     lightMapTextureType  // 3 = Texture, 4 = VolumeTexture, 5 = CubeTexture (see https://docs.microsoft.com/en-us/windows/win32/direct3d9/d3dresourcetype)
 *       byte[]  lightMapBuffer       // TextureBuffer
 ```
 
