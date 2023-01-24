@@ -62,6 +62,15 @@ if(VertexFlag & 0x400)
     4   uint    LightmapPath.Length
     *   string  LightmapPath                                //.ddj
 }
+if(VertexFlag & 0x1000) // Found into new models from ISROR
+{
+    4   uint vertexDataCount
+    for (int i = 0; i < vertexDataCount; i++)
+    {
+        12  Vector3 vertexData.Vector0
+        12  Vector3 vertexData.Vector1
+    }
+}
 ```
 
 ## SkinningData
