@@ -142,7 +142,7 @@ if(clothEdgeCount > 0)
     4   float   unkFloat6
     4   float   unkFloat7
     4   float   clothElasticity   
-    4   uint    unkUInt10                                   // zero is not allowed
+    4   uint    clothMovementFactor                         // zero is not allowed
 }
 ```
 
