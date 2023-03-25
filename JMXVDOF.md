@@ -93,11 +93,11 @@ for (int i = 0; i < dunBlockCnt; i++)
     4   uint    dwColObjCount
     for (int ii = 0; ii < objCount; ii++)
     {
-        4   uint    obj.Path.Length
-        *   string  obj.Path                // *.bsr
-    
         4   uint    obj.Name.Length
         *   string  obj.Name
+        
+        4   uint    obj.Path.Length
+        *   string  obj.Path                // *.bsr
         
         12  Vector3 obj.Position
         12  Vector3 obj.Rotation
