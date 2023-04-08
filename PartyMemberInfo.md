@@ -56,3 +56,6 @@ if(memberInfoFlag.HasFlags(PartyMemberInfoFlag.Mastery))
     4   uint    memberInfo.SecondaryMastery
 }
 ```
+
+Related pages:
+* [[PartyMemberInfoFlag]]
