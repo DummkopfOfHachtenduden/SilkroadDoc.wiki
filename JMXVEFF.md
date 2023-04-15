@@ -4,7 +4,7 @@
 4   string  version // "0011", "0012", "0013"
 if(version == "0012" || version == "0013")
 {
-    4   int version12Int0
+    4   float rootScale
 }
 if(version == "0013")
 {
