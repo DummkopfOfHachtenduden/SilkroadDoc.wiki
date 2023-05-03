@@ -33,10 +33,9 @@ for (int z = 0; z < 6; z++)
 {
     for (int x = 0; x < 6; x++)
     {
-        2   ushort  wTemp   // ASSERT(wTemp == 0)
 
         // Objects can appear in multiple blocks but should be unique per lod group        
-        for (int lodGroupIndex = 0; lodGroupIndex < 3; lodGroupIndex++)
+        for (int lodGroupIndex = 0; lodGroupIndex < 4; lodGroupIndex++)
         {
             2   ushort  mapObjInfoCount
             foreach(mapObjInfo)
