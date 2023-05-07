@@ -48,7 +48,8 @@ for (int z = 0; z < 6; z++)
                 2   short   mapObjInfo.Short0
                 1   byte    mapObjInfo.IsBig            // exeeds region size
                 1   byte    mapObjInfo.IsStruct         // has "objectstring.ifo"
-                2   ushort  mapObjInfo.RegionID         //
+                1   ubyte   mapObjInfo.RegionID_x 
+                1   ubyte   mapObjInfo.RegionID_y
             }
         }
     }
