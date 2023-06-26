@@ -16,7 +16,12 @@ for (int zBlock = 0; zBlock < 6; zBlock++)
             for (int x = 0; x < 17; x++)
             {
                 4   float   vertex.Height
-                2   ushort  vertex.Texture        //consists of 10-Bit TextureID & 6-Bit Flags SplatScale
+                
+                //    (MSB)                                                                        (LSB)
+                //bit | 15  | 14 | 13 | 12 | 11 | 10 | 09 | 08 | 07 | 06 | 05 | 04 | 03 | 02 | 01 | 00 |
+                //    |             Scale            |                   TextureID                     |
+                // TextureID corresponds to ID from tile2d.ifo
+                2   ushort  vertex.Texture
                 1   byte    vertex.Brightness     //lighting direction indicator?
             }
         }
