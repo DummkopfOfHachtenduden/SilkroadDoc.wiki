@@ -8,9 +8,6 @@ The root element that encloses all other elements, equivalent to `<html>`
 ## br
 Creates a line **br**eak. There is no end tag allowed here.
 
-![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/090f62bc-363e-43f3-b63a-53d6b266a1ac)
-
-
 Example:
 ```html
 <sml2>
@@ -18,47 +15,84 @@ This text<br>has<br>multiple line breaks>
 </sml2>
 ```
 
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/090f62bc-363e-43f3-b63a-53d6b266a1ac)
+
 ## p
 Defines a paragraph. 
-
-![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/c87a1092-83c2-40f0-917e-b98287b70783)
-
 
 ```html
 <sml2>After this text<p>There is a paragraph that stands alone</p>And more text</sml2>
 ```
 
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/c87a1092-83c2-40f0-917e-b98287b70783)
+
+### line_margin
+
+`line_margin` can be added to `p` to create spacing between text lines. Value is in pixels.
+
+```html
+<sml2>
+<strong>Line Margin 5</strong>
+<p line_margin="5">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.</p>
+<strong>Line Margin 10</strong>
+<p line_margin="10">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.</p>
+<strong>Line Margin 25</strong>
+<p line_margin="25">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.</p>
+</sml2>
+```
+
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/61054f20-fe89-4c28-9980-3c39d9daffae)
+
+
+### align
+
+`align` can be added to `p` to align the paragraph on the `left`, `center` or `right`.
+
+
+```html
+<sml2>
+<strong>Left align</strong>
+<p align="left">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.</p>
+<strong>Center align</strong>
+<p align="center">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.</p>
+<strong>Right align</strong>
+<p align="right">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.</p>
+</sml2>
+```
+
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/24b7bfec-94cc-40b4-ab8d-de2b1b61c644)
+
+
 ## left
 Forces text to be aligned on the left.
-
-![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/e198c43d-2ab7-40b3-8989-8c4d6d18d53a)
-
 
 Example:
 ```html
 <sml2><left>This text is left aligned</left></sml2>
 ```
 
+
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/e198c43d-2ab7-40b3-8989-8c4d6d18d53a)
+
 ## center
 Forces text to be aligned in the center
-
-![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/5d4a7091-4cfa-4761-91c5-9e80581b9eef)
-
 
 Example:
 ```html
 <sml2><center>This text is centered</center></sml2>
 ```
 
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/5d4a7091-4cfa-4761-91c5-9e80581b9eef)
+
 ## right
 Forces text to be aligned on the right
-
-![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/e94ae337-9876-4b42-9a96-477416b90b1c)
 
 Example:
 ```html
 <sml2><right>This text is right aligned</right></sml2>
 ```
+
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/e94ae337-9876-4b42-9a96-477416b90b1c)
 
 ## font
 Forces text to be rendered in a rich way.   
@@ -76,8 +110,6 @@ Example:
 
 Sets the font index to one of the [5 cached font styles created by the client.](https://www.elitepvpers.com/forum/sro-pserver-questions-answers/4882138-client-fontsize.html#post38640203).
 
-![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/fca0b617-671c-4c1b-b137-e373d86e4645)
-
 Example:
 ```html
 <sml2>
@@ -88,6 +120,8 @@ Example:
 <font index="4">Font Index 4</font><br>
 </sml2>
 ```
+
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/fca0b617-671c-4c1b-b137-e373d86e4645)
 
 ### style
 
@@ -113,8 +147,6 @@ Sets the style of the font
 
 Sets the color of the font
 
-![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/674f90f5-4330-4a25-9a78-1745aac0f871)
-
 ```html
 <sml2>
 <font color="255,255,0,0">Font with red foreground</font><br>
@@ -122,13 +154,11 @@ Sets the color of the font
 <font color="255,0,0,255">Font with blue foreground</font><br>
 </sml2>
 ```
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/674f90f5-4330-4a25-9a78-1745aac0f871)
 
 ### bgcolor
 
 Sets the background color for the font
-
-![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/2fbdb575-e459-49fe-85d5-f5f43621db10)
-
 
 ```html
 <sml2>
@@ -138,10 +168,58 @@ Sets the background color for the font
 </sml2>
 ```
 
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/2fbdb575-e459-49fe-85d5-f5f43621db10)
+
 ## strong
+Renders text as strong which is just shorter way of saying bold.
+
+```html
 <sml2><strong>This text is strong.</strong></sml2>
+```
 
 ## table
+
+Creates a table layout for the text.
+
+Example:
+```html
+<sml2>
+<table>
+  <tr>
+    <td>Name</td>
+    <td>Chance</td>
+  </tr>
+  <tr>
+    <td><img src="icon\item\etc\hp_potion_01.ddj"> HP Recovery Herb</td>
+    <td>15%</td>
+  </tr>
+  <tr>
+    <td><img src="icon\item\etc\hp_potion_02.ddj"> HP Recovery Potion (Small)</td>
+    <td>15%</td>
+  </tr>
+  <tr>
+    <td><img src="icon\item\etc\hp_potion_03.ddj"> HP Recovery Potion (Medium)</td>
+    <td>15%</td>
+  </tr>
+  <tr>
+    <td><img src="icon\item\etc\hp_potion_04.ddj"> HP Recovery Potion (Large)</td>
+    <td>15%</td>
+  </tr>
+  <tr>
+    <td><img src="icon\item\etc\hp_potion_05.ddj"> HP Recovery Potion (X-Large)</td>
+    <td>15%</td>
+  </tr>
+  <tr>
+    <td><img src="icon\item\etc\hp_spotion_01.ddj"> HP Recovery Grain (Small)</td>
+    <td>10%</td>
+  </tr>
+</table>
+</sml2>
+```
+
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/261a3c10-7ae2-4bca-b858-0707b9200524)
+
+
 ### width
 ### height
 ### border
