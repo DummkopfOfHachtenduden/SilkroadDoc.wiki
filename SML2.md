@@ -341,28 +341,65 @@ Aligns the content of the cell vertically `top`, `middle` or `bottom`
 Creates a table row
 
 ```html
+<sml2>
+<table>
 <tr>
   <td>Column 1</td>
   <td>Column 2</td>
 <tr>
+</table>
+</sml2>
 ```
 
 ### height
 Sets the height of the table row in pixels
 
 ```html
+<sml2>
+<table>
 <tr height="25">
   <td>Column 1</td>
   <td>Column 2</td>
 </tr>
+</table>
+</sml2>
 ```
 
 
 ## img
+Adds an image to the text.
+
 ### src
+**Required**   
+**File has to be within Media.pk2**
+
+```html
+<sml2><img src="icon\item\etc\hp_potion_01.ddj"></sml2>
+```
+
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/4ca1b7bc-2eb1-4aca-a821-0ab7931f3843)
+
+
 ### uv
+
 ### width
+Sets the width of the image in pixels
+
+```html
+<sml2><img src="icon\item\etc\hp_potion_01.ddj" width="64" height="64"></sml2>
+```
+
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/62271d38-3379-4318-bd2d-b66ea07f09ff)
+
 ### height
+Sets the height of the image in pixels
+
+```html
+<sml2><img src="icon\item\etc\hp_potion_01.ddj" width="64" height="64"></sml2>
+```
+
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/62271d38-3379-4318-bd2d-b66ea07f09ff)
+
 ### set_id
 ### abs_pos
 
