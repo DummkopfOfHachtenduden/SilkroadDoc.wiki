@@ -223,28 +223,139 @@ Example:
 
 ![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/261a3c10-7ae2-4bca-b858-0707b9200524)
 
-
 ### width
+Width of the table in pixels
+
+```html
+<sml2><table width="100"></table></sml2>
+```
+
 ### height
+Height of the table in pixels
+
+```html
+<sml2><table width="300"></table></sml2>
+```
+
 ### border
+Border width in pixels
+
+```html
+<sml2><table border="2"></table></sml2>
+```
+
 ### bordercolor
+Border color
+
+```html
+<sml2><table bordercolor="255,255,0,0"></table></sml2>
+```
+
 ### cellpadding
+Adds padding to the inside of the cell in pixels.
+
+```html
+<sml2><table cellpadding="5"></table></sml2>
+```
+
 ### align
-left|center|right
+Aligns the content of the cells `left`, `center` or `right`
+
+```html
+<sml2><table cellpadding="5"></table></sml2>
+```
 
 ## td
+Creates a table data cell
+
+```html
+<sml2>
+   <table>
+    <tr>
+      <td>Column 1</td>
+      <td>Column 2</td>
+    <tr>
+  </table>
+</sml2>
+```
+
 ### width
+Sets the width of the cell
+
+```html
+<sml2>
+   <table>
+    <tr>
+      <td width="50">Column 1</td>
+      <td width="120">Column 2</td>
+    <tr>
+  </table>
+</sml2>
+```
+
 ### height
+Sets the height of the cell
+
+```html
+<sml2>
+   <table>
+    <tr>
+      <td height="25">Column 1</td>
+      <td height="35">Column 2</td>
+    <tr>
+  </table>
+</sml2>
+```
+
 ### colspan
+Sets number of columns this cell spans across
+
+```html
+<sml2>
+   <table>
+    <tr>
+      <td">Header 1</td>
+      <td">Header 2</td>
+    <tr>
+    <tr>
+      <td colspan="2">Column</td>
+    <tr>    
+  </table>
+</sml2>
+```
+
 ### rowspan
+Sets number of rows this cell spans across
+
 ### bgcolor
+Sets the background color of the cell
+
 ### align
-left|center|right
+Aligns the content of the cell `left`, `center` or `right`
+
 ### valign
-top|middle|bottom
+Aligns the content of the cell vertically `top`, `middle` or `bottom`
 
 ## tr
+Creates a table row
+
+```html
+<tr>
+  <td>Column 1</td>
+  <td>Column 2</td>
+<tr>
+```
+
 ### height
+Sets the height of the table row in pixels
+
+```html
+<tr height="25">
+  <td>Column 1</td>
+  <td>Column 2</td>
+</tr>
+```
+
 
 ## img
 ### src
