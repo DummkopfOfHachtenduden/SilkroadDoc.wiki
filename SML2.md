@@ -224,6 +224,44 @@ Example:
 
 ![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/261a3c10-7ae2-4bca-b858-0707b9200524)
 
+```html
+<sml2>
+<table border="1" bordercolor="255,100,100,200">
+  <tr>
+    <td bgcolor="255,63,63,150" align="center" valign="middle">Name</td>
+    <td bgcolor="255,63,63,150" align="center" valign="middle">Chance</td>
+  </tr>
+  <tr>
+    <td valign="middle"><img src="icon\item\etc\hp_potion_01.ddj"> HP Recovery Herb</td>
+    <td align="right" valign="middle">15%</td>
+  </tr>
+  <tr>
+    <td valign="middle"><img src="icon\item\etc\hp_potion_02.ddj"> HP Recovery Potion (Small)</td>
+    <td align="right" valign="middle">15%</td>
+  </tr>
+  <tr>
+    <td valign="middle"><img src="icon\item\etc\hp_potion_03.ddj"> HP Recovery Potion (Medium)</td>
+    <td align="right" valign="middle">15%</td>
+  </tr>
+  <tr>
+    <td valign="middle"><img src="icon\item\etc\hp_potion_04.ddj"> HP Recovery Potion (Large)</td>
+    <td align="right" valign="middle">15%</td>
+  </tr>
+  <tr>
+    <td valign="middle"><img src="icon\item\etc\hp_potion_05.ddj"> HP Recovery Potion (X-Large)</td>
+    <td align="right" valign="middle">15%</td>
+  </tr>
+  <tr>
+    <td><img src="icon\item\etc\hp_spotion_01.ddj"> HP Recovery Grain (Small)</td>
+    <td align="right" valign="middle">10%</td>
+  </tr>
+</table>
+</sml2>
+```
+
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/a9c06ba8-6fee-4a71-99c2-a21b20652665)
+
+
 ### width
 Width of the table in pixels
 
