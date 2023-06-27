@@ -1,6 +1,10 @@
 # Specification for the "Silkroad Markup Language 2"
 
 > **Line breaks from the examples need to be removed!**
+- - -
+[PML_TAG](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/wiki/PML_TAG)
+
+[PML_TAG_COMMAND](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/wiki/PML_TAG_COMMAND)
 
 ## sml2
 The root element that encloses all other elements, equivalent to `<html>`
