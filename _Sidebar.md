@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Formats|formats]]
+- [[File Formats|formats]]
 - [[Packets]]
    - [[Global packets|global-packets]]
    - [[Gateway packets|gateway-packets]]
