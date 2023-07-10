@@ -39,7 +39,7 @@ if(requireCollisionMatrix)
 for (int i = 0; i < mtrlSetCnt; i++)
 {
     //CPrimMtrlSet
-    4   uint    iMtrlID
+    4   uint    textureType // From SRO_VT_SHARD.dbo._RefObjChar
     4   uint    mtrlPath.Length
     *   string  mtrlPath
 }
