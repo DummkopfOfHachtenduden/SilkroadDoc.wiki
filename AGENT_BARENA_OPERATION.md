@@ -227,3 +227,12 @@ switch(barenaOperation)
 
 See also
 * [[BArenaOperation]]
+* [[BArenaUpdate]]
+* [[BArenaGameType]]
+* [[BArenaGameTypeMask]]
+* [[BArenaMatchType]]
+* [[BArenaGameResult]]
+* [[BArenaTeam]]
+* [[BArenaRequestType]]
+
+
