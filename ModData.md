@@ -137,7 +137,7 @@ if(flag & 4)
 4   uint    particleCount
 for (int i = 0; i < particleCount; i++)
 {
-    4   uint    particle.IsEnabled       // != 0
+    4   uint    particle.IsRelativeToOrigin       // != 0
 
     4   uint    particle.File.Length
     *   string  particle.File           //.efp
