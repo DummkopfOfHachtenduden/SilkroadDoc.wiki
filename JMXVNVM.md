@@ -166,3 +166,7 @@ for (int i = 0; i < 6 * 6; i++)
 }
 //EOF
 ```
+
+See also:
+* [[EdgeFlags]]
+* [[EdgeDirection]]
