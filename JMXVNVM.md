@@ -111,7 +111,7 @@ for (int edgeIndex = 0; edgeIndex < internalEdgeCount; edgeIndex++)
     8   Vector2 edge.Min
     8   Vector2 edge.Max 
 
-    1   byte    edge.Flag               // see EdgeFlag.cs
+    1   byte    edge.Flag               // see EdgeFlag
     1   byte    edge.AssocDirection[0]  // see EdgeDirection -> index for m_EdgeList
     1   byte    edge.AssocDirection[1]  // see EdgeDirection -> index for m_EdgeList
 
@@ -168,5 +168,5 @@ for (int i = 0; i < 6 * 6; i++)
 ```
 
 See also:
-* [[EdgeFlags]]
+* [[EdgeFlag]]
 * [[EdgeDirection]]
