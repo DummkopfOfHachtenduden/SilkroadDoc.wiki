@@ -13,29 +13,32 @@ When an object instance is placed a running unique ID (LocalUID) is created. The
 An object instance is therefore owned by a `RTNavMeshTerrain` when it's RegionID (file name) matches the instance's RegionID.
 
 ```cs
-//ObjectList (Instances)
+//ObjectList (Object instances)
 2   short  objCount
 for (int objIndex = 0; objIndex < objCount; objIndex++)
 {   
     // MapObject
     {
-        4   int    obj.AssetID             // used to look up the asset (.bsr/.cpd) from MapObjectIndex
-        12  Vector3 obj.LocalPosition            // position local to the region
+        4   int    obj.AssetID              // used to look up the asset (.bsr/.cpd) from MapObjectIndex (object.ifo)
+        12  Vector3 obj.LocalPosition       // position local to the region
         2   short   obj.Type                // -1 = Static, 0 = SkinedNavMesh?
         4   float   obj.Yaw                 // Rotation around the Y axis (height)
         2   short   obj.LocalUID            // UID within region
         // WorldUID = (obj->RegionID << 16) | obj->LocalUID
 
         2   short   obj.Short0              // ?
-        1   bool    obj.IsBig               // Object is big, used bypass distance culling? to render   landmarks (gates, bridges, etc...)
-        1   bool    obj.IsStruct            // Object is a structure and requires an objectstring.ifo entry     with additional info
-        2   ushort  obj.RID                 // RegionID this object belongs to
+        1   bool    obj.IsBig               // Object is big, used bypass distance culling? to render landmarks (gates, bridges, etc...)
+        1   bool    obj.IsStruct            // Object is a structure and requires an objectstring.ifo entry with additional info
+        2   ushort  obj.RID                 // RegionID this object belongs to (origin region)
     }
 
-    // links a GlobalEdge of this instance to a GlobalEdge of another instance avaiable within the region.
+    // links a GlobalEdge of `this` object instance to a GlobalEdge of another object instance avaiable within the same `RTNavMeshTerrain`. 
     2   ushort  linkEdgeCount
     for (int i = 0; i < linkEdgeCount; i++)
     {
+        // Values of `-1` here are temporarily invalid. Picture 3 regions (left, center, right) with an object owned by them each. The left and right 
+           object are connected to the center object. All 3 objects will be included in every regions object list because of the linkage regardless of 
+           bounding box intersection with the region.
         2   short  linkEdge.LinkedObjID         // index from ObjectList
         2   short  linkEdge.LinkedObjEdgeID     // other object's edge
         2   short  linkEdge.EdgeID              // this object's edge
@@ -57,10 +60,11 @@ The mimimum size of a cell is 20x20 units, the maximum size is 960x960 units (2x
 4   int    openCellCount       // number of cells considered walkable
 for (int cellIndex = 0; cellIndex < totalCellCount; cellIndex++)
 {
+    // NavRect
     8   Vector2 cell.Min
     8   Vector2 cell.Max 
     
-    1   byte    cellObjCount        // number of objects within this cell
+    1   byte    cellObjCount        // number of object instances within this cell
     for (int i = 0; i < cellObjCount; i++)
         2   ushort  objIndex        // index from ObjectList
 }
@@ -81,14 +85,14 @@ for (int edgeIndex = 0; edgeIndex < globalEdgeCount; edgeIndex++)
 {
     // NavLine
     8   Vector2 edge.Min
-    8   Vector2 edge.Max 
+    8   Vector2 edge.Max
 
     1   byte    edge.Flag               // see EdgeFlag
     1   byte    edge.AssocDirection[0]  // see EdgeDirection -> index for m_EdgeList
-    1   byte    edge.AssocDirection[1]  // see EdgeDirection -> index for m_EdgeList
+    1   byte    edge.AssocDirection[1]  // see EdgeDirection -> index for m_EdgeList (-1 if Blocked)
 
-    2   short  edge.AssocCell[0]       // quad cell index
-    2   short  edge.AssocCell[1]       // quad cell index (-1 if Blocked)
+    2   short  edge.AssocCell[0]       // quad cell index -> index for pCell.m_CellList
+    2   short  edge.AssocCell[1]       // quad cell index -> index for pCell.m_CellList (-1 if Blocked)
     
     2   short  edge.AssocRegion[0]     // RegionID
     2   short  edge.AssocRegion[1]     // RegionID (-1 if Blocked)
@@ -96,8 +100,8 @@ for (int edgeIndex = 0; edgeIndex < globalEdgeCount; edgeIndex++)
 ```
 
 ## RTNavMeshEdgeInternal
-An RTNavMeshEdgeInternal, also known as a LocalLinker, describes a line and a link between two RTNavMeshCellQuads **within** the RTNavMeshTerrain.
-The line may be the entire side of the cells rectangle or sub-segment of it.
+An RTNavMeshEdgeInternal, also known as a LocalLinker, describes a line and a link between two RTNavMeshCellQuads **within** the same RTNavMeshTerrain.
+The line may be the entire side of the cell's rectangle or sub-segment of it.
 The link is bidirectional.
 
 ![RTNavMeshEdgeInternal](Images/RTNavMeshEdgeInternal.PNG)
@@ -112,8 +116,8 @@ for (int edgeIndex = 0; edgeIndex < internalEdgeCount; edgeIndex++)
     8   Vector2 edge.Max 
 
     1   byte    edge.Flag               // see EdgeFlag
-    1   byte    edge.AssocDirection[0]  // see EdgeDirection -> index for m_EdgeList
-    1   byte    edge.AssocDirection[1]  // see EdgeDirection -> index for m_EdgeList
+    1   byte    edge.AssocDirection[0]  // see EdgeDirection -> index for pCell.m_EdgeList
+    1   byte    edge.AssocDirection[1]  // see EdgeDirection -> index for pCell.m_EdgeList (-1 if Blocked)
 
     2   ushort  edge.AssocCell[0]       // index from NavMeshCellQuad
     2   ushort  edge.AssocCell[1]       // index from NavMeshCellQuad (-1 if Blocked)
@@ -130,9 +134,9 @@ A NavMeshTile is 20x20 units in size.
 //TileMap (96 * 96)
 for (int i= 0; i < 96 * 96; i++)
 {
-    4   int     tile.CellID         // The Cell this tile belongs to
-    2   ushort  tile.Flag           // 1 = Blocked
-    2   ushort  tile.TextureID      // ID from Tile2D.ifo (replaced at runtime with SoundFlag)
+    4   int     tile.CellID         // The `QuadCell` this `Tile` belongs to
+    2   ushort  tile.Flag           // 1 = Blocked everything else is unknown. Split into 2 bytes?
+    2   ushort  tile.TextureID      // ID from TextureIndex (Tile2D.ifo) (replaced at runtime with SoundFlag for foot-step sounds)
 }
 ```
 
