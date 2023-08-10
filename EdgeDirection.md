@@ -1,10 +1,10 @@
 ```cs
-// Direction relative to origin from axis
 enum EdgeDirection : byte
 {
-    Left = 0,
-    Bottom = 1,
-    Right = 2,
-    Top = 3
+    Invalid = -1, // Blocked Cell
+    North = 0,
+    East = 1,
+    South = 2,
+    West = 3,
 }
 ```
