@@ -3,7 +3,7 @@ Creates an effect at a specific position.
 ## Parameters
 | Nr.           | Name                  | Type    | Value range      |
 | ------------- | ------------          | ------- | ---------------- |
-| 1.            | EffectName            | string  | |
+| 1.            | EffectName            | string  | any | 
 | 2.            | Path                  | string  | "path\to\particle.efp" |
 | 3.            | RegionX               | int     | 0 - 255 |
 | 4.            | RegionZ               | int     | 0 - 128 |
