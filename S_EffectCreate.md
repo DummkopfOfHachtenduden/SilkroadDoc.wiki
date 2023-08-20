@@ -18,4 +18,4 @@ Creates an effect at a specific position.
 `S_EffectCreate eft01 "skill\europe\skill_change_condition_a.efp" 182 92 960.0 0.0 960.0 0.0 1.0 0`
 
 ## See also:
-[S_EffectRelease](S_EffectRelease.md)
+[S_EffectRelease](S_EffectRelease)
