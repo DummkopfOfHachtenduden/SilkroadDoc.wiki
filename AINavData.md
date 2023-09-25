@@ -36,6 +36,9 @@ for (int i = 0; i < blockCount; i++)
     }
 }
 
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/365b7faa-b954-4f7a-9746-85707e1adeff)
+
+
 // BlockLookupTable
 // A table that when given a start and goal block returns the index of the cell that should be used as subgoal in order to reach the actual goal.
 for(int goalBlockID = 0; goalBlockID < blockCount; goalBlockID++)
