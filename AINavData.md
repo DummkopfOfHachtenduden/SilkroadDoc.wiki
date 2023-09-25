@@ -36,7 +36,7 @@ for (int i = 0; i < blockCount; i++)
     }
 }
 
-![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/365b7faa-b954-4f7a-9746-85707e1adeff)
+![image](https://github-production-user-asset-6210df.s3.amazonaws.com/13951844/270408536-365b7faa-b954-4f7a-9746-85707e1adeff.png)
 
 
 // BlockLookupTable
