@@ -36,9 +36,6 @@ for (int i = 0; i < blockCount; i++)
     }
 }
 
-![image](https://github-production-user-asset-6210df.s3.amazonaws.com/13951844/270408536-365b7faa-b954-4f7a-9746-85707e1adeff.png)
-
-
 // BlockLookupTable
 // A table that when given a start and goal block returns the index of the cell that should be used as subgoal in order to reach the actual goal.
 for(int goalBlockID = 0; goalBlockID < blockCount; goalBlockID++)
@@ -75,6 +72,9 @@ Some RefBlocks in AINavData may have be computed based on simplified mesh versio
 The simplified mesh is a retriangulated version of the original with only the most important points and some additional Steiner points. The actual algorithm is unknown to me but you may reverse engineer it at vsro_client.sub_0044BF10. It's also possible to patch the client into dumping these as the simplification code is still included despite not being used there.
 
 ### Examples
+
+![table](https://github-production-user-asset-6210df.s3.amazonaws.com/13951844/270408536-365b7faa-b954-4f7a-9746-85707e1adeff.png)
+
 Unsmoothed paths generated with AINavData.
 ![full path](https://user-images.githubusercontent.com/13951844/162995538-c3ff05d8-9137-462a-8751-41542b18387b.PNG)
 ![image](https://user-images.githubusercontent.com/13951844/163001105-79e07759-cdf4-4fe8-a2f8-94e270d5faa6.png)
