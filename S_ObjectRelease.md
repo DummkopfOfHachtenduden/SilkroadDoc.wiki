@@ -9,4 +9,4 @@ Releases (despawns) a script object.
 `10.5 S_ObjectRelease obj01`
 
 ## See also
-[S_ObjectCreate](S_ObjectCreate.md)
+[S_ObjectCreate](S_ObjectCreate)
