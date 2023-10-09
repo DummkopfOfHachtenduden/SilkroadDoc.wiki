@@ -37,8 +37,8 @@ for (int objIndex = 0; objIndex < objCount; objIndex++)
     for (int i = 0; i < linkEdgeCount; i++)
     {
         // Values of `-1` here are temporarily invalid. Picture 3 regions (left, center, right) with an object owned by them each. The left and right 
-           object are connected to the center object. All 3 objects will be included in every regions object list because of the linkage regardless of 
-           bounding box intersection with the region.
+        // object are connected to the center object. All 3 objects will be included in every regions object list because of the linkage regardless of 
+        // bounding box intersection with the region.
         2   short  linkEdge.LinkedObjID         // index from ObjectList
         2   short  linkEdge.LinkedObjEdgeID     // other object's edge
         2   short  linkEdge.EdgeID              // this object's edge
