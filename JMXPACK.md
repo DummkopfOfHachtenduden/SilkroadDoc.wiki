@@ -27,3 +27,35 @@ public struct PackFileEntry
     2   byte[]  Padding         // So blowfish can be used directly on the structure
 }
 ```
+
+### ImHex pattern
+```hexpat
+struct PackFileHeader
+{
+    char Signature[30];
+    u32 Version;
+    bool Encrypted;
+    u8 Checksum[16];
+    u8 Reserved[205];
+};
+
+struct PackFileEntry
+{
+    u8 Type;
+    char Name[89];
+    u64 CreateTime;
+    u64 ModifyTime;
+    u64 Position;
+    u32 Size;
+    u64 NextChain;
+    u16 Padding;
+};
+
+struct PackFileBlock
+{
+    PackFileEntry Entries[20];    
+};
+
+PackFileHeader header @ 0;
+PackFileBlock rootBlock @ 256;
+```
