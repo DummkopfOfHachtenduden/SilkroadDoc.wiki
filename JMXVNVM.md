@@ -151,7 +151,7 @@ for (int i = 0; i < 97 * 97; i++)
 }
 ```
 
-### PlaneMap
+## PlaneMap
 The PlaneMap describes a two-dimensional array of PlaneType and PlaneHeight.
 A NavMeshPlane is a flat and 320x320 units in size.
 A NavMeshPlane with PlaneType set to Ice is used when determining height above terrain.
@@ -171,6 +171,6 @@ for (int i = 0; i < 6 * 6; i++)
 //EOF
 ```
 
-See also:
+## See also:
 * [[EdgeFlag]]
 * [[EdgeDirection]]
