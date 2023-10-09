@@ -47,15 +47,15 @@ for (int objIndex = 0; objIndex < objCount; objIndex++)
 ```
 
 ## RTNavMeshCellQuad
-![RTNavMeshCellQuad](Images/RTNavMeshCellQuad.PNG)
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/60e9d851-976a-4756-9f28-f569707e363c)
 
 An RTNavMeshCellQuad is a type of **RTNavMeshCell** that describes a Quadratic (2D Rectangle) subsection of the region.
 It contains a list of indices to instances that are considered *inside* this cell.
 RTNavMeshCellQuad are generated from the NavMeshTile to form the biggest possible Quad.
-The mimimum size of a cell is 20x20 units, the maximum size is 960x960 units (2x2 RTNavMeshCellQuads per region).
+The minimum size of a cell is 20x20 units, the maximum size is 960x960 units (2x2 RTNavMeshCellQuads per region).
 
 ```cs
-//RTNavMeshCellQuad (Cells)
+//RTNavMeshCellQuad (Cells/Nodes)
 4   int    totalCellCount      // number of cells
 4   int    openCellCount       // number of cells considered walkable
 for (int cellIndex = 0; cellIndex < totalCellCount; cellIndex++)
@@ -76,10 +76,10 @@ An RTNavMeshEdgeGlobal, also known as a GlobalLinker, describes a line and a lin
 The line may be the entire side of the cells rectangle or sub-segment of it.
 The link is bidirectional.
 
-![RTNavMeshEdgeGlobal](Images/RTNavMeshEdgeGlobal.PNG)
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/b0ddd016-d71a-487b-ad89-2415f0d715a5)
 
 ```cs
-//RTNavMeshEdgeGlobal (OutlineEdges)
+//RTNavMeshEdgeGlobal (GlobalEdges, OutlineEdges)
 4   int    globalEdgeCount
 for (int edgeIndex = 0; edgeIndex < globalEdgeCount; edgeIndex++)
 {
@@ -91,8 +91,8 @@ for (int edgeIndex = 0; edgeIndex < globalEdgeCount; edgeIndex++)
     1   byte    edge.AssocDirection[0]  // see EdgeDirection -> index for m_EdgeList
     1   byte    edge.AssocDirection[1]  // see EdgeDirection -> index for m_EdgeList (-1 if Blocked)
 
-    2   short  edge.AssocCell[0]       // quad cell index -> index for pCell.m_CellList
-    2   short  edge.AssocCell[1]       // quad cell index -> index for pCell.m_CellList (-1 if Blocked)
+    2   short  edge.AssocCell[0]       // QuadCell index -> index for pCell.m_CellList
+    2   short  edge.AssocCell[1]       // QuadCell index -> index for pCell.m_CellList (-1 if Blocked)
     
     2   short  edge.AssocRegion[0]     // RegionID
     2   short  edge.AssocRegion[1]     // RegionID (-1 if Blocked)
@@ -104,7 +104,7 @@ An RTNavMeshEdgeInternal, also known as a LocalLinker, describes a line and a li
 The line may be the entire side of the cell's rectangle or sub-segment of it.
 The link is bidirectional.
 
-![RTNavMeshEdgeInternal](Images/RTNavMeshEdgeInternal.PNG)
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/1f8aa543-d682-40f9-8b39-9a230bdaa103)
 
 ```cs
 //RTNavMeshEdgeInternal (InlineEdges)
@@ -119,8 +119,8 @@ for (int edgeIndex = 0; edgeIndex < internalEdgeCount; edgeIndex++)
     1   byte    edge.AssocDirection[0]  // see EdgeDirection -> index for pCell.m_EdgeList
     1   byte    edge.AssocDirection[1]  // see EdgeDirection -> index for pCell.m_EdgeList (-1 if Blocked)
 
-    2   ushort  edge.AssocCell[0]       // index from NavMeshCellQuad
-    2   ushort  edge.AssocCell[1]       // index from NavMeshCellQuad (-1 if Blocked)
+    2   short  edge.AssocCell[0]       // QuadCell index -> index for pCell.m_CellList
+    2   short  edge.AssocCell[1]       // QuadCell index -> index for pCell.m_CellList (-1 if Blocked)
 }
 ```
 
@@ -128,20 +128,20 @@ for (int edgeIndex = 0; edgeIndex < internalEdgeCount; edgeIndex++)
 The TileMap describes a two-dimensional array of NavMeshTiles.
 A NavMeshTile is 20x20 units in size.
 
-![RTNavMeshEdgeGlobal](Images/RTNavMeshEdgeGlobal.PNG)
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/65dbc3be-be55-47b6-9906-7087fd7f1aed)
 
 ```cs
 //TileMap (96 * 96)
 for (int i= 0; i < 96 * 96; i++)
 {
     4   int     tile.CellID         // The `QuadCell` this `Tile` belongs to
-    2   ushort  tile.Flag           // 1 = Blocked everything else is unknown. Split into 2 bytes?
+    2   ushort  tile.Flag           // 1 = Blocked, everything else is kinda unknown. Split into 2 bytes?
     2   ushort  tile.TextureID      // ID from TextureIndex (Tile2D.ifo) (replaced at runtime with SoundFlag for foot-step sounds)
 }
 ```
 
 ## HeightMap
-The HeightMap describes a two-dimensional array of heights.
+The HeightMap describes a two-dimensional array of heights (vertex y-coordinates).
 
 ```cs
 //HeightMap (97 * 97)
