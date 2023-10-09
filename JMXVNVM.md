@@ -170,6 +170,120 @@ for (int i = 0; i < 6 * 6; i++)
 }
 //EOF
 ```
+## ImHex Pattern (JMXNVM.hexpat)
+
+Allows for crude editing capabilities using [ImHex](https://github.com/WerWolv/ImHex)
+
+```
+#pragma array_limit 4294967296
+
+struct Vector2
+{
+    float X;
+    float Y;
+};
+
+struct Vector3
+{
+    float X;
+    float Y;
+    float Z;
+};
+
+struct MapObject
+{
+    u32 AssetID;
+    Vector3 LocalPosition;
+    u16 Type;
+    float LocalYaw;
+    u16 LocalUID;
+    u16 Short0;
+    bool IsBig;
+    bool IsStruct;
+    u16 RID;
+};
+
+struct LinkEdge
+{
+   u16 LinkedObjID;
+   u16 LinkedObjEdgeID;
+   u16 EdgeID;
+};
+
+struct NavMeshObjInst
+{
+   MapObject Object;
+   u16 LinkEdgeCount;
+   LinkEdge LinkEdges[LinkEdgeCount];
+};
+
+struct NavRect
+{
+    Vector2 Min;
+    Vector2 Max;
+};
+
+struct NavCellQuad
+{
+    NavRect Rectangle;    
+    u8 ObjectIndexCount;
+    u16 ObjectIndices[ObjectIndexCount];
+};
+
+struct NavLine
+{
+    Vector2 Min;
+    Vector2 Max;
+};
+
+struct NavEdgeGlobal
+{
+    NavLine Line;    
+    u8 Flag;
+    u8 AssocDirection[2];    
+    u16 AssocCell[2];
+    u16 AssocRegion[2];
+};
+
+struct NavEdgeInternal
+{
+    NavLine Line;    
+    u8 Flag;
+    u8 AssocDirection[2];    
+    u16 AssocCell[2];
+};
+
+struct Tile
+{
+    u32 CellID;
+    u16 Flag;
+    u16 TextureID;
+};
+
+struct JMXNVM
+{
+    char Signature[12];
+    u16 ObjectCount;
+    NavMeshObjInst ObjectList[ObjectCount];
+    
+    u32 TotalCellCount;
+    u32 OpenCellCount;
+    NavCellQuad QuadCellList[TotalCellCount]; 
+    
+    u32 GlobalEdgeCount;
+    NavEdgeGlobal GlobalEdgeList[GlobalEdgeCount]; 
+        
+    u32 InternalEdgeCount;
+    NavEdgeInternal InternalEdgeList[InternalEdgeCount]; 
+    
+    Tile TileMap[96*96];
+    float HeightMap[97*97];
+    u8 PlaneTypeMap[6*6];
+    float PlaneHeightMap[6*6];
+};
+
+JMXNVM NavMesh @ 0;
+```
 
 ## See also:
 * [[EdgeFlag]]
