@@ -1,5 +1,5 @@
 ```cs
-enum EdgeDirection : byte
+enum EdgeDirection : sbyte
 {
     Invalid = -1, // Blocked Cell
     North = 0,
