@@ -131,20 +131,28 @@ for (int i = 0; i < dunBlockCnt; i++)
 ```
 
 ### 3D Block Lookup Grid
+
+Acceleration structure for translating 3D position inside the dungeon to possible dungeon blocks to be tested for containment.
+Represents a regular grid in three-dimensonal space. Every voxel of this grid is `200 x 200 x 200` units.
+Only voxels with block indices are saved to file.
+
+![image](https://github.com/DummkopfOfHachtenduden/SilkroadDoc/assets/13951844/017e43df-10ec-4210-9c00-0a02439dd7e3)
+
+
 ```cs
-//GridOffset (3D position to block lookup acceleration structure)
-4   uint    gridWidth
-4   uint    gridHeight
-4   uint    gridLength
-4   uint    gridBucketCount
-foreach(gridBucketCount)
+//GridOffset
+4   uint    gridWidth // Width in Voxels
+4   uint    gridHeight // Height in Voxels
+4   uint    gridLength // Length in Voxels
+4   uint    gridVoxelCount
+foreach(gridVoxelCount)
 {
     // | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 | 15 | 14 | 13 | 12 | 11 | 10 | 09 | 08 | 07 | 06 | 05 | 04 | 03 | 02 | 01 | 00 |
     // | Reserv. |                     Y-Index                     |                     Z-Index                     |                     X-Index                     |
-    4   uint    gridBucket.ID
+    4   uint    voxel.ID
 
-    4   uint    gridBucket.blockCount
-    *   uint[]  gridBucket.blockIndices
+    4   uint    voxel.blockCount
+    *   uint[]  voxel.blockIndices
 }
 ```
 
