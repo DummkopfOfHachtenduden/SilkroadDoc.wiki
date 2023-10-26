@@ -1,5 +1,4 @@
 ```cs
-```cs
 1   byte   result
 if(result)
 {
