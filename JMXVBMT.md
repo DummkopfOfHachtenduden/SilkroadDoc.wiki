@@ -17,7 +17,7 @@ for(int i = 0; i < mtrlCnt; i++)
     
     //CPrimMtrl::ReadDiffuseMap(pFM, &pMtrl->pMtrlDiffuseMap)
     {
-        4   uint    mtrl.DiffuseMap.Path.Length
+        4   uint    mtrl.DiffuseMap.Path.Length         // empty / 0 for some materials
         *   string  mtrl.DiffuseMap.Path
         4   float   mtrl.DiffuseMap.Float1
         1   byte    mtrl.DiffuseMap.Byte0
