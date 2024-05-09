@@ -44,7 +44,7 @@ foreach(controller)
 4   int     int2
 
 1   byte    byte2
-4   int     int3
+4   int     int3    // AttachToParent?
 1   byte    byte3
 
 *   EESource        viewModeSource      // "ViewNone", "ViewBillboard", ViewVBillboard", "ViewYBillboard"
