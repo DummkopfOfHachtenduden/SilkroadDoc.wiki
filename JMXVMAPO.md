@@ -4,9 +4,9 @@ The JMXVMAPO1001 file format describes placement of object instances in a world 
 ```cs
 12  char[]  Signature       //JMXVMAPO1001
 
-for (int z = 0; z < 6; z++)
+for (int zBlock = 0; zBlock < 6; zBlock++)
 {
-    for (int x = 0; x < 6; x++)
+    for (int xBlock = 0; xBlock < 6; xBlock++)
     {
         2   ushort  mapObjInfoCount
         foreach(mapObjInfo)
@@ -29,12 +29,12 @@ for (int z = 0; z < 6; z++)
 ```cs
 12  char[]  Signature       //JMXVMAPO1001
 
-for (int z = 0; z < 6; z++)
+for (int zBlock = 0; zBlock < 6; zBlock++)
 {
-    for (int x = 0; x < 6; x++)
+    for (int xBlock = 0; xBlock < 6; xBlock++)
     {
 
-        // Objects can appear in multiple blocks but should be unique per lod group        
+        // Objects can appear in multiple blocks but should be unique per LoD (Level of Details) group
         for (int lodGroupIndex = 0; lodGroupIndex < 4; lodGroupIndex++)
         {
             2   ushort  mapObjInfoCount
