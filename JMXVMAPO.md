@@ -11,13 +11,13 @@ for (int zBlock = 0; zBlock < 6; zBlock++)
         2   ushort  mapObjInfoCount
         foreach(mapObjInfo)
         {
-            4   uint    mapObjInfo.ObjID            //from m_sObjectInfo (object.ifo)
+            4   uint    mapObjInfo.ObjID            // from m_sObjectInfo (object.ifo)
             12  Vector3 mapObjInfo.LocalPosition    // relative to the region
             2   short   mapObjInfo.IsStatic         //0 = No, 0xFFFF = Yes
             4   float   mapObjInfo.Yaw
-            2   short   mapObjInfo.UID
+            2   short   mapObjInfo.UID              // Unique Id to track the same objects on multiple blocks
             2   short   mapObjInfo.Short0
-            1   byte    mapObjInfo.IsBig            // exeeds region size
+            1   byte    mapObjInfo.IsBig            // exceeds region size
             1   byte    mapObjInfo.IsStruct         // has "objectstring.ifo"
         }
         
@@ -33,20 +33,20 @@ for (int zBlock = 0; zBlock < 6; zBlock++)
 {
     for (int xBlock = 0; xBlock < 6; xBlock++)
     {
-
-        // Objects can appear in multiple blocks but should be unique per LoD (Level of Details) group
+        // Objects can appear in multiple blocks but should be unique per LoD (Level of Details) group.
+        // More level means fading quickly on distance.
         for (int lodGroupIndex = 0; lodGroupIndex < 4; lodGroupIndex++)
         {
             2   ushort  mapObjInfoCount
             foreach(mapObjInfo)
             {
-                4   uint    mapObjInfo.ObjID            //from m_sObjectInfo (object.ifo)
+                4   uint    mapObjInfo.ObjID            // from m_sObjectInfo (object.ifo)
                 12  Vector3 mapObjInfo.LocalPosition    // relative to the region
                 2   short   mapObjInfo.IsStatic         //0 = No, 0xFFFF = Yes
                 4   float   mapObjInfo.Yaw
-                2   short   mapObjInfo.UID
+                2   short   mapObjInfo.UID              // Unique Id to track the same objects on multiple blocks
                 2   short   mapObjInfo.Short0
-                1   byte    mapObjInfo.IsBig            // exeeds region size
+                1   byte    mapObjInfo.IsBig            // exceeds region size
                 1   byte    mapObjInfo.IsStruct         // has "objectstring.ifo"
 
                 // (MSB)                                                                       (LSB)
