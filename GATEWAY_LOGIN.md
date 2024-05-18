@@ -94,4 +94,4 @@ See also:
 * [[OperationType]]
 * [[LoginErrorCode]]
 * [[BlockType]]
-* [ImageCodeServer](http://www.elitepvpers.com/forum/sro-coding-corner/1320065-imagecodeserver-c.html)
+* [ImageCodeServer (C#)](http://www.elitepvpers.com/forum/sro-coding-corner/1320065-imagecodeserver-c.html)
