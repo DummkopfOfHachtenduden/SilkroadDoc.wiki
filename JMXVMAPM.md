@@ -35,8 +35,7 @@ for (int zBlock = 0; zBlock < 6; zBlock++)
         {
             for (int x = 0; x < 16; x++)
             {
-                1   byte    tile.Byte0
-                1   byte    tile.Byte1
+                2   ushort    tile.Flag        // 1 = Blocked manually
             }
         }
 
