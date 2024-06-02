@@ -7,7 +7,7 @@ for (int zBlock = 0; zBlock < 6; zBlock++)
 {
     for (int xBlock = 0; xBlock < 6; xBlock++)
     {
-        4   byte[]  block.Flag              //0 = None, 1 = Culled
+        4   uint    block.Flag              //0 = None, 1 = Culled
         2   ushort  block.EnvironmentID     //see "environment.ifo"
 
         //every block has 17 * 17 MapMeshVerticies
