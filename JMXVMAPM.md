@@ -1,5 +1,6 @@
 The JMXVMAPM1000 file format describes the map mesh of a world region.
 
+### File structure
 ```cs
 12  char[]  Signature      //JMXVMAPM1000
 
@@ -44,6 +45,39 @@ for (int zBlock = 0; zBlock < 6; zBlock++)
         20  byte[]  block.reserved            //reserved[0] = 1 in some blocks
     }
 }
+```
+
+### ImHex pattern
+```hexpat
+struct MapVertex
+{
+    float Height;
+    u16 TextureData;
+    u8 Brightness;
+};
+
+struct MapBlock
+{
+    u32 Flag;
+    u16 EnvironmentID;
+    MapVertex VertexMap[17*17];
+    u8 WaterType;
+    u8 WaterWaveType;
+    float WaterHeight;   
+    u16 TileMap[16*16];
+     
+    float HeightMax;
+    float HeightMin;
+    u8 reserved[20]; 
+};
+
+struct JMXVMAPM
+{
+    char Signature[12];
+    MapBlock Blocks[6*6];     
+};
+
+JMXVMAPM file @ 0;
 ```
 
 * [Credits to "The other place" for is initial release.](http://said.thathat.net/2009/07/silkroad-maps-smviewer-project.html)
