@@ -47,7 +47,7 @@ for (int zBlock = 0; zBlock < 6; zBlock++)
 }
 ```
 
-### ImHex pattern
+### [ImHex](https://imhex.werwolv.net/) pattern
 ```hexpat
 struct MapVertex
 {
