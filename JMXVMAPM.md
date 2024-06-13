@@ -39,9 +39,9 @@ for (int zBlock = 0; zBlock < 6; zBlock++)
             }
         }
 
-        4   float   chunk.HeightMax
-        4   float   chunk.HeightMin
-        20  byte[]  chunk.reserved  //reserved[0] = 1 in some blocks
+        4   float   block.HeightMax           // heighest point including objects
+        4   float   block.HeightMin           // lowest point including objects
+        20  byte[]  block.reserved            //reserved[0] = 1 in some blocks
     }
 }
 ```
