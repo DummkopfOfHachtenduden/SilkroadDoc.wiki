@@ -8,6 +8,24 @@ JMXVMAPT represents a baked terrain lightmap. It also includes a simplified per 
 *       byte[]  lightMapBuffer       // TextureBuffer
 ```
 
+# ImHex pattern
+```hexpat
+#pragma array_limit 4294967296
+//#include "dds.hexpat"
+
+struct JMXVMAPT
+{
+char Signature[12];
+u8 lightMap[96*96];
+u32 lightMapBufferSize;
+u32 lightMapTextureType;
+u8 lightMapBuffer[lightMapBufferSize]; //DDS
+};
+
+JMXVMAPT file @ 0;
+```
+
+
 ### Remarks
 lightMap is used to determine whether or not dynamic shadow casters should cast or be rendered with shadow tone.
 
