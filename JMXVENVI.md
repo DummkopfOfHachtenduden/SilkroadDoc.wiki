@@ -1,4 +1,4 @@
-JMXVENVI1003 represents the color grading / post processing effects over the course of the day.
+JMXVENVI1003 represents the color grading / post-processing effects over the course of the day.
 
 ```cs
 12  char[]  Signature                       // "JMXVENVI1003"
@@ -13,10 +13,10 @@ for (int i = 0; i < profileCount; i++)
     4   uint        profile.Name.Length
     *   string      profile.Name
     
-    4   uint        profile.string0.Length
-    *   string      profile.string0
-    4   uint        profile.string1.Length
-    *   string      profile.string1
+    4   uint        profile.DayBGM.Length
+    *   string      profile.DayBGM                 // obsolete; handled by regioninfo.txt & effectenvsnd.txt
+    4   uint        profile.NightBGM.Length
+    *   string      profile.NightBGM               // obsolete; handled by regioninfo.txt & effectenvsnd.txt
     
     *   ColorGraph  profile.SunColor
     *   ColorGraph  profile.SkyTopColor
@@ -25,8 +25,8 @@ for (int i = 0; i < profileCount; i++)
     *   ColorGraph  profile.Graph4
     *   ColorGraph  profile.TerrainAmbientColor
     *   ColorGraph  profile.TerrainShadowColor  //added in fileVersion 1003
-    *   FloatGraph  profile.Graph7
-    *   FloatGraph  profile.Graph8
+    *   FloatGraph  profile.FogNearPlane
+    *   FloatGraph  profile.FogFarPlane
     *   ColorGraph  profile.FogColor
     *   FloatGraph  profile.Graph10
     *   FloatGraph  profile.Graph11
