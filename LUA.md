@@ -21,7 +21,7 @@ Registers a function to be used for quests
 LuaInsertQuest(type_id,file_name,func_name)
 ```
 - PARAMETERS : 
-  - type_id (`int`) ─ ? (Always 1)
+  - type_id (`int`) ─ ? (1)
   - file_name (`string`) ─ Filename where is allocated the function to register
   - func_name (`string`) ─ Function name to register
 
@@ -38,7 +38,7 @@ Registers a function to be used as an event
 LuaInsertEvent(type_id,file_name,func_name)
 ```
 - PARAMETERS : 
-  - type_id (`int`) ─ ? (Always 1)
+  - type_id (`int`) ─ ? (1)
   - file_name (`string`) ─ Filename where is allocated the function to register
   - func_name (`string`) ─ Function name to register
 
@@ -68,12 +68,12 @@ LuaInsertNpc(3,"NPC_CH_EVENT_KISAENG1","NPC_CH_EVENT_KISAENG2","NPC_CH_EVENT_KIS
 ### LuaInsertDropItem
 Registers an item drop globally for all monsters
 ```jade
-LuaInsertDropItem(count,codenames,drop_ratios)
+LuaInsertDropItem(count,codenames,chances)
 ```
 - PARAMETERS : 
   - count (`int`) ─ Number of items to be set
   - codenames (`*args` as `string`) ─ Codename from item
-  - drop_chance (`*args` as `int` [0,100]) ─ Chance of drop as percent
+  - chances (`*args` as `int` in [0,100]) ─ Chance of drop the item in percent
 
 <sub>Example</sub>
 ```py
@@ -82,3 +82,36 @@ LuaInsertDropItem(2,"ITEM_ETC_MOON_GEM",100,"ITEM_ETC_MOON_POT",100)
 
 ---
 
+### SetEventOne
+Set text from the first trigger action on event
+```jade
+SetEventOne(event_id,codename,unk1,unk2,unk3)
+```
+- PARAMETERS : 
+  - event_id (`int`) ─ Unique identifier for the event
+  - codename (`string`) ─ Codename from the text reference
+  - unk1 (`int`) ─ ? (1)
+  - unk2 (`int`) ─ ? (1)
+  - unk3 (`int`) ─ ? (0, 1)
+
+<sub>Example</sub>
+```py
+EventID = 40008
+SetEventOne(EventID,"SN_QEV_LEVEL_CH_POTION",1,1,0)
+```
+
+---
+
+### SetEventTwo
+Set texts from all possible trigger actions on event
+```jade
+SetEventTwo(count,codenames)
+```
+- PARAMETERS : 
+  - count (`int`) ─ Number of codenames to be set
+  - codenames (`*args` as `string`) ─ Codenames from the text references
+
+<sub>Example</sub>
+```py
+SetEventTwo(2,"SN_TALK_QEV_LEVEL_CH_POTION_B","SN_TALK_COMMON_EXIT")
+```
