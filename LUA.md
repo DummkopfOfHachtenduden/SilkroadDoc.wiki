@@ -26,7 +26,7 @@ LuaInsertQuest(type_id,file_name,func_name)
   - func_name (`string`) ─ Function name to register
 
 <sub>Example</sub>
-```py
+```lua
 LuaInsertQuest(1,"quest.sct","QNO_SD_RE_001")
 ```
 
@@ -43,7 +43,7 @@ LuaInsertEvent(type_id,file_name,func_name)
   - func_name (`string`) ─ Function name to register
 
 <sub>Example</sub>
-```py
+```lua
 LuaInsertEvent(1,"event.sct","QEV_LEVEL_CH_POTION")
 ```
 
@@ -59,7 +59,7 @@ LuaInsertNpc(count,codenames)
   - codenames (`*args` as `string`) ─ Codenames from NPC
 
 <sub>Example</sub>
-```py
+```lua
 LuaInsertNpc(3,"NPC_CH_EVENT_KISAENG1","NPC_CH_EVENT_KISAENG2","NPC_CH_EVENT_KISAENG3")
 ```
 
@@ -73,10 +73,10 @@ LuaInsertDropItem(count,codenames,chances)
 - PARAMETERS : 
   - count (`int`) ─ Number of items to be set
   - codenames (`*args` as `string`) ─ Codename from item
-  - chances (`*args` as `int` in [0,100]) ─ Chance of drop the item in percent
+  - chances (`*args` as `int` in [0, 100]) ─ Chance of drop the item in percent
 
 <sub>Example</sub>
-```py
+```lua
 LuaInsertDropItem(2,"ITEM_ETC_MOON_GEM",100,"ITEM_ETC_MOON_POT",100)
 ```
 
@@ -95,7 +95,7 @@ SetEventOne(event_id,codename,unk1,unk2,unk3)
   - unk3 (`int`) ─ ? (0, 1)
 
 <sub>Example</sub>
-```py
+```lua
 EventID = 40008
 SetEventOne(EventID,"SN_QEV_LEVEL_CH_POTION",1,1,0)
 ```
@@ -112,6 +112,44 @@ SetEventTwo(count,codenames)
   - codenames (`*args` as `string`) ─ Codenames from the text references
 
 <sub>Example</sub>
-```py
+```lua
 SetEventTwo(2,"SN_TALK_QEV_LEVEL_CH_POTION_B","SN_TALK_COMMON_EXIT")
 ```
+
+---
+
+### InsertPayItemCodeName
+Registers the items that gonna be rewarded or exchanged in the process
+```jade
+InsertPayItemCodeName(count,codenames)
+```
+- PARAMETERS : 
+  - count (`int` in [0, 120]) ─ Number of codenames to be set
+  - codenames (`*args` as `string`) ─ Codenames from items
+
+<sub>Example</sub>
+```lua
+InsertPayItemCodeName(3,
+  "ITEM_ETC_E051123_AGILITY_SCROLL",
+  "ITEM_ETC_E051123_EVATION_SCROLL",
+  "ITEM_ETC_E051123_HIT_SCROLL"
+)
+```
+
+---
+
+### InsertPayItemRatio
+Registers the reward ratio for the items registered with [InsertPayItemCodeName](#InsertPayItemCodeName)
+```jade
+InsertPayItemRatio(count,ratios)
+```
+- PARAMETERS : 
+  - count (`int`) ─ Number of ratios to be set
+  - ratios (`*args` as `float`) ─ Percent values, the sum should give 100
+
+<sub>Example</sub>
+```lua
+InsertPayItemRatio(3,32.5,32.5,35)
+```
+
+---
