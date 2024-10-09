@@ -289,8 +289,6 @@ LuaShowMenu(MENU_TYPE_GREETING,EventID,idx,size,LuaNpcHandlerNum())
 
 ---
 
-LuaGetEventMenuResponse()
-
 ### LuaGetEventMenuResponse
 Gets the player actions response using the menu
 ```jade
@@ -433,3 +431,23 @@ idx = 2
 amount = 5
 LuaAddItem_EXT(EventID,0,amount,SYSOP_REASON_EVENT,0,0,idx)
 ```
+
+---
+
+### LuaGetPlayerLevel
+Gets the current level from the player talking
+```jade
+LuaGetPlayerLevel()
+```
+- RETURNS : (`int`) ─ Current level of the player
+
+---
+
+### LuaGetPlayerGender
+Gets the gender from the player talking
+```jade
+LuaGetPlayerGender()
+```
+- RETURNS : (`int`) ─ Gender type of the player
+  - 0 = Female
+  - 1 = Male
