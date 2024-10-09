@@ -83,7 +83,7 @@ LuaInsertDropItem(2,"ITEM_ETC_MOON_GEM",100,"ITEM_ETC_MOON_POT",100)
 ---
 
 ### SetEventOne
-Set text from the first trigger action on event
+Set text from the first action at npc talk
 ```jade
 SetEventOne(event_id,codename,unk1,unk2,unk3)
 ```
@@ -103,7 +103,7 @@ SetEventOne(EventID,"SN_QEV_LEVEL_CH_POTION",1,1,0)
 ---
 
 ### SetEventTwo
-Set texts from all possible trigger actions on event
+Sets a text list from all possible actions at npc talk
 ```jade
 SetEventTwo(count,codenames)
 ```
@@ -113,7 +113,10 @@ SetEventTwo(count,codenames)
 
 <sub>Example</sub>
 ```lua
-SetEventTwo(2,"SN_TALK_QEV_LEVEL_CH_POTION_B","SN_TALK_COMMON_EXIT")
+SetEventTwo(2,
+  "SN_TALK_QEV_LEVEL_CH_POTION_B",
+  "SN_TALK_COMMON_EXIT"
+)
 ```
 
 ---
@@ -179,7 +182,7 @@ InsertMenuStringList("NPC_CH_EVENT_KISAENG1", 5,
 ---
 
 ### LuaInsertFunctionStringList
-Register the callback function which handles the talking process from event
+Register a callback function which handles the talking process from npc
 ```jade
 LuaInsertFunctionStringList(unk1,unk2,callback_name)
 ```
@@ -192,7 +195,9 @@ LuaInsertFunctionStringList(unk1,unk2,callback_name)
 ```lua
 CONVERSATION_SINGLE = 0
 LuaInsertFunctionStringList(1,"CONVERSATION_SINGLE","KISAENG_LETTER_THANKS_Conversation")
+
 -- ...
+
 function KISAENG_LETTER_THANKS_Conversation(conversation_state,npc_codename)
   --- code here
 end
@@ -240,4 +245,52 @@ LuaGetCurPage()
 <sub>Example</sub>
 ```lua
 currentPage = LuaGetCurPage()
+if currentPage == 1 then
+-- code here
+elseif currentPage == 2 then
+-- code here
+else
+-- code here
+end
 ```
+
+---
+
+### LuaShowMenu
+Sets the dialog and the actions from menu to be shown at the next callback from [LuaInsertFunctionStringList](#LuaInsertFunctionStringList)
+```jade
+LuaShowMenu(type,actionlist_index_begin,actionlist_size,event_id)
+```
+- PARAMETERS : 
+  - type (`int`) ─ Type of dialog event to be shown 
+    - 5 = GREETING
+    - 3 = ACHIEVED
+    - 1 = NOT_ACHIEVED
+  - actionlist_index_begin (`int`) ─ Actions list index from [SetEventTwo](#SetEventTwo)
+  - actionlist_size (`int`) ─ Actions list size
+  - event_id (`int`) ─ Unique identifier for the event
+
+<sub>Example</sub>
+```lua
+SetEventTwo(2,
+  "SN_TALK_QEV_LEVEL_CH_POTION_A", -- index: 0
+  "SN_TALK_QEV_LEVEL_CH_POTION_B", -- index: 1
+  "SN_TALK_COMMON_EXIT" -- index: 2
+)
+
+-- ...
+
+MENU_TYPE_GREETING = 5
+-- [ SN_TALK_QEV_LEVEL_CH_POTION_B, SN_TALK_COMMON_EXIT ]
+idx = 1
+size = 2
+LuaShowMenu(MENU_TYPE_GREETING,EventID,idx,size,LuaNpcHandlerNum())
+```
+
+### LuaTerminateMenu
+Close the NPC talk
+```jade
+LuaTerminateMenu()
+```
+
+---
