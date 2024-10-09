@@ -272,7 +272,7 @@ LuaShowMenu(type,actionlist_index_begin,actionlist_size,event_id)
 
 <sub>Example</sub>
 ```lua
-SetEventTwo(2,
+SetEventTwo(3,
   "SN_TALK_QEV_LEVEL_CH_POTION_A", -- index: 0
   "SN_TALK_QEV_LEVEL_CH_POTION_B", -- index: 1
   "SN_TALK_COMMON_EXIT" -- index: 2
