@@ -287,10 +287,10 @@ size = 2
 LuaShowMenu(MENU_TYPE_GREETING,EventID,idx,size,LuaNpcHandlerNum())
 ```
 
+---
+
 ### LuaTerminateMenu
 Close the NPC talk
 ```jade
 LuaTerminateMenu()
 ```
-
----
