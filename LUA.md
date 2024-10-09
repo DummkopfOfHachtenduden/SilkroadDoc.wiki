@@ -210,7 +210,7 @@ Returns the unique id from NPC which is executing the current process
 ```jade
 LuaNpcHandlerNum()
 ```
-- RETURNS : (`int`) ─ unique id of NPC
+- RETURNS : (`int`) ─ unique identifier of NPC
 
 <sub>Example</sub>
 ```lua
@@ -259,7 +259,7 @@ end
 ### LuaShowMenu
 Sets the dialog and the actions from menu to be shown at the next callback from [LuaInsertFunctionStringList](#LuaInsertFunctionStringList)
 ```jade
-LuaShowMenu(type,actionlist_index_begin,actionlist_size,event_id)
+LuaShowMenu(type,actionlist_index_begin,actionlist_size,npc_id)
 ```
 - PARAMETERS : 
   - type (`int`) ─ Type of dialog event to be shown 
@@ -268,11 +268,11 @@ LuaShowMenu(type,actionlist_index_begin,actionlist_size,event_id)
     - 1 = NOT_ACHIEVED
   - actionlist_index_begin (`int`) ─ Actions list index from [SetEventTwo](#SetEventTwo)
   - actionlist_size (`int`) ─ Actions list size
-  - event_id (`int`) ─ Unique identifier for the event
+  - npc_id (`int`) ─ unique identifier of NPC
 
 <sub>Example</sub>
 ```lua
-SetEventTwo(3,
+SetEventTwo(2,
   "SN_TALK_QEV_LEVEL_CH_POTION_A", -- index: 0
   "SN_TALK_QEV_LEVEL_CH_POTION_B", -- index: 1
   "SN_TALK_COMMON_EXIT" -- index: 2
@@ -293,4 +293,34 @@ LuaShowMenu(MENU_TYPE_GREETING,EventID,idx,size,LuaNpcHandlerNum())
 Close the NPC talk
 ```jade
 LuaTerminateMenu()
+```
+
+---
+
+### LuaEventInQuireSameItem
+Check inventory items from player talking, used also to count them
+```jade
+LuaEventInQuireSameItem(unk1,codename,type,unk2)
+```
+- PARAMETERS : 
+  - unk1 (`int`) ─ ? (0)
+  - codename (`string`) ─ Codename of the item to search
+  - type (`int`) ─ Type of the searching method
+    - 0 = INQUIRE_SAMEITEM_OP_FIND_FIRST_SLOT ─ First inventory slot to be found
+    - 1 = INQUIRE_SAMEITEM_OP_COUNT_FIRST_ITEM ─ Count the stack from first inventory slot found
+    - 2 = INQUIRE_SAMEITEM_OP_COUNT_ALL_SAMEITEM ─ Count all inventory items found
+  - unk2 (`int`) ─ ? (-1)
+
+<sub>Example</sub>
+```lua
+function GetSlotFromItem(codename)
+  return LuaEventInQuireSameItem(0,codename,INQUIRE_SAMEITEM_OP_FIND_FIRST_SLOT,-1)
+end
+
+-- ...
+
+slot = GetSlotFromItem("ITEM_CH_BLADE_01_A")
+if slot > 0 then
+  -- item found
+end
 ```
