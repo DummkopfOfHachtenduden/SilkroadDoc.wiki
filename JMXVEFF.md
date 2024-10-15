@@ -286,7 +286,7 @@ foreach(color)
 4   int matrixCount
 foreach(matrix)
 {
-    4   Matrix4x4   matrix
+    64   Matrix4x4   matrix
 }
 ```
 
@@ -295,7 +295,7 @@ foreach(matrix)
 4   int vectorCount
 foreach(vector)
 {
-    4   Vector3   vector
+    12   Vector3   vector
 }
 ```
 
