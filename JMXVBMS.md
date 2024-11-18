@@ -46,7 +46,7 @@ for (int i = 0; i < vertexCount; i++)
     }
     if(VertexFlag & 0x800)
     {
-        32  *   morphingData    // TODO: Need sample
+        36  byte[]  morphingData    // TODO: Need sample
     }
     
     // Could contains information to stich submeshes into single runtime skinned mesh.
