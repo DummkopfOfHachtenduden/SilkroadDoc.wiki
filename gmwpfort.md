@@ -14,3 +14,36 @@ for(int wpIndex = 0; wpIndex < wpCount; wpIndex++)
         4   uint    wpLocation.WorldID
     }
 ```
+
+---
+
+## ImHex Pattern (gmwpfort.hexpat)
+Allows for crude editing capabilities using [ImHex](https://github.com/WerWolv/ImHex)
+```
+#pragma array_limit 4294967296
+
+struct Position
+{
+    u16 regionID;
+    u16 unk01;
+    float x;
+    float y;
+    float z;
+    u32 worldID;
+};
+
+struct Warp
+{
+    u32 nameLength;
+    char name[nameLength];
+    Position position;
+};
+
+struct GMWPFort
+{
+    u32 warpCount;
+    Warp warps[warpCount];
+};
+
+GMWPFort gmwpfort @ 0;
+```
