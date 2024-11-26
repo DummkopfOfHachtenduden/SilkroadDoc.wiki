@@ -42,3 +42,65 @@ for (int i = 0; i < subPrimCount; i++)
 ![ChinamanSkeleton](http://i.imgur.com/WMFbVfdl.png)
 ![ChinamanSkeletonHand](http://i.imgur.com/DaOyqpgl.png)
 ![RocSkeletonBlended](http://i.imgur.com/ggXclA7l.png)
+
+---
+
+## ImHex Pattern (jmxvbsk.hexpat)
+Allows for crude editing capabilities using [ImHex](https://github.com/WerWolv/ImHex)
+```c
+#pragma array_limit 4294967296
+#pragma pattern_limit 4294967296
+
+enum BoneType : u8
+{
+    CPrimBone = 0,
+    CPrimDummy = 1
+};
+
+struct Quaternion
+{
+    float X;
+    float Y;
+    float Z;
+    float W;
+};
+
+struct Vector3
+{
+    float X;
+    float Y;
+    float Z;
+};
+
+struct ChildBone
+{
+    u32 nameLenght;
+    char Name[nameLenght];
+};
+
+struct Bone
+{
+    u8 Type;
+    u32 nameLenght;
+    char Name[nameLenght];
+    u32 parentNameLenght;
+    char ParentName[parentNameLenght];
+    Quaternion RotationFromParent;
+    Vector3 TranslationFromParent;
+    Quaternion RotationFromOrigin;
+    Vector3 TranslationFromOrigin;
+    Quaternion RotationFromLocalArmature;
+    Vector3 TranslationFromLocalArmature;
+    u32 childCount;
+    ChildBone Children[childCount];
+};
+
+struct JMXVBSK
+{
+    char Signature[12];
+    u32 boneCount;
+    Bone Bones[boneCount];
+};
+
+JMXVBSK file @ 0;
+```
