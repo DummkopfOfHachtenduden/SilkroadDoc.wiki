@@ -34,4 +34,60 @@ foreach(animatedBone)
 
 ![Animation](http://i.imgur.com/UdjYFlt.gif)
 
+---
+
+## ImHex Pattern (jmxvban.hexpat)
+Allows for crude editing capabilities using [ImHex](https://github.com/WerWolv/ImHex)
+```c
+#pragma array_limit 4294967296
+#pragma pattern_limit 4294967296
+
+struct Quaternion
+{
+    float X;
+    float Y;
+    float Z;
+    float W;
+};
+
+struct Vector3
+{
+    float X;
+    float Y;
+    float Z;
+};
+
+struct Keyframe
+{
+    Quaternion Rotation;
+    Vector3 Translation;
+};
+
+struct AnimatedBone
+{
+    u32 boneNameLenght;
+    char BoneName[boneNameLenght];
+    u32 keyframeIndices;
+    Keyframe Keyframes[keyframeIndices];
+};
+
+struct JMXVBAN
+{
+    char Signature[12];
+    u32 Int0;
+    u32 Int1;
+    u32 NameLenght;
+    char Name[NameLenght];
+    u32 Duration;
+    u32 FramesPerSsecond;
+    u32 Type;
+    u32 keyframesCount;
+    u32 KeyframesTimings[keyframesCount];
+    u32 animatedBonesCount;
+    AnimatedBone AnimatedBones[animatedBonesCount];
+};
+
+JMXVBAN file @ 0;
+```
+
 * [Credits to theonly112 for is initial release.](http://www.elitepvpers.com/forum/sro-coding-corner/1992824-wip-silkroad-file-formats-bsr-bms-bmt-bsk-ban.html)
