@@ -137,7 +137,7 @@ if(flag & 4)
 4   uint    particleCount
 for (int i = 0; i < particleCount; i++)
 {
-    4   uint    particle.IsRelativeToOrigin       // != 0
+    4   uint    particle.IsRelativeToOrigin       //indicates position pivot
 
     4   uint    particle.File.Length
     *   string  particle.File           //.efp
@@ -151,7 +151,7 @@ for (int i = 0; i < particleCount; i++)
     
     // Initial settings?
     1   byte    particle.unkByte0
-    1   byte    particle.unkByte1
+    1   byte    particle.unkByte1           // 1 = Night time only
     1   byte    particle.unkByte2
     1   byte    particle.unkByte3
     if(particle.unkByte3 == 1)
