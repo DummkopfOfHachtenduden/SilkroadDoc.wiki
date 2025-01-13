@@ -65,6 +65,77 @@ for (uint i = 0; i < blockCount; i++)
 4   uint    int1    // expecting 0
 ```
 
+### Pattern for ImHex
+```hexpat
+#pragma array_limit 4294967296
+#pragma pattern_limit 4294967296
+
+struct RefEdge 
+{
+    u16 AssocCell0;
+    u16 AssocCell1;
+};
+
+struct RefBlockLink
+{
+    u32 ID;
+    u16 CellID;
+    u16 LinkedObjID;
+    u16 LinkedObjRefEdgeIndex;
+};
+
+struct RefBlock 
+{
+    u32 Index;
+    u32 CellCount;
+    u32 EdgeCount;
+    RefEdge Edges[CellCount*CellCount];
+    u32 LinkCount;
+    RefBlockLink Links[LinkCount];
+    
+};
+
+struct RefDungeon 
+{
+    u16 RegionID;
+    u32 BlockCount;
+    RefBlock Blocks[BlockCount];
+};
+
+
+struct Vector3
+{
+   float X;
+   float Y;
+   float Z;
+};
+
+struct SimpleDungeonBlock
+{
+    u32 EdgeCount;
+    Vector3 EdgeCenterPoints[EdgeCount];
+};
+
+struct SimpleDungeonData
+{
+   u16 RegionID;
+   u32 BlockCount;
+   SimpleDungeonBlock Blocks[BlockCount];   
+};
+
+struct AI_NAVIGATION 
+{
+    u8  Version;
+    u32 SimpleDungeonDataOffset;
+    RefDungeon refDungeon;
+    SimpleDungeonData simpleDungeonData @ SimpleDungeonDataOffset;
+    u32 Int1;
+};
+
+AI_NAVIGATION file @ 0;
+```
+
+
 ### Simplification
 Some RefBlocks in AINavData may have be computed based on simplified mesh versions resulting in a mismatch of cell indices if you use the original mesh. This has been the major reason why this format took so long to figure out in the fist place. 😄 
 ![room102 comparison](https://user-images.githubusercontent.com/13951844/162995455-5779a815-0c32-422c-85b4-b1ee53a29092.PNG)
