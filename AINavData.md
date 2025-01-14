@@ -89,7 +89,7 @@ struct RefBlock
     u32 Index;
     u32 CellCount;
     u32 EdgeCount;
-    RefCell Edges[CellCount*CellCount];
+    RefCell CellLookupTable[CellCount*CellCount];
     u32 LinkCount;
     RefBlockLink Links[LinkCount];
     
@@ -100,6 +100,8 @@ struct RefDungeon
     u16 RegionID;
     u32 BlockCount;
     RefBlock Blocks[BlockCount];
+    u16 BlockLookupTable[BlockCount*BlockCount];
+    u32 Int0;
 };
 
 
@@ -120,16 +122,16 @@ struct SimpleDungeonData
 {
    u16 RegionID;
    u32 BlockCount;
-   SimpleDungeonBlock Blocks[BlockCount];   
+   SimpleDungeonBlock Blocks[BlockCount];
+   u32 Int0;
 };
 
 struct AI_NAVIGATION 
 {
     u8  Version;
     u32 SimpleDungeonDataOffset;
-    RefDungeon refDungeon;
+    RefDungeon refDungeon;   
     SimpleDungeonData simpleDungeonData @ SimpleDungeonDataOffset;
-    u32 Int1;
 };
 
 AI_NAVIGATION file @ 0;
