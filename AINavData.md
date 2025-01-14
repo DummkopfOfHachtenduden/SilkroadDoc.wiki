@@ -89,7 +89,7 @@ struct RefBlock
     u32 Index;
     u32 CellCount;
     u32 EdgeCount;
-    RefEdge Edges[CellCount*CellCount];
+    RefCell Edges[CellCount*CellCount];
     u32 LinkCount;
     RefBlockLink Links[LinkCount];
     
