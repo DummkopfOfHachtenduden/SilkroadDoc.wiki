@@ -70,10 +70,10 @@ for (uint i = 0; i < blockCount; i++)
 #pragma array_limit 4294967296
 #pragma pattern_limit 4294967296
 
-struct RefEdge 
+struct RefCell
 {
-    u16 AssocCell0;
-    u16 AssocCell1;
+    u16 RefEdgeIndex0;
+    u16 RefEdgeIndex1;
 };
 
 struct RefBlockLink
