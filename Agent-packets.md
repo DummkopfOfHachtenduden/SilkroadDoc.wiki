@@ -2,11 +2,11 @@ Packets used when communicating with AgentServer (dispatched to ShardManager or 
 
 ### Academy
 
-* [[AccademyUpdateType]]
-* [[AccademyMemberInfoType]]
-* [[AccademyMemberClass]]
-* [[AccademyMemberDeleteReason]]
-* [[AccademyErrorCode]]
+* [[AcademyUpdateType]]
+* [[AcademyMemberInfoType]]
+* [[AcademyMemberClass]]
+* [[AcademyMemberDeleteReason]]
+* [[AcademyErrorCode]]
 
 C → S  | S → C  | Name |
 :-----:|:------:| ---- |
@@ -19,13 +19,13 @@ C → S  | S → C  | Name |
 0x7476 | 0xB476 | sro_client.008998F0
 0x7477 | 0xB477 | [[AGENT_ACADEMY_UPDATE_COMMENT]]
 0x7478 | 0xB478 | [[AGENT_ACADEMY_HONOR_RANK]]
-0x747A | 0xB47A | [[AGENT_ACCADEMY_MATCHING_REGISTER]]
-0x747B | 0xB47B | [[AGENT_ACCADEMY_MATCHING_CHANGE]]
-0x747C | 0xB47C | [[AGENT_ACCADEMY_MATCHING_DELETE]]
-0x747D | 0xB47D | [[AGENT_ACCADEMY_MATCHING_LIST]]
-0x747E | 0xB47E | [[AGENT_ACCADEMY_MATCHING_JOIN]]
-None | 0x747E | [[AGENT_ACCADEMY_MATCHING_REQUEST]]
-0x347F | None | [[AGENT_ACCADEMY_MATCHING_RESPONSE]]
+0x747A | 0xB47A | [[AGENT_ACADEMY_MATCHING_REGISTER]]
+0x747B | 0xB47B | [[AGENT_ACADEMY_MATCHING_CHANGE]]
+0x747C | 0xB47C | [[AGENT_ACADEMY_MATCHING_DELETE]]
+0x747D | 0xB47D | [[AGENT_ACADEMY_MATCHING_LIST]]
+0x747E | 0xB47E | [[AGENT_ACADEMY_MATCHING_JOIN]]
+None | 0x747E | [[AGENT_ACADEMY_MATCHING_REQUEST]]
+0x347F | None | [[AGENT_ACADEMY_MATCHING_RESPONSE]]
 0x7483 | 0xB483 | sro_client.0089B7B0
 None | 0x3C80 | [[AGENT_ACADEMY_UPDATE]]
 None | 0x3C81 | [[AGENT_ACADEMY_INFO]]
