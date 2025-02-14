@@ -105,8 +105,9 @@ None | 0x6315 | [[AGENT_CAS_SERVER_REQUEST]]
 
 C → S  | S → C  | Name |
 :-----:|:------:| ---- |
-None | 0x304E | [[AGENT_CHARACTER_INFO_UPDATE]]
+0x70A7 | 0x304E | [[AGENT_CHARACTER_INFO_UPDATE]]
 None | 0x3056 | [[AGENT_CHARACTER_EXP_UPDATE]]
+
 
 ***
 
