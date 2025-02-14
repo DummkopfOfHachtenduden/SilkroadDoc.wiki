@@ -307,6 +307,7 @@ C → S  | S → C  | Name |
 :-----:|:------:| ---- |
 None | 0x300C | [[AGENT_GAME_NOTIFY]]
 0x3012 | None | [[AGENT_GAME_READY]]
+0x3014 | None | [[AGENT_GAME_READY]]
 0x3080 | 0x3080 | [[AGENT_GAME_INVITE]]
 None | 0x35B5 | [[AGENT_GAME_RESET]]
 0x35B6 | - | [[AGENT_GAME_RESET_COMPLETE]]
