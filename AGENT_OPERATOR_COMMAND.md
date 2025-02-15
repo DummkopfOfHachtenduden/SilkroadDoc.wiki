@@ -1,8 +1,6 @@
 1 byte Command
 
-```
-csharp
-
+```csharp
     public enum Command : int
     {
         FindUser = 1,
