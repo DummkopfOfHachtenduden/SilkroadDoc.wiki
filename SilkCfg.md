@@ -15,3 +15,52 @@ if (version < 4) {
 	}
 }
 ```
+
+---
+
+## ImHex Pattern (silkcfg.hexpat)
+Allows for crude editing capabilities using [ImHex](https://github.com/WerWolv/ImHex)
+```c
+struct WindowResolution
+{
+    u32 Width;
+    u32 Height;
+};
+
+enum GraphicType : u8
+{
+    Low = 0,
+    Middle = 1,
+    High = 2,
+    Large = 3,
+    Unchanged = 4
+};
+
+enum Brightness : u8
+{
+    VeryDark = 0,
+    Dark = 1,
+    Normal = 2,
+    Bright = 3,
+    VeryBright = 4
+};
+
+struct SilkCfg
+{
+    u32 version;
+    u32 unkUInt01;
+    WindowResolution Resolution;
+    GraphicType Graphic1;
+    Brightness Brightness;
+    u8 unkByte01;
+    u8 IsSoundEnabled;
+    u8 LanguageId;
+    if (version == 3)
+    {
+        GraphicType Graphic2;
+        u8 GraphicUsed;
+    }
+};
+
+SilkCfg file @ 0;
+```
