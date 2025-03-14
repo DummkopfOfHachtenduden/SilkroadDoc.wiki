@@ -44,14 +44,14 @@ while (stream.Position < stream.Length - 1)
 |113 |Video    |Graphic 2            |EffectQuallity                  |2 bytes       |
 |114 |Video    |Graphic 2            |                                |2 bytes       |
 |115 |Video    |Graphic 2            |                                |2 bytes       |
-|501 |Video    |                     |                                |byte          |
-|502 |Video    |Set Brightness       |Graphic1Brightness              |byte          |
-|503 |Video    |Resolution           |Graphic1Width                   |uint          |
-|504 |Video    |Resolution           |Graphic1Height                  |uint          |
-|601 |Video    |                     |                                |byte          |
-|602 |Video    |Set Brightness       |Graphic2Brightness              |byte          |
-|603 |Video    |Resolution           |Graphic2Width                   |uint          |
-|604 |Video    |Resolution           |Graphic2Height                  |uint          |
+|501 |Video    |Graphic 1            |Type                            |byte          |
+|502 |Video    |Graphic 1            |Brightness                      |byte          |
+|503 |Video    |Graphic 1            |WindowResolutionWidth           |uint          |
+|504 |Video    |Graphic 1            |WindowResolutionHeight          |uint          |
+|601 |Video    |Graphic 2            |Type                            |byte          |
+|602 |Video    |Graphic 2            |Brightness                      |byte          |
+|603 |Video    |Graphic 2            |WindowResolutionWidth           |uint          |
+|604 |Video    |Graphic 2            |WindowResolutionHeight          |uint          |
 |1001|Audio    |BackgroundVolume     |BackgroundVolumeSlider          |uint          |
 |1002|Audio    |FXVolume             |FXVolumeSlider                  |uint          |
 |1003|Audio    |EnvironmentalVolume  |EnvironmentalVolumeSlider       |uint          |
