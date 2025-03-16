@@ -15,13 +15,13 @@ foreach(notice)
     *   string  notice.Subject
     2   ushort  notice.Article.Length
     *   string  notice.Article
-    2   ushort  notice.EditDate.Year
-    2   ushort  notice.EditDate.Month
-    2   ushort  notice.EditDate.Day
-    2   ushort  notice.EditDate.Hour
-    2   ushort  notice.EditDate.Minute
-    2   ushort  notice.EditDate.Second
-    4   uint    notice.EditDate.Microsecond
+    2   ushort  notice.Date.Year
+    2   ushort  notice.Date.Month
+    2   ushort  notice.Date.Day
+    2   ushort  notice.Date.Hour
+    2   ushort  notice.Date.Minute
+    2   ushort  notice.Date.Second
+    4   uint    notice.Date.Nanosecond
 }
 ```
 
