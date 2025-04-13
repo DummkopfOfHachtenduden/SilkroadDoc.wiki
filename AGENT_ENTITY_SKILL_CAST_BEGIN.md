@@ -20,7 +20,7 @@ if(result == 1)
             {
                 4   uint    Target.UID
                 4   uint    Target.SkillEffectFlag
-                if( (Target.SkillEffectFlag & SkillEffectFlag.BLOCK) || (Target.SkillEffectFlag & SkillEffectFlag.CANCEL))
+                if( (Target.SkillEffectFlag & SkillEffectFlag.Block) || (Target.SkillEffectFlag & SkillEffectFlag.Cancel))
                     continue
 
                 1   byte    Target.SkillDamageFlag
