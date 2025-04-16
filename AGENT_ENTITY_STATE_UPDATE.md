@@ -5,7 +5,11 @@
 1   byte    updateType
 if(updateType == EntityStateUpdateType.LifeState)
 {
-    1   byte    bodyStateType
+    1   byte    lifeStateType
+}
+else if(updateType == EntityStateUpdateType.MotionState)
+{
+    1   byte    motionStateType
 }
 else if(updateType == EntityStateUpdateType.GameState)
 {
@@ -19,10 +23,16 @@ else if(updateType == EntityStateUpdateType.InCombat)
 {
     1   bool    isInCombat
 }
+else if(updateType == EntityStateUpdateType.Scrolling)
+{
+    1   byte    scrollingType
+}
 ```
 
 See also:
 * [[EntityStateUpdateType]]
 * [[EntityLifeStateType]]
+* [[EntityMotionStateType]]
 * [[EntityGameStateType]]
 * [[EntityCombatStateType]]
+* [[EntityScrollingType]]
