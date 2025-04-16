@@ -11,9 +11,9 @@ else if(updateType == EntityStateUpdateType.MotionState)
 {
     1   byte    motionStateType
 }
-else if(updateType == EntityStateUpdateType.GameState)
+else if(updateType == EntityStateUpdateType.BodyState)
 {
-    1   byte    gameStateType
+    1   byte    bodyStateType
 }
 else if(updateType == EntityStateUpdateType.CombatState)
 {
@@ -33,6 +33,6 @@ See also:
 * [[EntityStateUpdateType]]
 * [[EntityLifeStateType]]
 * [[EntityMotionStateType]]
-* [[EntityGameStateType]]
+* [[EntityBodyStateType]]
 * [[EntityCombatStateType]]
 * [[EntityScrollingType]]
