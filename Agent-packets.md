@@ -226,8 +226,6 @@ None | 0x30CA | [[AGENT_COS_UPDATE_STATE]]
 
 C → S  | S → C  | Name |
 :-----:|:------:| ---- |
-
-
 0x7021 | 0xB021 | [[AGENT_ENTITY_MOVEMENT]]
 None | 0xB070 | [[AGENT_ENTITY_SKILL_CAST_BEGIN]]
 None | 0xB071 | [[AGENT_ENTITY_SKILL_CAST_END]]
