@@ -6,6 +6,6 @@ public enum EntityStateUpdateType : byte
     GameState = 4,
     CombatState = 7,
     InCombat = 8,
-    ScrollingType = 11,
+    Scrolling = 11,
 }
 ```
