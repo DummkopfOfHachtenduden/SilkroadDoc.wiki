@@ -17,8 +17,8 @@
 4   uint    header.Int4
 
 //ObjectGeneralInfo
-4   uint    objInfo.Type                    //see ResourceType.cs
-4   uint    objInfo.Category                //see ObjectGeneralCategory.cs
+2   ushort  objInfo.Type                    //see ResourceType.cs
+2   ushort  objInfo.Category                //see ObjectGeneralCategory.cs
 4   uint    objInfo.Name.Length
 *   string  objInfo.Name
 4   uint    objInfo.unkUInt0
