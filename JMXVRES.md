@@ -148,7 +148,7 @@ for (int i = 0; i < modSetCnt; i++)
 }
 
 //CResAttachable : CResObject, IResObject;
-if(objInfo.Type == ObjectType.Character || objInfo.Type == ObjectType.Attachable) 
+if(objInfo.Type == ObjectType.Character || objInfo.Type == ObjectType.Item) 
 {
     4   uint    unkUInt0 //0 = CHAR, 1 = ITEM
     4   uint    unkUInt1 //see below
