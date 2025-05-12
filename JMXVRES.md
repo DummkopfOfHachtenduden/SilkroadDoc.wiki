@@ -18,6 +18,7 @@
 
 //ObjectGeneralInfo
 4   uint    objInfo.Type                    //see ResourceType.cs
+4   uint    objInfo.Category                //see ObjectGeneralCategory.cs
 4   uint    objInfo.Name.Length
 *   string  objInfo.Name
 4   uint    objInfo.unkUInt0
