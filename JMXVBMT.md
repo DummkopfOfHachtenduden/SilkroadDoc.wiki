@@ -8,21 +8,21 @@ for(int i = 0; i < mtrlCnt; i++)
     //CPrimMtrl::Read(pFM, pMtrl)
     4   uint    mtrl.Name.Length            
     *   string  mtrl.Name                   
-    16  Color4  mtrl.Color0                 
-    16  Color4  mtrl.Color1                 
-    16  Color4  mtrl.Color2                 
-    16  Color4  mtrl.Color3                 
+    16  Color4  mtrl.Diffuse                 
+    16  Color4  mtrl.Ambient                 
+    16  Color4  mtrl.Specular                 
+    16  Color4  mtrl.Emissive                 
     4   float   mtrl.unkFloat0              
     4   uint    mtrl.Flag                   //PrimMtrlFlag
     
     //CPrimMtrl::ReadDiffuseMap(pFM, &pMtrl->pMtrlDiffuseMap)
     {
-        4   uint    mtrl.DiffuseMap.Path.Length         // empty / 0 for some materials
+        4   uint    mtrl.DiffuseMap.Path.Length
         *   string  mtrl.DiffuseMap.Path
-        4   float   mtrl.DiffuseMap.Float1
-        1   byte    mtrl.DiffuseMap.Byte0
-        1   byte    mtrl.DiffuseMap.Byte1
-        1   bool    mtrl.DiffuseMap.IsRelative          // texture path is relative
+        4   float   mtrl.DiffuseMap.unkFloat1
+        1   byte    mtrl.DiffuseMap.unkByte0
+        1   byte    mtrl.DiffuseMap.unkByte1
+        1   bool    mtrl.DiffuseMap.IsAbsolute          // Indicates if the path from DiffuseMap is an absolute path from pk2
     }
 
     // Not in VSRO 1.188
@@ -30,7 +30,7 @@ for(int i = 0; i < mtrlCnt; i++)
     {
         4   uint    mtrl.NormalMap.Length
         *   string  mtrl.NormalMap
-        4   uint    mtrl.NormalMap.Int0
+        4   uint    mtrl.NormalMap.unkInt0
     }
 }
 ```
